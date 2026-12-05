@@ -4,6 +4,18 @@ import android.content.Context
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.os.Bundle
+import android.content.Intent
+import android.net.Uri
+import android.provider.DocumentsContract
+import android.graphics.BitmapFactory
+import android.graphics.Bitmap
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.width
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -57,6 +69,70 @@ import androidx.compose.material3.Checkbox
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.saveable.rememberSaveable
+
+
+private data class FlagArtwork(val bitmap: Bitmap, val opaque: Boolean)
+
+private fun loadFlagArtwork(context: Context, folder: Uri, language: String): FlagArtwork? {
+    return try {
+        val resolver = context.contentResolver
+        val children = DocumentsContract.buildChildDocumentsUriUsingTree(
+            folder, DocumentsContract.getTreeDocumentId(folder)
+        )
+        val projection = arrayOf(DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+            DocumentsContract.Document.COLUMN_DISPLAY_NAME)
+        var document: Uri? = null
+        resolver.query(children, projection, null, null, null)?.use { cursor ->
+            while (cursor.moveToNext()) {
+                if (cursor.getString(1) == "$language.png") {
+                    document = DocumentsContract.buildDocumentUriUsingTree(folder, cursor.getString(0))
+                    break
+                }
+            }
+        }
+        val uri = document ?: return null
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
+        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+        var sample = 1
+        while (maxOf(bounds.outWidth, bounds.outHeight) / sample > 512) sample *= 2
+        val options = BitmapFactory.Options().apply {
+            inSampleSize = sample
+            inPreferredConfig = Bitmap.Config.ARGB_8888
+        }
+        val bitmap = resolver.openInputStream(uri)?.use {
+            BitmapFactory.decodeStream(it, null, options)
+        } ?: return null
+        var opaque = true
+        if (bitmap.hasAlpha()) {
+            val pixels = IntArray(bitmap.width * bitmap.height)
+            bitmap.getPixels(pixels, 0, bitmap.width, 0, 0, bitmap.width, bitmap.height)
+            opaque = pixels.all { (it ushr 24) == 255 }
+        }
+        FlagArtwork(bitmap, opaque)
+    } catch (_: Exception) { null }
+}
+
+@Composable
+private fun FlagArtworkView(artwork: FlagArtwork) {
+    val ratio = artwork.bitmap.width.toFloat() / artwork.bitmap.height
+    val width = minOf(70f, 50f * ratio)
+    val height = minOf(50f, 70f / ratio)
+    Box(
+        modifier = Modifier.width(76.dp).height(56.dp)
+            .background(MaterialTheme.colorScheme.surface),
+        contentAlignment = Alignment.Center
+    ) {
+        Image(
+            bitmap = artwork.bitmap.asImageBitmap(),
+            contentDescription = "Language flag or symbol",
+            contentScale = ContentScale.Fit,
+            modifier = Modifier.size(width.dp, height.dp).then(
+                if (artwork.opaque) Modifier.border(0.5.dp, Color(0xFF999999)) else Modifier
+            )
+        )
+    }
+}
 
 data class VocabCard(
     val id: Int,
@@ -144,6 +220,23 @@ fun StudyScreen(context: Context) {
     var currentCardIsNew by remember { mutableStateOf(currentCard?.lastShown == null) }
     var importMessage by remember { mutableStateOf<String?>(null) }
     var menuExpanded by remember { mutableStateOf(false) }
+    var flagFolder by remember { mutableStateOf(preferences.getString("flag_folder", null)) }
+    var flagRefresh by remember { mutableStateOf(0) }
+    val flagCache = remember(flagFolder, flagRefresh) { mutableMapOf<String, FlagArtwork?>() }
+    val flagFolderLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocumentTree()
+    ) { uri ->
+        if (uri != null) {
+            try {
+                context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                flagFolder = uri.toString()
+                preferences.edit().putString("flag_folder", flagFolder).apply()
+                flagRefresh++
+            } catch (_: Exception) {
+                importMessage = "Could not retain access to the selected flag folder."
+            }
+        }
+    }
     var answerFontSize by remember {
         mutableStateOf(preferences.getInt("answer_font_size", 30).coerceIn(20, 42))
     }
@@ -401,6 +494,19 @@ fun StudyScreen(context: Context) {
                 Text("⋮", fontSize = 28.sp, color = MaterialTheme.colorScheme.onSecondary)
             }
             DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
+                DropdownMenuItem(text = { Text("Select flag folder") }, onClick = {
+                    menuExpanded = false
+                    flagFolderLauncher.launch(null)
+                })
+                DropdownMenuItem(text = { Text("Refresh flags") }, onClick = {
+                    menuExpanded = false
+                    flagRefresh++
+                })
+                DropdownMenuItem(text = { Text("Hide flags") }, onClick = {
+                    menuExpanded = false
+                    flagFolder = null
+                    preferences.edit().remove("flag_folder").apply()
+                })
                 DropdownMenuItem(text = { Text("Study languages") }, onClick = {
                     menuExpanded = false
                     showLanguagePicker = true
@@ -462,6 +568,19 @@ fun StudyScreen(context: Context) {
         }
 
         val card = currentCard!!
+        var artwork by remember(flagFolder, flagRefresh, card.language) {
+            mutableStateOf(flagCache[card.language])
+        }
+        LaunchedEffect(flagFolder, flagRefresh, card.language) {
+            val folder = flagFolder
+            if (folder != null && !flagCache.containsKey(card.language)) {
+                val loaded = withContext(Dispatchers.IO) {
+                    loadFlagArtwork(context, Uri.parse(folder), card.language)
+                }
+                flagCache[card.language] = loaded
+                artwork = loaded
+            }
+        }
 
         var localeCode by remember(card.language) {
             mutableStateOf(
@@ -547,18 +666,24 @@ fun StudyScreen(context: Context) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(56.dp)
-                    .background(MaterialTheme.colorScheme.primary),
+                    .height(56.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
+                artwork?.let { FlagArtworkView(it) }
+                Box(
+                    modifier = Modifier.weight(1f).height(56.dp)
+                        .background(MaterialTheme.colorScheme.primary),
+                    contentAlignment = Alignment.Center
+                ) {
                 Text(
                     text = card.language.uppercase(),
-                    fontSize = 20.sp,
+                    fontSize = if (artwork != null && card.language.length > 12) 16.sp else 20.sp,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onPrimary,
                     textAlign = TextAlign.Center,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 2.dp)
                 )
+                }
                 StudyMenu()
             }
             Spacer(modifier = Modifier.height(12.dp))
