@@ -1,0 +1,101 @@
+﻿ID,Language,EnglishPrompt,Target,InputHint,PartOfSpeech
+15200000,Ossetian,house,хӕдзар,,noun
+15200001,Ossetian,water,дон,,noun
+15200002,Ossetian,man (adult male),лӕг,,noun
+15200003,Ossetian,woman,сылгоймаг,,noun
+15200004,Ossetian,child,саби,,noun
+15200005,Ossetian,big,стыр,,adjective
+15200006,Ossetian,small,гыццыл,,adjective
+15200007,Ossetian,good,хорз,,adjective
+15200008,Ossetian,one,иу,,number
+15200009,Ossetian,two,дыууӕ,,number
+15200010,Ossetian,three,ӕртӕ,,number
+15200011,Ossetian,four,цыппар,,number
+15200012,Ossetian,five,фондз,,number
+15200013,Ossetian,I am Ossetian.,Ӕз ирон дӕн.,,sentence
+15200014,Ossetian,I live in the city.,Ӕз горӕты цӕрын.,,sentence
+15200015,Ossetian,I,ӕз,,pronoun
+15200016,Ossetian,you (singular),ды,,pronoun
+15200017,Ossetian,he or she,уый,,pronoun
+15200018,Ossetian,we,мах,,pronoun
+15200019,Ossetian,you (plural),сымах,,pronoun
+15200020,Ossetian,they,уыдон,,pronoun
+15200021,Ossetian,city,горӕт,,noun
+15200022,Ossetian,village,хъӕу,,noun
+15200023,Ossetian,school,скъола,,noun
+15200024,Ossetian,student (university),студент,,noun
+15200025,Ossetian,Are you Ossetian?,Ирон дӕ?,,sentence
+15200026,Ossetian,I am a student.,Ӕз студент дӕн.,,sentence
+15200027,Ossetian,Where do you live?,Кӕм цӕрыс?,,sentence
+15200028,Ossetian,I work.,Ӕз кусын.,,sentence
+15200029,Ossetian,I study.,Ӕз ахуыр кӕнын.,,sentence
+15200030,Ossetian,Where do you study?,Кӕм ахуыр кӕныс?,,sentence
+15200031,Ossetian,Where do you work?,Кӕм кусыс?,,sentence
+15200032,Ossetian,I do not live in the city.,Ӕз горӕты нӕ цӕрын.,,sentence
+15200033,Ossetian,I live in Tskhinvali.,Ӕз Цхинвалы цӕрын.,,sentence
+15200034,Ossetian,I live in a village.,Ӕз хъӕуы цӕрын.,,sentence
+15200035,Ossetian,I live in the mountains.,Ӕз хохы цӕрын.,,sentence
+15200036,Ossetian,I live outside the city.,Ӕз горӕтгӕрон цӕрын.,,sentence
+15200037,Ossetian,Are you Georgian?,Гуырдзиаг дӕ?,,sentence
+15200038,Ossetian,I am Georgian.,Ӕз гуырдзиаг дӕн.,,sentence
+15200039,Ossetian,Where are you from?,Ды кӕцӕй дӕ?,,sentence
+15200040,Ossetian,I am from Vladikavkaz.,Ӕз Дзӕуджыхъӕуӕй дӕн.,,sentence
+15200041,Ossetian,Where did you come from?,Кӕцӕй ӕрцыдтӕ?,,sentence
+15200042,Ossetian,I came from abroad.,Ӕз ӕрцыдтӕн фӕсарӕнтӕй.,,sentence
+15200043,Ossetian,I am a doctoral student.,Ӕз докторант дӕн.,,sentence
+15200044,Ossetian,I no longer study.,Ӕз ахуыр нал кӕнын.,,sentence
+15200045,Ossetian,mother,мад,,noun
+15200046,Ossetian,father,фыд,,noun
+15200047,Ossetian,brother,ӕфсымӕр,,noun
+15200048,Ossetian,sister,хо,,noun
+15200049,Ossetian,son,фырт,,noun
+15200050,Ossetian,daughter,чызг,,noun
+15200051,Ossetian,friend,хӕлар,,noun
+15200052,Ossetian,name,ном,,noun
+15200053,Ossetian,This is my friend.,Ай мӕ хӕлар у.,,sentence
+15200054,Ossetian,This is my sister.,Ай мӕ хо у.,,sentence
+15200055,Ossetian,This is my mother.,Ай мӕ мад у.,,sentence
+15200056,Ossetian,This is my father.,Ай мӕ фыд у.,,sentence
+15200057,Ossetian,I have two children.,Дыууӕ хъӕбулы мын ис.,,sentence
+15200058,Ossetian,I have four children.,Цыппар хъӕбулы мын ис.,,sentence
+15200059,Ossetian,I have a brother but no sister.,"Ӕфсымӕр мын ис, хо нӕй.",,sentence
+15200060,Ossetian,I have only one sister.,Ӕрмӕст мын иу хо ис.,,sentence
+15200061,Ossetian,I am an only child.,Иунӕг хъӕбул дӕн.,,sentence
+15200062,Ossetian,I have a mother but no father.,"Мад мын ис, фыд нӕ.",,sentence
+15200063,Ossetian,What is your name?,Дӕ ном цы хуыйны?,,sentence
+15200064,Ossetian,My name is Mariam.,Мӕ ном у Мариям.,,sentence
+15200065,Ossetian,My city is very beautiful.,Мӕнӕн мӕ горӕт тынг рӕсугъд у.,,sentence
+15200066,Ossetian,Is your city beautiful?,Рӕсугъд у дӕ горӕт?,,sentence
+15200067,Ossetian,My apartment is not big.,Мӕ фатер стыр нӕу.,,sentence
+15200068,Ossetian,I have a house of my own.,Мӕнӕн сӕрмагонд хӕдзар ис.,,sentence
+15200069,Ossetian,I rent an apartment.,Ӕз ӕххуырст фатеры цӕрын.,,sentence
+15200070,Ossetian,I live on the fifth floor.,Ӕз цӕрын фӕндзӕм уӕладзыджы.,,sentence
+15200071,Ossetian,I have no time.,Рӕстӕг мын нӕй.,,sentence
+15200072,Ossetian,I know him.,Ӕз ӕй зонын.,,sentence
+15200073,Ossetian,I do not know him.,Ӕз ӕй нӕ зонын.,,sentence
+15200074,Ossetian,I like my name.,Мӕнӕн мӕ зӕрдӕмӕ цӕуы мӕ ном.,,sentence
+15200075,Ossetian,I do not like my name.,Мӕнӕн мӕ зӕрдӕмӕ нӕ цӕуы мӕ ном.,,sentence
+15200076,Ossetian,This name is uncommon.,Ацы ном арӕх нӕу.,,sentence
+15200077,Ossetian,You are right.,Раст дӕ.,,sentence
+15200078,Ossetian,That is correct.,Раст у.,,sentence
+15200079,Ossetian,I agree with you.,Разы дӕн демӕ.,,sentence
+15200080,Ossetian,I do not agree with you.,Демӕ разы нӕ дӕн.,,sentence
+15200081,Ossetian,to live,цӕрын,,verb
+15200082,Ossetian,to work,кусын,,verb
+15200083,Ossetian,to study,ахуыр кӕнын,,verb
+15200084,Ossetian,to know,зонын,,verb
+15200085,Ossetian,to see,уынын,,verb
+15200086,Ossetian,to speak,дзурын,,verb
+15200087,Ossetian,to eat,хӕрын,,verb
+15200088,Ossetian,to drink,нуазын,,verb
+15200089,Ossetian,to read,кӕсын,,verb
+15200090,Ossetian,to write,фыссын,,verb
+15200091,Ossetian,to sleep,хуыссын,,verb
+15200092,Ossetian,to give,дӕттын,,verb
+15200093,Ossetian,dog,куыдз,,noun
+15200094,Ossetian,cat,гӕды,,noun
+15200095,Ossetian,tree,бӕлас,,noun
+15200096,Ossetian,book,чиныг,,noun
+15200097,Ossetian,bread,дзул,,noun
+15200098,Ossetian,red,сырх,,adjective
+15200099,Ossetian,new,ног,,adjective
