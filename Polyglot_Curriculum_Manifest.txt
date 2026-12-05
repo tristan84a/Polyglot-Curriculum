@@ -14,7 +14,7 @@ The manifest records one authoritative registry entry per language: stable ID al
 Current generation protocol:
 Polyglot_Card_Generation_Protocol_v1.0.txt
 
-3. LANGUAGE REGISTRY — 151 LANGUAGES
+3. LANGUAGE REGISTRY — 152 LANGUAGES
 
 Each entry below records the permanent ID allocation and authoritative CSV path. Card counts and highest used IDs are deliberately not duplicated here; read them from the CSV. The registry includes established, seed, and exploratory micro decks. A micro deck has no syllabus frontier until systematic development begins.
 
@@ -1004,3 +1004,12 @@ ID allocation: 15100000-15199999
 CSV: Cards/Aymara.csv
 Development: Exploratory 15-card micro deck; no syllabus frontier.
 Reference: Central/Southern Aymara, unified alphabet.
+
+OSSETIAN
+ID allocation: 15200000-15299999
+CSV: Cards/Ossetian.csv
+Development: Systematic 100-card seed; consult CSV for authoritative count and used IDs.
+Reference: Contemporary literary Iron Ossetian (Ирон ӕвзаг) in standard Ossetian Cyrillic; Digor is a later explicitly labelled strand.
+Syllabus: Syllabi/Polyglot_Ossetian_Syllabus_v0.1.txt
+Frontier: OS-17 — Productive nominal plurals -тӕ and agreement-free noun phrases
+Checkpoint: Cards 15200000–15200099 establish ӕ, foundational nouns, pronouns, small numerals, present copula, common present verbs, place phrases, questions, verbal/nominal negation, kinship nouns, quantified noun forms and existential possession. Some later case and past-tense forms occur as attested previews, not completed units.
