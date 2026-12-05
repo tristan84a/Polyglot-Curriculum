@@ -1,7 +1,21 @@
 package com.tristan.polyglot
 
 import android.content.Context
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.os.Bundle
+import android.content.Intent
+import android.net.Uri
+import android.provider.DocumentsContract
+import android.graphics.BitmapFactory
+import android.graphics.Bitmap
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.width
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -42,10 +56,83 @@ import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.IconButton
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material3.Checkbox
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.saveable.rememberSaveable
+
+
+private data class FlagArtwork(val bitmap: Bitmap, val opaque: Boolean)
+
+private fun loadFlagArtwork(context: Context, folder: Uri, language: String): FlagArtwork? {
+    return try {
+        val resolver = context.contentResolver
+        val children = DocumentsContract.buildChildDocumentsUriUsingTree(
+            folder, DocumentsContract.getTreeDocumentId(folder)
+        )
+        val projection = arrayOf(DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+            DocumentsContract.Document.COLUMN_DISPLAY_NAME)
+        var document: Uri? = null
+        resolver.query(children, projection, null, null, null)?.use { cursor ->
+            while (cursor.moveToNext()) {
+                if (cursor.getString(1) == "$language.png") {
+                    document = DocumentsContract.buildDocumentUriUsingTree(folder, cursor.getString(0))
+                    break
+                }
+            }
+        }
+        val uri = document ?: return null
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
+        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+        var sample = 1
+        while (maxOf(bounds.outWidth, bounds.outHeight) / sample > 512) sample *= 2
+        val options = BitmapFactory.Options().apply {
+            inSampleSize = sample
+            inPreferredConfig = Bitmap.Config.ARGB_8888
+        }
+        val bitmap = resolver.openInputStream(uri)?.use {
+            BitmapFactory.decodeStream(it, null, options)
+        } ?: return null
+        var opaque = true
+        if (bitmap.hasAlpha()) {
+            val pixels = IntArray(bitmap.width * bitmap.height)
+            bitmap.getPixels(pixels, 0, bitmap.width, 0, 0, bitmap.width, bitmap.height)
+            opaque = pixels.all { (it ushr 24) == 255 }
+        }
+        FlagArtwork(bitmap, opaque)
+    } catch (_: Exception) { null }
+}
+
+@Composable
+private fun FlagArtworkView(artwork: FlagArtwork) {
+    val ratio = artwork.bitmap.width.toFloat() / artwork.bitmap.height
+    val width = minOf(70f, 50f * ratio)
+    val height = minOf(50f, 70f / ratio)
+    Box(
+        modifier = Modifier.width(76.dp).height(56.dp)
+            .background(MaterialTheme.colorScheme.surface),
+        contentAlignment = Alignment.Center
+    ) {
+        Image(
+            bitmap = artwork.bitmap.asImageBitmap(),
+            contentDescription = "Language flag or symbol",
+            contentScale = ContentScale.Fit,
+            modifier = Modifier.size(width.dp, height.dp).then(
+                if (artwork.opaque) Modifier.border(0.5.dp, Color(0xFF999999)) else Modifier
+            )
+        )
+    }
+}
 
 data class VocabCard(
     val id: Int,
@@ -132,6 +219,27 @@ fun StudyScreen(context: Context) {
     }
     var currentCardIsNew by remember { mutableStateOf(currentCard?.lastShown == null) }
     var importMessage by remember { mutableStateOf<String?>(null) }
+    var menuExpanded by remember { mutableStateOf(false) }
+    var flagFolder by remember { mutableStateOf(preferences.getString("flag_folder", null)) }
+    var flagRefresh by remember { mutableStateOf(0) }
+    val flagCache = remember(flagFolder, flagRefresh) { mutableMapOf<String, FlagArtwork?>() }
+    val flagFolderLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocumentTree()
+    ) { uri ->
+        if (uri != null) {
+            try {
+                context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                flagFolder = uri.toString()
+                preferences.edit().putString("flag_folder", flagFolder).apply()
+                flagRefresh++
+            } catch (_: Exception) {
+                importMessage = "Could not retain access to the selected flag folder."
+            }
+        }
+    }
+    var answerFontSize by remember {
+        mutableStateOf(preferences.getInt("answer_font_size", 30).coerceIn(20, 42))
+    }
     var replaceConfirmation by remember { mutableStateOf(false) }
     var clearConfirmation by remember { mutableStateOf(false) }
 
@@ -376,6 +484,66 @@ fun StudyScreen(context: Context) {
         )
     }
 
+    @Composable
+    fun StudyMenu() {
+        Box {
+            IconButton(
+                onClick = { menuExpanded = true },
+                modifier = Modifier.size(56.dp).background(MaterialTheme.colorScheme.secondary)
+            ) {
+                Text("⋮", fontSize = 28.sp, color = MaterialTheme.colorScheme.onSecondary)
+            }
+            DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
+                DropdownMenuItem(text = { Text("Select flag folder") }, onClick = {
+                    menuExpanded = false
+                    flagFolderLauncher.launch(null)
+                })
+                DropdownMenuItem(text = { Text("Refresh flags") }, onClick = {
+                    menuExpanded = false
+                    flagRefresh++
+                })
+                DropdownMenuItem(text = { Text("Hide flags") }, onClick = {
+                    menuExpanded = false
+                    flagFolder = null
+                    preferences.edit().remove("flag_folder").apply()
+                })
+                DropdownMenuItem(text = { Text("Study languages") }, onClick = {
+                    menuExpanded = false
+                    showLanguagePicker = true
+                })
+                DropdownMenuItem(text = { Text("Add cards") }, onClick = {
+                    menuExpanded = false
+                    pendingImportReplace = false
+                    importLauncher.launch(arrayOf("*/*"))
+                })
+                DropdownMenuItem(text = { Text("Import language weights") }, onClick = {
+                    menuExpanded = false
+                    weightImportLauncher.launch(arrayOf("*/*"))
+                })
+                DropdownMenuItem(text = { Text("Export deck") }, onClick = {
+                    menuExpanded = false
+                    exportLauncher.launch("polyglot_export.csv")
+                })
+                DropdownMenuItem(text = { Text("Replace deck") }, onClick = {
+                    menuExpanded = false
+                    replaceConfirmation = true
+                })
+                DropdownMenuItem(text = { Text("Clear deck") }, onClick = {
+                    menuExpanded = false
+                    clearConfirmation = true
+                })
+                DropdownMenuItem(text = { Text("Answer font smaller (−)") }, onClick = {
+                    answerFontSize = (answerFontSize - 2).coerceAtLeast(20)
+                    preferences.edit().putInt("answer_font_size", answerFontSize).apply()
+                })
+                DropdownMenuItem(text = { Text("Answer font larger (+)") }, onClick = {
+                    answerFontSize = (answerFontSize + 2).coerceAtMost(42)
+                    preferences.edit().putInt("answer_font_size", answerFontSize).apply()
+                })
+            }
+        }
+    }
+
     Scaffold(
         modifier = Modifier.fillMaxSize()
     ) { innerPadding ->
@@ -389,19 +557,30 @@ fun StudyScreen(context: Context) {
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center
             ) {
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                    StudyMenu()
+                }
                 Text("No cards available in the selected languages.")
-                Spacer(modifier = Modifier.height(12.dp))
-                Button(onClick = { showLanguagePicker = true }) { Text("LANGUAGES") }
-                Button(onClick = {
-                    pendingImportReplace = false
-                    importLauncher.launch(arrayOf("*/*"))
-                }) { Text("ADD CARDS") }
+
             }
 
             return@Scaffold
         }
 
         val card = currentCard!!
+        var artwork by remember(flagFolder, flagRefresh, card.language) {
+            mutableStateOf(flagCache[card.language])
+        }
+        LaunchedEffect(flagFolder, flagRefresh, card.language) {
+            val folder = flagFolder
+            if (folder != null && !flagCache.containsKey(card.language)) {
+                val loaded = withContext(Dispatchers.IO) {
+                    loadFlagArtwork(context, Uri.parse(folder), card.language)
+                }
+                flagCache[card.language] = loaded
+                artwork = loaded
+            }
+        }
 
         var localeCode by remember(card.language) {
             mutableStateOf(
@@ -474,34 +653,69 @@ fun StudyScreen(context: Context) {
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
-                .padding(24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.Center
         ) {
-            Button(onClick = { showLanguagePicker = true }) {
-                Text("LANGUAGES (${availableLanguages.count { it !in excludedLanguages }}/${availableLanguages.size})")
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 24.dp, vertical = 12.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Top
+            ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(56.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                artwork?.let { FlagArtworkView(it) }
+                Box(
+                    modifier = Modifier.weight(1f).height(56.dp)
+                        .background(MaterialTheme.colorScheme.primary),
+                    contentAlignment = Alignment.Center
+                ) {
+                Text(
+                    text = card.language.uppercase(),
+                    fontSize = if (artwork != null && card.language.length > 12) 16.sp else 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onPrimary,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 2.dp)
+                )
+                }
+                StudyMenu()
             }
             Spacer(modifier = Modifier.height(12.dp))
-            Text(
-                text = card.language.uppercase(),
-                fontSize = 18.sp,
-                fontWeight = FontWeight.Bold
-            )
 
-            Spacer(
-                modifier = Modifier.height(12.dp)
-            )
-
-            Text(
-                text =
-                    "${card.id} · ${if (currentCardIsNew) "New" else (languageCounters[card.language] ?: 3).toString()} · ${
-                        "%,d".format(studyCards.count { it.active && it.language !in excludedLanguages && it.lastShown == null })
-                    } · ${
-                        "%,d".format(studyCards.count { it.active && it.lastShown != null })
-                    }",
-                fontSize = 14.sp,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text(
+                    text = "#${card.id % 100000}",
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Text(
+                    text = "○ ${"%,d".format(cards.count { it.active && it.language == card.language && it.lastShown == null })}",
+                    fontSize = 16.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Text(
+                    text = "● ${"%,d".format(cards.count { it.active && it.language == card.language && it.lastShown != null })}",
+                    fontSize = 16.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Text(
+                    text = if (currentCardIsNew) "NEW" else "${languageCounters[card.language] ?: 3}",
+                    fontSize = 22.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.primary
+                )
+            }
 
             Spacer(
                 modifier = Modifier.height(28.dp)
@@ -526,7 +740,9 @@ fun StudyScreen(context: Context) {
                 label = {
                     Text("Translation")
                 },
-                singleLine = true,
+                singleLine = false,
+                minLines = 2,
+                maxLines = 5,
                 enabled = !submitted,
                 keyboardOptions = if (localeCode != null) {
                     KeyboardOptions(
@@ -540,15 +756,10 @@ fun StudyScreen(context: Context) {
                 modifier = Modifier.fillMaxWidth()
             )
 
-            Spacer(
-                modifier = Modifier.height(24.dp)
-            )
-
-            if (!submitted) {
-
-                Button(
-                    onClick = {
-
+                if (!submitted) {
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Button(
+                        onClick = {
                         val correct =
                             normalizeForComparison(answer) ==
                                     normalizeForComparison(card.target)
@@ -582,68 +793,54 @@ fun StudyScreen(context: Context) {
                         oldWeight = before
                         newWeight = after
                         submitted = true
-                    },
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Text("SUBMIT")
-                }
-
-            } else {
-
-                if (wasCorrect == true) {
-
-                    Text(
-                        text = "✓ Correct",
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Bold
-                    )
-
-                    Spacer(
-                        modifier = Modifier.height(12.dp)
-                    )
-
+                        },
+                        modifier = Modifier.fillMaxWidth()
+                    ) { Text("SUBMIT") }                }
+                if (submitted) {
+                    Spacer(modifier = Modifier.height(16.dp))
                     SelectionContainer {
-                        Text(text = card.target, fontSize = 24.sp)
+                        Text(
+                            text = card.target,
+                            fontSize = answerFontSize.sp,
+                            lineHeight = (answerFontSize * 1.5f).sp,
+                            fontWeight = FontWeight.Medium,
+                            color = if (wasCorrect == true) Color(0xFF21613C) else Color(0xFF78343D),
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth()
+                        )
                     }
+                }
+            }
+
+            // A fixed action area keeps NEXT reachable even for long answers.
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 24.dp, vertical = 12.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                if (submitted) {
                     if (card.inputHint.isNotBlank()) {
-                        Text(text = "[${card.inputHint}]", fontSize = 24.sp)
+                        Text(
+                            text = "[${card.inputHint}]",
+                            fontSize = 18.sp,
+                            lineHeight = 26.sp,
+                            textAlign = TextAlign.Center
+                        )
+                        Spacer(modifier = Modifier.height(8.dp))
                     }
-
-                } else {
-
-                    Text(
-                        text = "✗ Incorrect",
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Bold
-                    )
-
+                    Text(text = "$oldWeight → $newWeight", fontSize = 20.sp)
                     Spacer(modifier = Modifier.height(12.dp))
-
-                    Text(text = "Correct answer:", fontSize = 20.sp)
-                    SelectionContainer {
-                        Text(text = card.target, fontSize = 20.sp)
-                    }
-                    if (card.inputHint.isNotBlank()) {
-                        Text(text = "[${card.inputHint}]", fontSize = 20.sp)
-                    }
-                }
-
-                Spacer(
-                    modifier = Modifier.height(16.dp)
-                )
-
-                Text(
-                    text = "$oldWeight → $newWeight",
-                    fontSize = 20.sp
-                )
-
-                Spacer(
-                    modifier = Modifier.height(24.dp)
-                )
-
-                Button(
-                    onClick = {
-
+                    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Button(
+                            onClick = {
+                                val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                                clipboard.setPrimaryClip(ClipData.newPlainText("Polyglot translation", card.target))
+                            },
+                            modifier = Modifier.weight(1f)
+                        ) { Text("COPY") }
+                    Button(
+                        onClick = {
                         val previousId = card.id
 
                         answer = ""
@@ -653,43 +850,11 @@ fun StudyScreen(context: Context) {
                         newWeight = null
 
                         chooseCard(previousId)
-                    },
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Text("NEXT")
+                        },
+                        modifier = Modifier.weight(1f)
+                    ) { Text("NEXT") }
+                    }
                 }
-            }
-
-            Spacer(
-                modifier = Modifier.height(32.dp)
-            )
-
-            Button(
-                onClick = {
-                    exportLauncher.launch(
-                        "polyglot_export.csv"
-                    )
-                }
-            ) {
-                Text("EXPORT CSV")
-            }
-            Spacer(
-                modifier = Modifier.height(12.dp)
-            )
-
-            Button(
-                onClick = {
-                    pendingImportReplace = false
-                    importLauncher.launch(arrayOf("*/*"))
-                }
-            ) {
-                Text("ADD CARDS")
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Button(onClick = { replaceConfirmation = true }) { Text("REPLACE DECK") }
-            Button(onClick = { clearConfirmation = true }) { Text("CLEAR DECK") }
-            Button(onClick = { weightImportLauncher.launch(arrayOf("*/*")) }) {
-                Text("IMPORT LANGUAGE WEIGHTS")
             }
         }
     }
