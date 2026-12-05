@@ -1,0 +1,145 @@
+POLYGLOT OSSETIAN SYLLABUS
+
+Version: 0.1
+Status: Current
+Encoding: UTF-8
+Language: Ossetian
+Reference variety: contemporary literary Iron Ossetian (Ирон ӕвзаг), standard Cyrillic orthography
+Card Generation Protocol: 1.0
+
+PURPOSE
+Canonical introduction roadmap for a productive Iron Ossetian curriculum. The syllabus is a map of first introductions, not a series of closed lessons. Earlier morphology, vocabulary, and syntax remain reusable throughout the widening spiral.
+
+REFERENCE VARIETY
+Use the literary Iron variety by default, not Digor. Preserve ordinary Ossetian Cyrillic spelling, especially ӕ/Ӕ, and avoid substituting Latin æ or Russian е/э. Keep the original word order and clitic positioning of natural Iron examples. Digor, other local varieties, Russian loans, colloquial registers and historical spellings may be opened later as explicitly labelled strands. InputHint remains blank; keyboard setup for ӕ is external to the six-column CSV. Personal pronouns have no grammatical gender distinction in the third-person singular. Avoid treating Russian and Ossetian phrase structure as interchangeable.
+
+LANGUAGE-SPECIFIC GENERATION RULES
+1. Keep the canonical ID block 15200000–15299999 and one stable Target per EnglishPrompt. Do not reuse IDs after importing cards into the app.
+2. Ӕ is the Cyrillic letter used in Ossetian; it is not interchangeable with a Latin ligature in exact matching. Follow contemporary Iron spellings.
+3. Nouns have no grammatical gender; adjectival modifiers do not agree by masculine/feminine gender.
+4. Teach the present copula with examples (дӕн, дӕ, у, стӕм, стут, сты); nominal negatives can have fused forms such as нӕу. Do not impose English articles on bare nominal predicates.
+5. Independent pronouns ӕз, ды, уый, мах, сымах, уыдон are helpful introductory anchors, but later clauses should use natural reference and omit redundant subjects where appropriate.
+6. Build from attested first- and second-person present verbs (цӕрын/цӕрыс, кусын/кусыс, ахуыр кӕнын/кӕныс). Avoid guessing less regular finite forms from infinitive spelling alone.
+7. Teach verbal negation нӕ and distinguish it from nominal predication. Both the negation and information structure influence natural clause shapes.
+8. Nominative has no suffix; oblique case distinctions include genitive, dative, inessive, allative, adessive, ablative, equative and comitative. Case selection must be taught by function and actual verb/construction rather than translated preposition alone.
+9. The productive plural -тӕ and stem alternations require dedicated instruction. Numerals above one can select an oblique/genitive singular nominal form (e.g. дыууӕ хъӕбулы), so do not mechanically pluralize the counted noun.
+10. Possession is often expressed through clitics/possessor marking and existential ис, not a direct equivalent of English 'have'. Teach the position and argument structure of мын/дын and possessive мӕ/дӕ.
+11. Ossetian clitic clusters frequently occur in second position within the clause. Teach them using attested sentences; do not introduce mechanically composed variants that would move clitics unnaturally.
+12. Present and past stems may differ. Distinguish present, future, transitive past, intransitive past, preverbs/aspect, optative and subjunctive before attempting unrestricted verb paradigms.
+13. The first seed uses conservative contemporary sentences and dictionary-confirmed vocabulary. Some later morphology (past, allative, numerals, possession) appears ahead of its detailed unit as a comprehensible preview. Do not treat preview as mastery.
+14. Avoid exact duplicate EnglishPrompts; independent cards will be shuffled. Longitudinal development should mix grammar with expanding lexical domains rather than endlessly recycle a tiny word bank.
+15. Where documentation is weak, prefer reliable attested examples and flag uncertain forms for review rather than extrapolating.
+16. Do not silently substitute Digor forms from comparative descriptions when an Iron equivalent is required.
+
+SEED AND FRONTIER
+15200000–15200014: exploratory opening with concrete nouns, scalar adjectives, small numerals and two early natural clauses.
+15200015–15200044: independent pronouns, everyday identity, basic copular and present-verb clauses, locative -ы, negatives and basic questions. Past and source-case forms appear as previews.
+15200045–15200080: family and identity vocabulary, demonstratives, possessive clitics, existential ownership, quantified nouns, natural short predicates, and negation.
+15200081–15200099: high-frequency infinitives, additional lexemes and script consolidation. These are lexical anchors for future controlled paradigms, not a wholesale introduction of verb inflection.
+Next frontier: OS-17 — Productive nominal plurals -тӕ and agreement-free noun phrases.
+
+CANONICAL INTRODUCTION MAP
+
+STAGE 1 — Script, identity and simple predicates
+OS-01 — Ossetian Cyrillic spelling, ӕ, high-frequency nouns
+OS-02 — Common adjectives, simple attributes and bare predicates
+OS-03 — Numerals one through five and controlled examples
+OS-04 — Independent pronouns and person/number distinctions
+OS-05 — Present copula singular and basic nominal identities
+OS-06 — Present copula plural and common predicative structures
+OS-07 — Basic wh-questions: who, what, where, when and how
+OS-08 — First-person present verbs with concrete activities
+OS-09 — Second-person present and ordinary yes/no questions
+OS-10 — Nominal negation and fused negative copular forms
+OS-11 — Present verbal negation and contrast with nominal negatives
+OS-12 — Places, location, inessive -ы and living in a place
+OS-13 — Family vocabulary and independent demonstrative reference
+OS-14 — Existential ис, absence нӕй and possessive experiencer clitics
+OS-15 — Quantified nouns and oblique/genitive forms after numerals
+OS-16 — First-clause synthesis: place, person, possession and negation
+
+STAGE 2 — Noun phrases and cases
+OS-17 — Productive nominal plurals -тӕ and agreement-free noun phrases
+OS-18 — Singular/plural noun stems and vowel changes before suffixes
+OS-19 — Genitive in possession and quantified noun constructions
+OS-20 — Possessive proclitics мӕ/дӕ/йӕ and noun phrase scope
+OS-21 — Dative -ӕн, recipients and experiencers
+OS-22 — Inessive -ы and lexicalized locatives
+OS-23 — Allative -мӕ for goals and spatial endpoints
+OS-24 — Ablative -ӕй for origin, material, comparison and means
+OS-25 — Adessive -ыл, contact, time and governed expressions
+OS-26 — Comitative -имӕ and companions
+OS-27 — Equative -ау and adverbial comparison
+OS-28 — Personal pronouns across oblique cases
+OS-29 — Demonstratives ацы/уыцы and deictic distinctions
+OS-30 — Interrogative case paradigms, direction and source
+OS-31 — Spatial/postpositional expressions and case governance
+OS-32 — Noun and case synthesis in practical descriptions
+
+STAGE 3 — Verbal morphology and clause organization
+OS-33 — Present stem and regular person-number endings
+OS-34 — Common irregular present stems
+OS-35 — Pronoun omission, subject reference and focus
+OS-36 — Direct objects, object clitics and transitivity
+OS-37 — Wackernagel/second-position clitics and clitic clusters
+OS-38 — Word order and the limits of mechanical SOV templates
+OS-39 — Verb preverbs and aspectual contrasts
+OS-40 — Present habitual, ongoing and generic statements
+OS-41 — Simple future and future of the copula
+OS-42 — Past stems, past participles and stem alternations
+OS-43 — Transitive past inflection
+OS-44 — Intransitive past and auxiliary patterns
+OS-45 — Past versus present and discourse sequencing
+OS-46 — Present and past negation, question patterns
+OS-47 — Imperatives, prohibitives and requests
+OS-48 — Infinitives, purpose and complementation
+OS-49 — Conditional, optative and subjunctive forms
+OS-50 — Aspect, preverbs, polarity and tense synthesis
+
+STAGE 4 — Modification, comparison and quantification
+OS-51 — Qualifying adjectives and predicative contrast
+OS-52 — Comparative and superlative constructions
+OS-53 — Adverbs, manner and degree
+OS-54 — Cardinal numerals, counting over twenty and vigesimal patterns
+OS-55 — Ordinals, dates, ages and measured time
+OS-56 — Indefinite pronouns and quantifiers
+OS-57 — Negatives, universals and scope
+OS-58 — Reflexive and reciprocal reference
+OS-59 — Possession, kinship, alienable/inherent relations
+OS-60 — Numeral-case synthesis and larger noun phrases
+
+STAGE 5 — Multi-clause grammar and discourse
+OS-61 — Coordination, alternatives and contrast
+OS-62 — Complements with speech, knowing and thinking
+OS-63 — Relative and participial modification
+OS-64 — Temporal subordination, simultaneous and sequential actions
+OS-65 — Cause, purpose, result and consequence
+OS-66 — Real and hypothetical conditionals
+OS-67 — Reported statements and indirect questions
+OS-68 — Focus, information structure and clitic placement
+OS-69 — Register, honorific address, speech acts and discourse markers
+OS-70 — Oral narrative and contemporary written-language contrasts
+
+STAGE 6 — Lexical breadth and mature use
+OS-71 — Household, food, health and everyday life
+OS-72 — Landscape, highland ecology and place names
+OS-73 — Transport, time, directions and services
+OS-74 — Family, institutions and social roles
+OS-75 — Education, science and technical explanation
+OS-76 — Work, commerce and public administration
+OS-77 — History, literature, Nart traditions and cultural vocabulary
+OS-78 — Politics, law, media and contested regional terminology
+OS-79 — Abstract argumentation, uncertainty and evidence
+OS-80 — Digor recognition and deliberately labelled regional contrasts
+OS-81 — Idioms, figurative meaning, collocation and register
+OS-82 — Authentic spoken and written corpus backward validation
+
+REFERENCE STARTING POINTS
+- Ossetic Studies, interlinear literary Iron corpus: https://ossetic-studies.org/en/texts/iron
+- Encyclopaedia Iranica, Ossetic language history and grammar: https://www.iranicaonline.org/articles/ossetic/i-history-and-description/
+- A Georgian–Ossetian–Russian–English phrasebook (2017), used for early attested sentence patterns.
+- Wiktionary Ossetian Swadesh list, with Iron and Digor kept distinct: https://en.wiktionary.org/wiki/Appendix:Ossetian_Swadesh_list
+- Omniglot, Iron Ossetian numerals: https://www.omniglot.com/language/numbers/ossetian.htm
+
+QUALITY NOTE
+A small number of natural variants may be equally grammatical. EnglishPrompt nevertheless selects one default target as required by Polyglot's exact-match model. The seed should be reviewed before large-scale uncontrolled morphological expansion; no native-speaker validation is claimed.
