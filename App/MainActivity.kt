@@ -351,7 +351,6 @@ fun StudyScreen(context: Context) {
                         staged.copyTo(importedFile, overwrite = true)
                         staged.delete()
                         cards = loadCardsFromCsv(context)
-                        if (replacing) resetCounters()
                         languageWeights = cards.map { it.language }.distinct().associateWith {
                             preferences.getInt("language_weight_$it", 100)
                         }
