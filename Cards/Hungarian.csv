@@ -84,10 +84,10 @@
 500082,Hungarian,to read,olvasni,,verb
 500083,Hungarian,letter,levél,,noun
 500084,Hungarian,I read a book.,Olvasok egy könyvet.,,sentence
-500085,Hungarian,She reads a letter.,Levelet olvas.,,sentence
+500085,Hungarian,She reads a letter.,Olvas egy levelet.,,sentence
 500086,Hungarian,We read books.,Könyveket olvasunk.,,sentence
 500087,Hungarian,to write,írni,,verb
-500088,Hungarian,I write a letter.,Levelet írok.,,sentence
+500088,Hungarian,I write a letter.,Írok egy levelet.,,sentence
 500089,Hungarian,They write.,Írnak.,,sentence
 500090,Hungarian,to eat,enni,,verb
 500091,Hungarian,I eat an apple.,Eszem egy almát.,,sentence
@@ -104,7 +104,7 @@
 500102,Hungarian,They like the city.,Szeretik a várost.,,sentence
 500103,Hungarian,to work,dolgozni,,verb
 500104,Hungarian,I work.,Dolgozom.,,sentence
-500105,Hungarian,She works in the city.,A városban dolgozik.,,sentence
+500105,Hungarian,She works in the city.,Dolgozik a városban.,,sentence
 500106,Hungarian,I see the house.,Látom a házat.,,sentence
 500107,Hungarian,You see the book. (singular informal),Látod a könyvet.,,sentence
 500108,Hungarian,He / she sees the car.,Látja az autót.,,sentence
@@ -514,7 +514,7 @@
 500512,Hungarian,The student answers the question.,A diák válaszol a kérdésre.,,sentence
 500513,Hungarian,I am listening to music.,Zenét hallgatok.,,sentence
 500514,Hungarian,She hears the birds.,Hallja a madarakat.,,sentence
-500515,Hungarian,We are watching a film.,Filmet nézünk.,,sentence
+500515,Hungarian,We are watching a film.,Nézünk egy filmet.,,sentence
 500516,Hungarian,I found the key.,Megtaláltam a kulcsot.,,sentence
 500517,Hungarian,The child is looking at the picture.,A gyerek a képet nézi.,,sentence
 500518,Hungarian,I open the window.,Kinyitom az ablakot.,,sentence
@@ -542,7 +542,7 @@
 500540,Hungarian,We choose the red car.,A piros autót választjuk.,,sentence
 500541,Hungarian,I pay by card.,Kártyával fizetek.,,sentence
 500542,Hungarian,The shop sells bread.,A bolt kenyeret árul.,,sentence
-500543,Hungarian,I send a letter to my friend.,Levelet küldök a barátomnak.,,sentence
+500543,Hungarian,I send a letter to my friend.,Küldök egy levelet a barátomnak.,,sentence
 500544,Hungarian,She receives a letter.,Kap egy levelet.,,sentence
 500545,Hungarian,They are building a house.,Házat építenek.,,sentence
 500546,Hungarian,I repair the bicycle.,Megjavítom a kerékpárt.,,sentence
