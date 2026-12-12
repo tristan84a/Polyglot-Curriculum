@@ -29,10 +29,10 @@ Checkpoint: Stage 11 FR-90–FR-94 now introduced, with 102 new FR-94 cards (101
 GERMAN
 ID allocation: 200000-299999
 CSV: Cards/German.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established/seed deck; 982 cards; current used IDs 200000–200981.
 Syllabus: Syllabi/Polyglot_German_Syllabus_v0.3.txt
-Frontier: DE-81 — Other common subordinating conjunctions
-Checkpoint: Condensed the DE-71–DE-80 pre-live expansion from 250 to 130 existing cards, renumbered contiguously as 200750–200879; first 750 cards unchanged. Retained representative strong Präteritum, register contrasts, Plusquamperfekt, past narration, coordination, dass, weil, wenn, als and obwohl. Deferred vocabulary can return in the widening spiral. Continue at DE-81.
+Frontier: DE-86 — Relative pronouns: nominative (DE-85 main/subordinate-clause synthesis reached)
+Checkpoint: Added 102 cards (200880–200981) spanning DE-81–DE-85: da, bis, bevor, nachdem, während, seitdem, sobald, sofern, solange, damit and indirect questions; finite-final placement, modal/infinitive brackets, Perfekt/Plusquamperfekt and passive compounds, and mixed clause synthesis. Earlier 880 cards remain unchanged. These new cards use standard German subordinate-clause commas. Continue at DE-86; reinforce subordinate-clause syntax longitudinally.
 
 JAPANESE
 ID allocation: 300000-399999
