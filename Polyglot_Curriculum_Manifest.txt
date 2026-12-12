@@ -137,10 +137,10 @@ Checkpoint: Established deck with V2, case government, noun/adjective agreement,
 ITALIAN
 ID allocation: 1600000-1699999
 CSV: Cards/Italian.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established deck;  446 cards; used IDs 1600000-1600445.
 Syllabus: Syllabi/Polyglot_Italian_Syllabus_v0.1.txt
-Frontier: IT-28 — Everyday noun-phrase synthesis
-Checkpoint: Original 100-card seed preserved. Expansion adds -ere/-ire conjugations including -isc-, present-tense reinforcement, noun/adjective plurals, articles, possessives, demonstratives, numbers, basic prepositions, andare/venire, existential c'è/ci sono, and avere expressions. Continue noun-phrase synthesis before moving into direct-object clitics.
+Frontier: IT-33 — Ci and ne: first productive uses
+Checkpoint: IT-28 through IT-32 introduced and developed: noun-phrase synthesis, direct-object clitics, recipients and indirect-object clitics, piacere/experiencer constructions, and reflexive/pronominal verbs with the present-tense reflexive paradigm. Reinforce all strands longitudinally and continue at IT-33.
 
 SERBIAN
 ID allocation: 1700000-1799999
