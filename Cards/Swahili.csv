@@ -399,3 +399,102 @@
 2900397,Swahili,The doors of these two houses are red.,Milango ya nyumba hizi mbili ni myekundu.,,sentence
 2900398,Swahili,All my books are in this house.,Vitabu vyangu vyote viko katika nyumba hii.,,sentence
 2900399,Swahili,How many of these cars are new?,Magari mangapi kati ya haya ni mapya?,,sentence
+2900400,Swahili,to open,kufungua,,verb
+2900401,Swahili,to close,kufunga,,verb
+2900402,Swahili,to carry,kubeba,,verb
+2900403,Swahili,to wash,kuosha,,verb
+2900404,Swahili,to choose,kuchagua,,verb
+2900405,Swahili,to search for,kutafuta,,verb
+2900406,Swahili,to sell,kuuza,,verb
+2900407,Swahili,to receive,kupokea,,verb
+2900408,Swahili,I am opening the window.,Ninafungua dirisha.,,sentence
+2900409,Swahili,The child is closing the door.,Mtoto anafunga mlango.,,sentence
+2900410,Swahili,We are carrying three bags.,Tunabeba mifuko mitatu.,,sentence
+2900411,Swahili,She is washing the cups.,Anaosha vikombe.,,sentence
+2900412,Swahili,They sell fruit at the market.,Wanauza matunda sokoni.,,sentence
+2900413,Swahili,I am looking for a new house.,Ninatafuta nyumba mpya.,,sentence
+2900414,Swahili,He is reading a letter.,Anasoma barua.,,sentence
+2900415,Swahili,We are choosing two books.,Tunachagua vitabu viwili.,,sentence
+2900416,Swahili,The children are eating mangoes.,Watoto wanakula maembe.,,sentence
+2900417,Swahili,My sister is buying rice.,Dada yangu ananunua mchele.,,sentence
+2900418,Swahili,The teacher is writing a letter.,Mwalimu anaandika barua.,,sentence
+2900419,Swahili,I do not sell cars.,Siuzi magari.,,sentence
+2900420,Swahili,She does not read newspapers.,Hasomi magazeti.,,sentence
+2900421,Swahili,Do you wash these cups?,Unaosha vikombe hivi?,,sentence
+2900422,Swahili,What are you carrying?,Unabeba nini?,,sentence
+2900423,Swahili,to help,kusaidia,,verb
+2900424,Swahili,to call (a person),kuita,,verb
+2900425,Swahili,to visit,kutembelea,,verb
+2900426,Swahili,to greet,kusalimia,,verb
+2900427,Swahili,to follow,kufuata,,verb
+2900428,Swahili,to wait for,kusubiri,,verb
+2900429,Swahili,to know (a person or fact),kujua,,verb
+2900430,Swahili,You see me.,Unaniona.,,sentence
+2900431,Swahili,He sees me.,Ananiona.,,sentence
+2900432,Swahili,They see me.,Wananiona.,,sentence
+2900433,Swahili,I see you.,Ninakuona.,,sentence
+2900434,Swahili,She sees you.,Anakuona.,,sentence
+2900435,Swahili,We see you.,Tunakuona.,,sentence
+2900436,Swahili,I see him.,Ninamwona.,,sentence
+2900437,Swahili,You see her.,Unamwona.,,sentence
+2900438,Swahili,They see him.,Wanamwona.,,sentence
+2900439,Swahili,He sees us.,Anatuona.,,sentence
+2900440,Swahili,You see us.,Unatuona.,,sentence
+2900441,Swahili,I see you all.,Ninawaona.,,sentence
+2900442,Swahili,We see them.,Tunawaona.,,sentence
+2900443,Swahili,She helps me.,Ananisaidia.,,sentence
+2900444,Swahili,I help you.,Ninakusaidia.,,sentence
+2900445,Swahili,We help him.,Tunamsaidia.,,sentence
+2900446,Swahili,They help us.,Wanatusaidia.,,sentence
+2900447,Swahili,I am waiting for you.,Ninakusubiri.,,sentence
+2900448,Swahili,She is waiting for them.,Anawasubiri.,,sentence
+2900449,Swahili,He is calling me.,Ananiita.,,sentence
+2900450,Swahili,We are calling her.,Tunamwita.,,sentence
+2900451,Swahili,Do you know me?,Unanijua?,,sentence
+2900452,Swahili,I do not know him.,Simjui.,,sentence
+2900453,Swahili,She does not see us.,Hatuoni.,,sentence
+2900454,Swahili,They do not help me.,Hawanisaidii.,,sentence
+2900455,Swahili,I do not understand you.,Sikuelewi.,,sentence
+2900456,Swahili,Do you hear us?,Unatusikia?,,sentence
+2900457,Swahili,We are visiting them.,Tunawatembelea.,,sentence
+2900458,Swahili,I greet you every morning.,Ninakusalimia kila asubuhi.,,sentence
+2900459,Swahili,I am following you.,Ninakufuata.,,sentence
+2900460,Swahili,I am opening it. (door),Ninaufungua.,,sentence
+2900461,Swahili,I am closing it. (door),Ninaufunga.,,sentence
+2900462,Swahili,We are carrying them. (bags),Tunaibeba.,,sentence
+2900463,Swahili,I am reading it. (book),Ninakisoma.,,sentence
+2900464,Swahili,She is reading them. (books),Anavisoma.,,sentence
+2900465,Swahili,I am washing it. (cup),Ninakiosha.,,sentence
+2900466,Swahili,We are washing them. (cups),Tunaviosha.,,sentence
+2900467,Swahili,He is opening it. (window),Analifungua.,,sentence
+2900468,Swahili,They are closing them. (windows),Wanayafunga.,,sentence
+2900469,Swahili,I am buying it. (car),Ninalinunua.,,sentence
+2900470,Swahili,We are selling them. (cars),Tunayauza.,,sentence
+2900471,Swahili,I am looking for it. (house),Ninaitafuta.,,sentence
+2900472,Swahili,She is looking for them. (houses),Anazitafuta.,,sentence
+2900473,Swahili,He is reading it. (letter),Anaisoma.,,sentence
+2900474,Swahili,They are reading them. (letters),Wanazisoma.,,sentence
+2900475,Swahili,I am drinking it. (water),Ninayanywa.,,sentence
+2900476,Swahili,We are eating them. (mangoes),Tunayala.,,sentence
+2900477,Swahili,I do not see it. (book),Sikioni.,,sentence
+2900478,Swahili,I do not see them. (cars),Siyaoni.,,sentence
+2900479,Swahili,Do you know it? (city),Unaujua?,,sentence
+2900480,Swahili,Do you see them? (trees),Unaiona?,,sentence
+2900481,Swahili,I am helping the child.,Ninamsaidia mtoto.,,sentence
+2900482,Swahili,She is greeting the teacher.,Anamsalimia mwalimu.,,sentence
+2900483,Swahili,We are visiting our friends.,Tunawatembelea rafiki zetu.,,sentence
+2900484,Swahili,The doctor is helping the children.,Daktari anawasaidia watoto.,,sentence
+2900485,Swahili,I am waiting for my brother.,Ninamsubiri kaka yangu.,,sentence
+2900486,Swahili,The children are following their mother.,Watoto wanamfuata mama yao.,,sentence
+2900487,Swahili,Do you know that woman?,Unamjua mwanamke yule?,,sentence
+2900488,Swahili,I do not know these people.,Siwajui watu hawa.,,sentence
+2900489,Swahili,I am reading this particular book.,Ninakisoma kitabu hiki.,,sentence
+2900490,Swahili,I am looking for that car.,Ninalitafuta gari lile.,,sentence
+2900491,Swahili,We are washing these two cups.,Tunaviosha vikombe hivi viwili.,,sentence
+2900492,Swahili,She is selling all those houses.,Anaziuza nyumba zile zote.,,sentence
+2900493,Swahili,I am closing this window.,Ninalifunga dirisha hili.,,sentence
+2900494,Swahili,They are carrying those three bags.,Wanaibeba mifuko ile mitatu.,,sentence
+2900495,Swahili,I am buying vegetables.,Ninanunua mboga.,,sentence
+2900496,Swahili,She is cooking rice.,Anapika wali.,,sentence
+2900497,Swahili,We are looking for work.,Tunatafuta kazi.,,sentence
+2900498,Swahili,The teacher knows all the students.,Mwalimu anawajua wanafunzi wote.,,sentence
