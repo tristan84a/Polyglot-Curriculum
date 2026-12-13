@@ -241,8 +241,8 @@ ID allocation: 2900000-2999999
 CSV: Cards/Swahili.csv
 Development: Established/seed deck; consult CSV for actual card count and used IDs.
 Syllabus: Syllabi/Polyglot_Swahili_Syllabus_v0.1.txt
-Frontier: SW-27 — Associative -a
-Checkpoint: Stage 2 complete through SW-23. Cards 2900222-2900304 establish SW-24 proximal demonstratives, SW-25 medial/distal demonstratives and SW-26 class-sensitive possessive stems (-angu, -ako, -ake, -etu, -enu, -ao). Stage 3 continues with associative -a. Earlier grammar and noun-class agreement remain active.
+Frontier: SW-31 — Direct lexical objects
+Checkpoint: Stage 3 complete through SW-30. Cards 2900222-2900304 establish SW-24 through SW-26 (demonstratives and class-sensitive possessives). Cards 2900305-2900399 establish SW-27 associative -a, SW-28 numeral agreement, SW-29 quantifiers, and SW-30 mixed noun-class agreement synthesis. Stage 4 begins with direct lexical objects. Earlier grammar remains active for spiral reinforcement.
 
 ALBANIAN
 ID allocation: 3000000-3099999
