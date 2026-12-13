@@ -14,3 +14,91 @@
 6200012,Slovak,He has a car.,Má auto.,,sentence
 6200013,Slovak,He has a red car.,Má červené auto.,,sentence
 6200014,Slovak,I see four cars.,Vidím štyri autá.,,sentence
+6200015,Slovak,woman,žena,,noun
+6200016,Slovak,child,dieťa,,noun
+6200017,Slovak,book,kniha,,noun
+6200018,Slovak,school,škola,,noun
+6200019,Slovak,city,mesto,,noun
+6200020,Slovak,dog,pes,,noun
+6200021,Slovak,cat,mačka,,noun
+6200022,Slovak,bread,chlieb,,noun
+6200023,Slovak,milk,mlieko,,noun
+6200024,Slovak,small,malý,,adjective
+6200025,Slovak,good,dobrý,,adjective
+6200026,Slovak,new,nový,,adjective
+6200027,Slovak,old,starý,,adjective
+6200028,Slovak,to be,byť,,verb
+6200029,Slovak,I,ja,,pronoun
+6200030,Slovak,you (singular),ty,,pronoun
+6200031,Slovak,he,on,,pronoun
+6200032,Slovak,she,ona,,pronoun
+6200033,Slovak,we,my,,pronoun
+6200034,Slovak,you (plural),vy,,pronoun
+6200035,Slovak,they (masculine personal),oni,,pronoun
+6200036,Slovak,they (other genders),ony,,pronoun
+6200037,Slovak,I am a doctor.,Som lekár.,,sentence
+6200038,Slovak,You are a student.,Si študent.,,sentence
+6200039,Slovak,student,študent,,noun
+6200040,Slovak,She is a doctor.,Je lekárka.,,sentence
+6200041,Slovak,We are at home.,Sme doma.,,sentence
+6200042,Slovak,You are here. (plural),Ste tu.,,sentence
+6200043,Slovak,They are here.,Sú tu.,,sentence
+6200044,Slovak,at home,doma,,adverb
+6200045,Slovak,here,tu,,adverb
+6200046,Slovak,to have,mať,,verb
+6200047,Slovak,I have a book.,Mám knihu.,,sentence
+6200048,Slovak,Do you have a car?,Máš auto?,,sentence
+6200049,Slovak,We have a dog.,Máme psa.,,sentence
+6200050,Slovak,They have a house.,Majú dom.,,sentence
+6200051,Slovak,to work,pracovať,,verb
+6200052,Slovak,I work.,Pracujem.,,sentence
+6200053,Slovak,You work.,Pracuješ.,,sentence
+6200054,Slovak,She works.,Pracuje.,,sentence
+6200055,Slovak,We work.,Pracujeme.,,sentence
+6200056,Slovak,You work. (plural),Pracujete.,,sentence
+6200057,Slovak,They work.,Pracujú.,,sentence
+6200058,Slovak,to read,čítať,,verb
+6200059,Slovak,I read.,Čítam.,,sentence
+6200060,Slovak,He reads.,Číta.,,sentence
+6200061,Slovak,We read.,Čítame.,,sentence
+6200062,Slovak,to live,bývať,,verb
+6200063,Slovak,I live here.,Bývam tu.,,sentence
+6200064,Slovak,to drink,piť,,verb
+6200065,Slovak,He drinks water.,Pije vodu.,,sentence
+6200066,Slovak,I am not a student.,Nie som študent.,,sentence
+6200067,Slovak,She is not here.,Nie je tu.,,sentence
+6200068,Slovak,I do not have a car.,Nemám auto.,,sentence
+6200069,Slovak,He does not work.,Nepracuje.,,sentence
+6200070,Slovak,We do not read.,Nečítame.,,sentence
+6200071,Slovak,yes,áno,,adverb
+6200072,Slovak,no,nie,,adverb
+6200073,Slovak,who,kto,,pronoun
+6200074,Slovak,what,čo,,pronoun
+6200075,Slovak,where,kde,,adverb
+6200076,Slovak,when,kedy,,adverb
+6200077,Slovak,why,prečo,,adverb
+6200078,Slovak,how,ako,,adverb
+6200079,Slovak,Who is here?,Kto je tu?,,sentence
+6200080,Slovak,What is this?,Čo je to?,,sentence
+6200081,Slovak,Where do you live?,Kde bývaš?,,sentence
+6200082,Slovak,When do you work?,Kedy pracuješ?,,sentence
+6200083,Slovak,Why are you here?,Prečo si tu?,,sentence
+6200084,Slovak,Is the book new?,Je kniha nová?,,sentence
+6200085,Slovak,The woman is tall.,Žena je vysoká.,,sentence
+6200086,Slovak,tall,vysoký,,adjective
+6200087,Slovak,The city is small.,Mesto je malé.,,sentence
+6200088,Slovak,The dog is old.,Pes je starý.,,sentence
+6200089,Slovak,The milk is good.,Mlieko je dobré.,,sentence
+6200090,Slovak,The water is cold.,Voda je studená.,,sentence
+6200091,Slovak,cold,studený,,adjective
+6200092,Slovak,a new house,nový dom,,phrase
+6200093,Slovak,a new book,nová kniha,,phrase
+6200094,Slovak,a new car,nové auto,,phrase
+6200095,Slovak,this house,tento dom,,phrase
+6200096,Slovak,this book,táto kniha,,phrase
+6200097,Slovak,this city,toto mesto,,phrase
+6200098,Slovak,The houses are big.,Domy sú veľké.,,sentence
+6200099,Slovak,The books are new.,Knihy sú nové.,,sentence
+6200100,Slovak,The cities are small.,Mestá sú malé.,,sentence
+6200101,Slovak,The students are young.,Študenti sú mladí.,,sentence
+6200102,Slovak,young,mladý,,adjective
