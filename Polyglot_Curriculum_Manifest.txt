@@ -470,7 +470,11 @@ Checkpoint: Seed introduces ជា classification, adjective predicates, មិ�
 SLOVAK
 ID allocation: 6200000-6299999
 CSV: Cards/Slovak.csv
-Development: Micro/seed deck; consult CSV for actual card count and used IDs.
+Development: Systematic seed deck; consult CSV for actual card count and used IDs.
+Reference: Contemporary standard Slovak; authentic orthography; InputHint blank.
+Syllabus: Syllabi/Polyglot_Slovak_Syllabus_v0.1.txt
+Frontier: SK-11 — Accusative direct objects
+Checkpoint: Original 15 micro cards preserved. Cards 6200015–6200102 establish core vocabulary, personal pronouns, byť, mať, present clauses, negation, questions, gender/animacy and initial nominative agreement. Accusative objects and numeral constructions occur as previews; reinforce earlier strands longitudinally.
 
 BURMESE
 ID allocation: 6300000-6399999
