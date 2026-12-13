@@ -39,7 +39,8 @@ ID allocation: 300000-399999
 CSV: Cards/Japanese.csv
 Development: Established/seed deck; consult CSV for actual card count and used IDs.
 Syllabus: Syllabi/Polyglot_Japanese_Syllabus_v0.4.txt
-Checkpoint: Established deck through plain forms, て-form systems, clause modification, modality and the opening of numbers/counters.
+Frontier: JA-99 — Basic counters (Stage 10 completed; Stage 11 counters introduced but not yet established)
+Checkpoint: The first 486 cards establish basic particles, polite and plain verb/adjective systems, existence, て-form constructions, noun and clause modification, reporting, reasons/contrast, nominalization and Stage 10 desire, ability, intention, obligation and advice. Cards 300486–300499 introduce numbers and counters for people, books and small/general objects; expand and consolidate these at JA-99 before proceeding to JA-100.
 
 POLISH
 ID allocation: 400000-499999
