@@ -1,0 +1,173 @@
+POLYGLOT SLOVAK SYLLABUS
+
+Version: 0.1
+Status: Current
+Charter version: 0.8
+Encoding: UTF-8
+Reference variety: contemporary standard Slovak (spisovná slovenčina)
+
+PURPOSE AND METHOD
+
+This syllabus governs the canonical sequence of Slovak introductions, not learner progress. Follow the Card Generation Protocol v1.0. Vocabulary, morphology, syntax and literacy develop together in a widening spiral. Introduce representative productive patterns before exceptions; do not exhaust every paradigm before moving forward. Use natural independent English prompts and one natural Slovak target. Default to informal singular address and masculine personal forms where gender is unspecified; label meaningful departures. Use authentic spelling and leave InputHint blank. Preserve the original 15 micro cards as previews of agreement, possession, accusative and numerals. Cards 6200015 onward form the systematic seed. The unit codes SK-01 onward are stable.
+
+STAGE 1 — FIRST WORDS AND CLAUSES
+
+SK-01 — Slovak orthography and sound structure
+Learn spelling through real words: á ä č ď é í ĺ ľ ň ó ô ŕ š ť ú ý ž; distinguish length, palatalization, diphthongs ia/ie/iu and syllabic r/l. Develop rhythmic shortening through actual morphology rather than assuming it is exceptionless.
+SK-02 — Core nouns
+Introduce people, places, objects, animals, food and time as reusable vocabulary.
+SK-03 — Core adjectives
+Size, colour, age, quality and other descriptive oppositions.
+SK-04 — Core verbs
+Dictionary infinitives in -ť and high-frequency actions; introduce vocabulary just in time.
+SK-05 — Personal pronouns and byť
+Som, si, je, sme, ste, sú; predicate nouns/adjectives, oni versus ony and natural subject omission.
+SK-06 — Basic present clauses
+Mať and representative present conjugation of pracovať; sample čítať, bývať, piť and other common verbs.
+SK-07 — Negation
+Ne- with verbs, nie som/si/je and related forms; simple negative answers.
+SK-08 — Questions
+Yes/no questions and kto, čo, kde, kam, kedy, prečo, ako, koľko; broaden longitudinally.
+
+STAGE 2 — NOUNS AND CASES
+
+SK-09 — Gender and animacy
+Masculine animate/inanimate, feminine and neuter; common ending cues and exceptions.
+SK-10 — Nominative agreement
+Adjectives, demonstratives and predicate agreement in singular and plural; masculine personal plural.
+SK-11 — Accusative direct objects
+Feminine -u, masculine animate genitive-like forms, inanimate nominative-like forms, neuter and plural agreement.
+SK-12 — Nominative plural patterns
+Develop common noun classes, masculine personal plurals and stem changes.
+SK-13 — Locative
+V/vo, na, o and pri; location and topic, common singular endings.
+SK-14 — Genitive
+Possession, origin, absence, do, z/zo, od, bez; avoid importing obligatory genitive of negation.
+SK-15 — Dative
+Recipients, beneficiaries, experiencers, k/ku and lexical government.
+SK-16 — Instrumental
+S/so accompaniment, instrument without preposition, selected complements.
+SK-17 — Case agreement and plural obliques
+Develop adjective and demonstrative paradigms alongside common noun patterns.
+SK-18 — Declension classes and alternations
+Representative chlap, hrdina, dub, stroj, žena, ulica, dlaň, kosť, mesto, srdce, vysvedčenie, dievča patterns; vowel loss and length alternations. Vocative remnants as lexical address forms, not a productive seventh case.
+SK-19 — Case synthesis
+Contrast direction/location and lexical government across six productive cases.
+
+STAGE 3 — PRESENT VERBS AND PARTICIPANTS
+
+SK-20 — Present conjugation
+Productive endings and stem families; rhythmic shortening and irregular high-frequency verbs.
+SK-21 — Reflexive sa and si
+Inherent reflexives, reflexive/reciprocal meanings and dative si.
+SK-22 — Modal verbs
+Môcť, musieť, chcieť, smieť, vedieť with infinitives; treba and other impersonal expressions.
+SK-23 — Imperatives
+Informal singular, plural/formal, irregular forms and negative commands.
+SK-24 — Possessives
+Môj, tvoj, jeho, jej, náš, váš, ich; subject-coreferential svoj.
+SK-25 — Personal pronoun cases
+Short and long forms, prepositional forms and emphasis.
+SK-26 — Clitic placement
+Second-position tendencies, sa/si, short object pronouns and natural clusters.
+SK-27 — Present and participant synthesis
+
+STAGE 4 — TIME, ASPECT AND MOTION
+
+SK-28 — Past tense
+L-participle agreement and som/si/sme/ste; no third-person auxiliary.
+SK-29 — Past negation and questions
+Combine auxiliaries, participles and clitics in natural order.
+SK-30 — Aspect introduction
+Imperfective process/habit versus perfective bounded event; common pairs.
+SK-31 — Imperfective future
+Budem + infinitive; motion exceptions such as pôjdem.
+SK-32 — Perfective future
+Present morphology with future reference; contrast analytic future.
+SK-33 — Motion verbs
+Ísť/chodiť, niesť/nosiť, viesť/vodiť, viezť/voziť and travel expressions.
+SK-34 — Prefixed motion
+Prísť, odísť, vojsť, vyjsť, prejsť and related forms.
+SK-35 — Aspect and derivation
+Prefixal/suffixal pairs, secondary imperfectives, lexical differences.
+SK-36 — Time/aspect synthesis
+
+STAGE 5 — QUANTITY AND DESCRIPTION
+
+SK-37 — Cardinal numerals
+Gendered jeden/dva and masculine personal forms dvaja/traja/štyria.
+SK-38 — Numeral government
+Two through four versus five and above; nominative/accusative patterns, genitive plural and oblique agreement.
+SK-39 — Ordinals, dates and clock time
+SK-40 — Measures, fractions and approximation
+SK-41 — Comparative adjectives
+Productive -ší/-ejší, stem changes and irregular lepší, horší, väčší, menší.
+SK-42 — Superlatives
+Naj- with comparative forms.
+SK-43 — Comparative syntax and adverbs
+Ako, než, o + measure; comparative adverbs.
+SK-44 — Quantifier and comparison synthesis
+
+STAGE 6 — COMPLEX CLAUSES AND DISCOURSE
+
+SK-45 — Coordination
+A, ale, alebo, ani, či; punctuation in natural written clauses.
+SK-46 — Complement clauses
+Že, či and embedded questions.
+SK-47 — Purpose and desired events
+Aby clauses and infinitive alternatives.
+SK-48 — Relative clauses
+Ktorý, čo, kde; case and antecedent agreement.
+SK-49 — Temporal clauses
+Keď, kým, predtým než, odkedy.
+SK-50 — Cause, result and concession
+Pretože, lebo, keďže, takže, hoci, aj keď.
+SK-51 — Conditional morphology
+By with l-participle and person auxiliaries; clitic order.
+SK-52 — Conditional clauses
+Ak, keby; real, hypothetical and counterfactual contexts.
+SK-53 — Indefinites and negative concord
+Niekto, niečo, nikto, nič, nijaký, žiadny; multiple negatives.
+SK-54 — Information structure
+Topic/focus, neutral word order, contrast and omission.
+SK-55 — Complex-clause synthesis
+
+STAGE 7 — ADVANCED VERBAL AND NOMINAL GRAMMAR
+
+SK-56 — Passive participles and passive clauses
+SK-57 — Reflexive passive and impersonal constructions
+SK-58 — Verbal nouns and deverbal adjectives
+SK-59 — Participial constructions and register
+SK-60 — Resultative and state expressions
+SK-61 — Lexical case government and preposition contrasts
+SK-62 — Advanced aspect, iteration and modality
+SK-63 — Derivation: diminutives, agent nouns and adjective formation
+SK-64 — Advanced declension, loanwords and proper names
+SK-65 — Rhythm, length and morphophonological exceptions
+SK-66 — Advanced grammar synthesis
+
+STAGE 8 — REGISTER AND LEXICAL BREADTH
+
+SK-67 — Formal address and social conventions
+Vy with appropriate agreement, titles and requests.
+SK-68 — Spoken standard and colloquial variation
+Distinguish standard targets from explicitly labelled regional/colloquial forms.
+SK-69 — Idioms, collocations and particles
+SK-70 — Education and work
+SK-71 — Commerce, finance and housing
+SK-72 — Government, law and public institutions
+SK-73 — History, society and politics
+SK-74 — Science, engineering and technology
+SK-75 — Health, environment and geography
+SK-76 — Literature, arts and media
+SK-77 — Argumentation, reporting and abstract prose
+SK-78 — Integrated educated-adult usage
+
+STAGE 9 — LONGITUDINAL DEVELOPMENT
+
+SK-79 — Authentic-language gap analysis
+Sample diverse contemporary Slovak speech and writing; identify productive lexical, morphological, syntactic and register gaps. Decompose opaque constructions into independent natural cards.
+SK-80 — Continuing backward validation
+Expand phraseology, semantic precision, rare forms and specialized vocabulary indefinitely. No fixed terminal card count.
+
+The syllabus is an introduction map. Earlier units remain active after the frontier advances; useful later previews do not independently advance it.
