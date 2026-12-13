@@ -240,10 +240,10 @@ Checkpoint: Cards 2800000-2800014 remain the standardized micro opening. Cards 2
 SWAHILI
 ID allocation: 2900000-2999999
 CSV: Cards/Swahili.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established deck; 499 cards; used IDs 2900000–2900498.
 Syllabus: Syllabi/Polyglot_Swahili_Syllabus_v0.1.txt
-Frontier: SW-31 — Direct lexical objects
-Checkpoint: Stage 3 complete through SW-30. Cards 2900222-2900304 establish SW-24 through SW-26 (demonstratives and class-sensitive possessives). Cards 2900305-2900399 establish SW-27 associative -a, SW-28 numeral agreement, SW-29 quantifiers, and SW-30 mixed noun-class agreement synthesis. Stage 4 begins with direct lexical objects. Earlier grammar remains active for spiral reinforcement.
+Frontier: SW-35 — Reflexive -ji-
+Checkpoint: Stage 3 complete through SW-30 (cards 2900000–2900399). Cards 2900400–2900498 establish SW-31 direct lexical objects, SW-32 person object markers, SW-33 nonhuman noun-class object markers and SW-34 overt noun phrases with object marking, contrasting ordinary indefinite objects with salient/specific and human objects. Continue with reflexive -ji- and participant synthesis. Earlier agreement and present-tense grammar remain active.
 
 ALBANIAN
 ID allocation: 3000000-3099999
