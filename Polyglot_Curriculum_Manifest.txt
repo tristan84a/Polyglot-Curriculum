@@ -55,8 +55,8 @@ ID allocation: 500000-599999
 CSV: Cards/Hungarian.csv
 Development: Established/seed deck; consult CSV for actual card count and used IDs.
 Syllabus: Syllabi/Polyglot_Hungarian_Syllabus_v0.2.txt
-Frontier: HU-74 — Comparative adjectives (continued systematic development)
-Checkpoint: The expansion adds everyday vocabulary, natural location and direction, lexical verbs in -ni, case-governed constructions, definite/indefinite verb contrasts, questions, possession, quantity and temporal expressions. Earlier cards preview comparatives and later grammar; the main frontier remains in Stage 10.
+Frontier: HU-78 — Duration, frequency, and temporal case expressions
+Checkpoint: HU-74–HU-77 now systematically extend comparatives, superlatives, clock time, dates, weekdays, months, seasons, and calendar usage, with natural sentence reinforcement. HU-78 temporal duration and frequency is next; earlier grammar remains active in the widening spiral.
 
 TURKISH
 ID allocation: 600000-699999
