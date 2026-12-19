@@ -16,7 +16,10 @@ Use contemporary Standard Bulgarian in Cyrillic. Targets retain ordinary Bulgari
 SEED CHECKPOINT
 4700000–4700014: Original micro deck left intact. Its finite present, feminine definite article, adjective agreement and direct-object sentences preview later chapters.
 4700015–4700158: 144 added seed cards. Opens basic nouns/adjectives, personal pronouns, present съм, noun gender/number, definiteness, simple negation and ли questions, demonstratives and interrogatives, имам/нямам, present lexical verbs, subject omission, locations, possessives, numeral noun phrases, masculine full/short article in written Bulgarian, and first да-complements with искам/мога.
-Next frontier: BG-24 — Expand да-complement clauses, polarity, person changes and modal verbs, then move toward richer direct objects and aspectual partners.
+
+CURRENT CHECKPOINT
+4700159–4700266: 108 new cards (267 total) establish BG-24–BG-27: broaden да complements with modal and other predicates, distinguish same- and different-subject complements and polarity, introduce the full sets of direct and indirect object clitics, and practice basic placement in simple clauses and complements. Dative-governing verbs receive independent examples; ѝ is retained in standard orthography. Selected aspectual and reflexive forms remain previews.
+Next frontier: BG-28 — Clitic placement, clusters and doubled objects.
 
 CANONICAL INTRODUCTION MAP
 BG-01 — Cyrillic spelling and characteristic letters ъ, ь, щ, ю, я
@@ -120,7 +123,7 @@ BG-98 — Complex discourse, argumentation and stylistic variation
 BG-99 — Educated-adult vocabulary and authentic-language gap validation
 
 NEXT GENERATION
-At BG-24, move from familiar want/can + да examples to independent person contrasts and polarity, then establish object clitics, reflexives and aspect. Continue reusing present clauses, noun phrases, articles and vocabulary in increasingly varied contexts. Once the map is broadly introduced, sample modern real Bulgarian writing and speech, find productive gaps and add minimal natural cards; do not artificially end the curriculum at BG-99.
+At BG-28, build on the introduced direct- and indirect-object clitics through systematic placement contrasts, clusters and doubled objects, then establish reflexives and aspect in their scheduled units. Continue reusing present clauses, noun phrases, articles and vocabulary in increasingly varied contexts. Once the map is broadly introduced, sample modern real Bulgarian writing and speech, find productive gaps and add minimal natural cards; do not artificially end the curriculum at BG-99.
 
 AMENDMENT HISTORY
 v0.1 — First Bulgarian systematic syllabus and seed expansion, preserving the original micro cards.

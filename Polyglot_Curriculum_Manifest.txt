@@ -363,11 +363,11 @@ Development: Micro/seed deck; consult CSV for actual card count and used IDs.
 BULGARIAN
 ID allocation: 4700000-4799999
 CSV: Cards/Bulgarian.csv
-Development: Systematic seed; 159 cards through 4700158; original 15 micro cards unchanged.
+Development: Established seed deck; 267 cards; used IDs 4700000–4700266.
 Reference: Contemporary Standard Bulgarian (Bulgaria), Cyrillic orthography.
 Syllabus: Syllabi/Polyglot_Bulgarian_Syllabus_v0.1.txt
-Frontier: BG-24 — да complement clauses after wanting, being able and other predicates
-Checkpoint: 144 new cards establish basic gender/article and plural agreement, present съм and lexical verbs, negation, ли questions, possession, pronoun omission, numeral phrases, written masculine definite article forms and preview modal + да patterns. Continue BG-24 systematically.
+Frontier: BG-28 — Clitic placement, clusters and doubled objects
+Checkpoint: Original 159 cards preserved. Cards 4700159–4700266 introduce BG-24–BG-27: expanded да complements with искам, мога, трябва and other predicates, same- and different-subject complements, polarity, direct-object clitics ме/те/го/я/ни/ви/ги and indirect-object clitics ми/ти/му/ѝ/ни/ви/им, including verbs that govern the dative. Basic clitic placement in affirmative, negative, interrogative and да clauses is active; clusters and doubled objects remain for BG-28. Earlier nominal and verbal systems remain active; selected aspectual and reflexive forms are previews.
 
 INDONESIAN
 ID allocation: 4800000-4899999
