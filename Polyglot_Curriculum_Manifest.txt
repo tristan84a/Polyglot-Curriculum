@@ -21,10 +21,10 @@ Each entry below records the permanent ID allocation and authoritative CSV path.
 FRENCH
 ID allocation: 100000-199999
 CSV: Cards/French.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established deck; 1452 cards; used IDs 100000–101451.
 Syllabus: Syllabi/Polyglot_French_Syllabus_v0.3.txt
-Frontier: FR-95 — Subjunctive after conjunctions
-Checkpoint: Stage 11 FR-90–FR-94 now introduced, with 102 new FR-94 cards (101240–101341) covering indicative/subjunctive contrasts for affirmation, negation and questions, certainty and doubt, possibility/probability, evaluative judgment, and selected past subjunctive previews. Existing 1240 cards preserved. Continue at FR-95 (subjunctive after conjunctions).
+Frontier: FR-100 — Faire + infinitive
+Checkpoint: Existing 1342 cards preserved. Cards 101342–101451 introduce FR-95–FR-99: subjunctive conjunctions (purpose, concession, temporal limits, conditions, fear and absence), controlled indicative/subjunctive contrasts including après que/avant que, relative clauses and assertion versus desire, integrated subjunctive practice, verb-governed bare/à/de infinitives and prepositional infinitives including anterior après avoir/être. Earlier moods, clitics, tenses and vocabulary remain active; the past subjunctive retains its earlier preview status, while compound infinitives are introduced in useful contexts. Optional expletive ne is omitted in the new conjunction examples; the causative faire construction is next.
 
 GERMAN
 ID allocation: 200000-299999
