@@ -24,7 +24,11 @@ COURSE-WIDE RULES
 
 MICRO DECK AND SEED
 
-The original 15 micro cards 3200000–3200014 are preserved. The 94 added cards 3200015–3200108 open pronouns, zijn, de/het, adjective -e, plurals, negation, questions, present verbs and initial V2, with useful new vocabulary. The next active frontier is NL-15 (infinitives and citation forms); micro cards preview later grammar without marking it established.
+The original 15 micro cards 3200000–3200014 are preserved. The 94 added cards 3200015–3200108 open pronouns, zijn, de/het, adjective -e, plurals, negation, questions, present verbs and initial V2, with useful new vocabulary. Micro and seed cards preview later grammar without marking it established.
+
+CURRENT CHECKPOINT
+
+Cards 3200109–3200217 extend the original 109-card seed to 218 cards, introducing NL-15–NL-19 through lexical infinitives, regular present person/number contrasts, stem spelling, common irregular present verbs, niet/geen and polar questions including jij inversion. Earlier nominal topics remain active. The next active frontier is NL-20 (question words); prior content-question and V2 examples remain previews for systematic development.
 
 STAGE 1 — NOMINAL FOUNDATIONS
 

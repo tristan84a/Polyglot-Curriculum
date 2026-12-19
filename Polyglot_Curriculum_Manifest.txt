@@ -262,8 +262,11 @@ Checkpoint: Original 15 micro cards preserved; expanded to 100 cards with pronou
 DUTCH
 ID allocation: 3200000-3299999
 CSV: Cards/Dutch.csv
-Development: Micro/seed deck; consult CSV for actual card count and used IDs.
-Notes: Syllabus: Syllabi/Polyglot_Dutch_Syllabus_v0.1.txt. Frontier: NL-15 — Infinitives and citation forms.
+Development: Established seed deck; 218 cards; used IDs 3200000–3200217.
+Reference: Contemporary Netherlands Standard Dutch; Belgian Standard Dutch and regional usage introduced later.
+Syllabus: Syllabi/Polyglot_Dutch_Syllabus_v0.1.txt
+Frontier: NL-20 — Question words
+Checkpoint: Original 109 cards preserved. Cards 3200109–3200217 introduce NL-15–NL-19: infinitives, representative regular present paradigms, stem spelling (long vowels, doubled consonants, v/f and z/s alternations), common irregular verbs zijn, hebben, gaan, doen and zien, and present-tense niet/geen and polar inversion (including the jij -t rule). Earlier noun-phrase patterns recur; content questions and broader V2 remain previews for NL-20 onward.
 
 THAI
 ID allocation: 3300000-3399999
