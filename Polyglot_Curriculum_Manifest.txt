@@ -495,7 +495,11 @@ Development: Micro/seed deck; consult CSV for actual card count and used IDs.
 SINHALA
 ID allocation: 6500000-6599999
 CSV: Cards/Sinhala.csv
-Development: Micro/seed deck; consult CSV for actual card count and used IDs.
+Development: Systematic seed deck; 125 cards; used IDs 6500000–6500124.
+Reference: Contemporary standard written Sinhala (Sri Lanka); colloquial Sinhala is explicitly marked and sequenced separately because of diglossia.
+Syllabus: Syllabi/Polyglot_Sinhala_Syllabus_v0.1.txt
+Frontier: SI-16 — Verbal polar questions and interrogative focus
+Checkpoint: Original 15 micro cards preserved; 110 additions (6500015–6500124) open SI-01–SI-15: nouns and adjectives, definiteness, demonstratives, plurals and inanimate counted nouns, SOV order, written present agreement, common stems, animate subject number, directional dative, locative forms and existence, dative possession, genitive possession, negation and nominal/existential polar questions. Written register remains unmarked; colloquial morphology and register contrasts are planned for later development. Next advance verbal questions and interrogative focus, with continued reinforcement of earlier structures.
 
 KAZAKH
 ID allocation: 6600000-6699999
