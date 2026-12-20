@@ -1,0 +1,143 @@
+POLYGLOT MACEDONIAN SYLLABUS
+
+Version: 0.1
+Status: Current
+Encoding: UTF-8
+Charter: 0.8
+Card Generation Protocol: 1.0
+Language: Macedonian (македонски јазик)
+Reference variety: Contemporary Standard Macedonian (North Macedonia) in standard Cyrillic
+
+PURPOSE
+Graduate the original 15-card micro deck into systematic Macedonian development, retaining the micro cards in place. This syllabus is a canonical map of introductions, not a set of sealed lessons. Earlier structures should continue to recur when new structures are opened. Prompts must be independent, natural and preferably unambiguous under the existing single-target card schema.
+
+REFERENCE AND AUTHORING CONVENTIONS
+Write modern standard Macedonian in Cyrillic. Preserve the characteristic graphemes ѓ, ќ, ѕ, љ, њ, џ and ј and normal orthography and punctuation. InputHint remains blank. Modern Macedonian has no productive infinitive: cite verbs as first-person singular present (читам, работам, гледам). Independent personal pronouns are often omitted when person is clear from verb morphology, but overt pronouns can serve paradigm teaching and contrast. Three genders and plural determine adjective/article agreement. The unmarked postposed definite article series (-от/-та/-то/-те) is the first productive series; proximal (-ов/-ва/-во/-ве) and distal (-он/-на/-но/-не) are separate later introductions, not interchangeable generic definite markers. Definiteness can trigger object clitic doubling, as the micro card Ја гледам куќата. shows. Macedonian lacks the productive nominal case system familiar from Russian and Serbian, but retains stressed and clitic object pronouns. Treat ја/го/ги etc. and indirect-object clitics systematically after direct objects are established. Neutral present statements are commonly SVO with predictable clitic placement; avoid artificially imposing English pronouns and word order. Да + finite verb replaces many English infinitives, while negation commonly uses не and polar questions may use дали or intonation. Deal with aspect, past tense, analytical perfects, evidentiality and word-order pragmatics in later units. Default to Macedonian rather than Bulgarian or Serbian forms. Unqualified personal prompts use informal singular and default masculine where gender is not specified; clarify in English when needed.
+
+CURRENT SEED CHECKPOINT
+6700000–6700014: The untouched 15-card micro deck includes concrete nouns, adjectives, four, copular predication, article agreement, object-clitic doubling and possession.
+6700015–6700126: 112 systematic additions establish MK-01–MK-15: orthographic vocabulary, nouns, adjectives, independent pronouns, present сум, predication and agreement, unmarked postposed articles, basic plurals, present имам, negation, question words, demonstratives, location and common present verbs. Some systematic units are intentionally opened rather than exhausted, and micro examples preview later material.
+Next frontier: MK-16 — Subject omission and present-clause synthesis.
+
+STAGE 1 — SCRIPT, PREDICATION AND NOUN PHRASES
+MK-01 — Cyrillic spelling, letter-to-sound patterns and Macedonian-specific letters
+MK-02 — Core nouns: people, places, objects, animals and food
+MK-03 — Core adjectives: size, colour, quality and age
+MK-04 — Independent pronouns: јас, ти, тој, таа, тоа, ние, вие, тие
+MK-05 — Present сум: person and number
+MK-06 — Identification and predicative adjective sentences
+MK-07 — Noun gender and singular adjective agreement
+MK-08 — Neutral postposed definite articles: -от, -та, -то, -те
+MK-09 — Noun plurals and plural adjective agreement
+MK-10 — Possession with present имам and нема/немам
+MK-11 — Negation with не and simple copular predicates
+MK-12 — Polar and wh-questions: дали, кој, што, каде, како
+MK-13 — Demonstratives and basic reference: овој, оваа, ова; тој, таа, тоа
+MK-14 — Simple locations: тука, таму, дома, во and на
+MK-15 — Present verbs: читам, работам, гледам, јадам, пијам and first person patterns
+
+STAGE 2 — PRODUCTIVE SIMPLE CLAUSES
+MK-16 — Subject omission and natural present-clause synthesis
+MK-17 — Direct objects, definiteness and neutral word order
+MK-18 — Direct object clitics and doubling of specific/definite noun phrases
+MK-19 — Verbal negation and present questions
+MK-20 — Indirect-object clitics and dative recipients
+MK-21 — Object-clitic sequences, placement and doubling
+MK-22 — Possessive adjectives and determiners
+MK-23 — Basic numerals, counted nouns and numeral agreement
+MK-24 — Prepositions for location, direction and source
+MK-25 — Modals сака, може, мора with finite да clauses
+MK-26 — Subject changes and negation across да clauses
+MK-27 — Reflexive се and си, including lexical reflexives
+MK-28 — Synthesis of present tense, participants, objects and place
+
+STAGE 3 — DEIXIS, QUANTITY AND DESCRIPTION
+MK-29 — Three definite-article series: neutral -от, proximal -ов, distal -он
+MK-30 — Demonstratives and spatial/discourse deixis
+MK-31 — Plural stem types, irregular forms and noun-count patterns
+MK-32 — Ordinal numerals, dates and calendar terms
+MK-33 — Quantifiers, measures and approximations
+MK-34 — Manner, time, place and degree adverbs
+MK-35 — Comparison and superlatives: по- and нај-
+MK-36 — Negative concord and scope
+MK-37 — Strong/short pronouns and prepositional pronoun forms
+MK-38 — Noun phrase, quantity and reference synthesis
+
+STAGE 4 — TENSE, ASPECT, MOOD AND MOTION
+MK-39 — Imperfective and perfective aspect: lexical contrasts
+MK-40 — Future with ќе + finite present
+MK-41 — Negative future and future-in-the-past
+MK-42 — Imperfect past and background situations
+MK-43 — Aorist and bounded past events
+MK-44 — Aspect across aorist and imperfect
+MK-45 — L-participle and сум-perfect
+MK-46 — Analytical имам-perfect with verbal adjective
+MK-47 — Evidential, reported and inferential past distinctions
+MK-48 — Pluperfect and other relative-past constructions
+MK-49 — Conditions, hypothetical meanings and modality
+MK-50 — Imperatives and negative commands
+MK-51 — Aspectual prefixation, suffixation and verb meaning
+MK-52 — Motion verbs, prefixed motion and destination
+MK-53 — Iteration, habituality and change of state
+MK-54 — Permission, necessity, intention and probability
+MK-55 — Tense/aspect synthesis in short narrative contexts
+
+STAGE 5 — CLAUSES AND INFORMATION STRUCTURE
+MK-56 — Coordination: и, а, но, или and related connectors
+MK-57 — Complement clauses with дека and дали
+MK-58 — Subordinate да clauses, purpose and subject control
+MK-59 — Relative clauses, including кој/што and agreement
+MK-60 — Temporal clauses: кога, додека, пред да, откако
+MK-61 — Cause, result and purpose subordinate clauses
+MK-62 — Real and hypothetical conditions
+MK-63 — Contrast, concession and alternatives
+MK-64 — Reported speech and embedded questions
+MK-65 — Topic, focus, contrast and word order
+MK-66 — Advanced clitic placement and discourse doubling
+MK-67 — Passive, reflexive passive and impersonal patterns
+MK-68 — Participles, verbal adjectives and verbal nouns
+MK-69 — Connected-discourse synthesis
+
+STAGE 6 — LEXICAL, REGISTER AND CULTURAL BREADTH
+MK-70 — Family, social life and relationships
+MK-71 — Household, buildings and domestic life
+MK-72 — Food, cooking and dining
+MK-73 — Shops, services and transactions
+MK-74 — Clothes, colours and physical description
+MK-75 — Anatomy, health and healthcare
+MK-76 — Transport, travel and directions
+MK-77 — Cities, neighbourhoods and public infrastructure
+MK-78 — Weather, landscapes and natural environment
+MK-79 — Employment, professions and workplaces
+MK-80 — Education, research and academic life
+MK-81 — Technology and digital communication
+MK-82 — Dates, clock time, schedules and routines
+MK-83 — Emotions, opinions and social nuance
+MK-84 — Government, law and civic institutions
+MK-85 — History, geography and society of North Macedonia
+MK-86 — News, media and public debate
+MK-87 — Economics, banking and finance
+MK-88 — Science, engineering and mathematics
+MK-89 — Arts, literature, music and film
+MK-90 — Collocations, idioms and pragmatic particles
+MK-91 — Politeness, formal address and social register
+MK-92 — Spoken versus edited standard language
+MK-93 — Dialects and regional variation
+MK-94 — Bulgarian and Serbian contrasts, explicitly labelled
+MK-95 — Standard spelling, accent/stress and pronunciation traps
+MK-96 — Productive derivation and word families
+MK-97 — Abstract argumentation and domain terminology
+MK-98 — Extended narrative and stylistic control
+MK-99 — Educated-adult vocabulary and grammar synthesis
+
+STAGE 7 — INDEFINITE LONGITUDINAL EXTENSION
+MK-100 — Authentic-language gap diagnosis
+Sample diverse contemporary native speech and writing; identify productive gaps in grammar, lexicon, register and collocation, and add coherent prerequisite-safe cards instead of copying whole passages.
+MK-101 — Backward validation and open-ended curriculum refinement
+Continue adding missing everyday and specialized constructions without assigning a terminal card count.
+
+NEXT GENERATION
+Develop MK-16 with varied pro-drop and controlled present-tense clauses; proceed to direct objects and object clitics, expanding gender/article/plural patterns longitudinally. The 15-card micro deck previews later constructions and must not be rewritten to make the staged sequence artificially strict.
+
+AMENDMENT HISTORY
+v0.1 — Macedonian systematic syllabus and first seed expansion, preserving existing micro cards.
