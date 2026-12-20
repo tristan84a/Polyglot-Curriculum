@@ -505,7 +505,11 @@ Development: Micro/seed deck; consult CSV for actual card count and used IDs.
 MACEDONIAN
 ID allocation: 6700000-6799999
 CSV: Cards/Macedonian.csv
-Development: Micro/seed deck; consult CSV for actual card count and used IDs.
+Development: Systematic seed deck; 127 cards; used IDs 6700000–6700126.
+Reference: Contemporary Standard Macedonian (North Macedonia) in Cyrillic; default unmarked definite articles, with proximal/distal series reserved for later.
+Syllabus: Syllabi/Polyglot_Macedonian_Syllabus_v0.1.txt
+Frontier: MK-16 — Subject omission and present-clause synthesis
+Checkpoint: Original 15 micro cards preserved. Cards 6700015–6700126 (112 additions) establish core nouns and adjectives, independent pronouns, present сум, nominal gender and agreement, unmarked postposed articles, ordinary plurals, present имам, negation, questions, basic demonstratives and locations, and common lexical present verbs. Later direct-object clitics and numeral patterns remain micro previews.
 
 ROMANI
 ID allocation: 6800000-6899999
