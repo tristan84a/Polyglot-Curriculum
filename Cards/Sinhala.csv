@@ -14,3 +14,113 @@
 6500012,Sinhala,He has a car.,ඔහුට මෝටර් රථයක් ඇත.,,sentence
 6500013,Sinhala,He has a red car.,ඔහුට රතු මෝටර් රථයක් ඇත.,,sentence
 6500014,Sinhala,I see four cars.,මම මෝටර් රථ හතරක් දකිමි.,,sentence
+6500015,Sinhala,book,පොත,,noun
+6500016,Sinhala,tree,ගස,,noun
+6500017,Sinhala,village,ගම,,noun
+6500018,Sinhala,small,කුඩා,,adjective
+6500019,Sinhala,new,අලුත්,,adjective
+6500020,Sinhala,white,සුදු,,adjective
+6500021,Sinhala,good,හොඳ,,adjective
+6500022,Sinhala,The village is small.,ගම කුඩාය.,,sentence
+6500023,Sinhala,The book is new.,පොත අලුත් ය.,,sentence
+6500024,Sinhala,a book,පොතක්,,noun
+6500025,Sinhala,a house,නිවසක්,,noun
+6500026,Sinhala,a man,මිනිසෙක්,,noun
+6500027,Sinhala,a white car,සුදු මෝටර් රථයක්,,phrase
+6500028,Sinhala,The new book is good.,අලුත් පොත හොඳය.,,sentence
+6500029,Sinhala,The big house is white.,විශාල නිවස සුදුය.,,sentence
+6500030,Sinhala,this book,මේ පොත,,phrase
+6500031,Sinhala,This is a book.,මෙය පොතකි.,,sentence
+6500032,Sinhala,That is a house.,එය නිවසකි.,,sentence
+6500033,Sinhala,This village is small.,මේ ගම කුඩාය.,,sentence
+6500034,Sinhala,That car is white.,ඒ මෝටර් රථය සුදුය.,,sentence
+6500035,Sinhala,child,ළමයා,,noun
+6500036,Sinhala,teacher,ගුරුවරයා,,noun
+6500037,Sinhala,He is a teacher.,ඔහු ගුරුවරයෙකි.,,sentence
+6500038,Sinhala,She is a doctor.,ඇය වෛද්‍යවරියකි.,,sentence
+6500039,Sinhala,books,පොත්,,noun
+6500040,Sinhala,trees,ගස්,,noun
+6500041,Sinhala,houses,නිවාස,,noun
+6500042,Sinhala,children,ළමයි,,noun
+6500043,Sinhala,teachers,ගුරුවරු,,noun
+6500044,Sinhala,The trees are big.,ගස් විශාලය.,,sentence
+6500045,Sinhala,These houses are new.,මේ නිවාස අලුත් ය.,,sentence
+6500046,Sinhala,one,එක,,number
+6500047,Sinhala,two,දෙක,,number
+6500048,Sinhala,three,තුන,,number
+6500049,Sinhala,five,පහ,,number
+6500050,Sinhala,two books,පොත් දෙකක්,,phrase
+6500051,Sinhala,three houses,නිවාස තුනක්,,phrase
+6500052,Sinhala,four trees,ගස් හතරක්,,phrase
+6500053,Sinhala,five cars,මෝටර් රථ පහක්,,phrase
+6500054,Sinhala,I,මම,,pronoun
+6500055,Sinhala,he,ඔහු,,pronoun
+6500056,Sinhala,she,ඇය,,pronoun
+6500057,Sinhala,we,අපි,,pronoun
+6500058,Sinhala,they (people),ඔවුහු,,pronoun
+6500059,Sinhala,I see a book.,මම පොතක් දකිමි.,,sentence
+6500060,Sinhala,I see three trees.,මම ගස් තුනක් දකිමි.,,sentence
+6500061,Sinhala,I read a book.,මම පොතක් කියවමි.,,sentence
+6500062,Sinhala,He reads the book.,ඔහු පොත කියවයි.,,sentence
+6500063,Sinhala,She reads two books.,ඇය පොත් දෙකක් කියවයි.,,sentence
+6500064,Sinhala,We read books.,අපි පොත් කියවමු.,,sentence
+6500065,Sinhala,They read new books.,ඔවුහු අලුත් පොත් කියවති.,,sentence
+6500066,Sinhala,letter (written message),ලිපිය,,noun
+6500067,Sinhala,I write a letter.,මම ලිපියක් ලියමි.,,sentence
+6500068,Sinhala,He writes letters.,ඔහු ලිපි ලියයි.,,sentence
+6500069,Sinhala,We write letters.,අපි ලිපි ලියමු.,,sentence
+6500070,Sinhala,milk,කිරි,,noun
+6500071,Sinhala,rice (cooked),බත්,,noun
+6500072,Sinhala,bread,පාන්,,noun
+6500073,Sinhala,I drink water.,මම වතුර බොමි.,,sentence
+6500074,Sinhala,She drinks milk.,ඇය කිරි බොයි.,,sentence
+6500075,Sinhala,We eat rice.,අපි බත් කමු.,,sentence
+6500076,Sinhala,They eat bread.,ඔවුහු පාන් කති.,,sentence
+6500077,Sinhala,He sees the tree.,ඔහු ගස දකී.,,sentence
+6500078,Sinhala,The child drinks milk.,ළමයා කිරි බොයි.,,sentence
+6500079,Sinhala,The children drink water.,ළමයි වතුර බොති.,,sentence
+6500080,Sinhala,The teacher reads a book.,ගුරුවරයා පොතක් කියවයි.,,sentence
+6500081,Sinhala,The teachers write letters.,ගුරුවරු ලිපි ලියති.,,sentence
+6500082,Sinhala,The doctor sees the child.,වෛද්‍යවරයා ළමයා දකී.,,sentence
+6500083,Sinhala,The children read two books.,ළමයි පොත් දෙකක් කියවති.,,sentence
+6500084,Sinhala,school,පාසල,,noun
+6500085,Sinhala,city,නගරය,,noun
+6500086,Sinhala,I go to school.,මම පාසලට යමි.,,sentence
+6500087,Sinhala,He goes to the city.,ඔහු නගරයට යයි.,,sentence
+6500088,Sinhala,We go to the village.,අපි ගමට යමු.,,sentence
+6500089,Sinhala,The children go to school.,ළමයි පාසලට යති.,,sentence
+6500090,Sinhala,She comes to the house.,ඇය නිවසට එයි.,,sentence
+6500091,Sinhala,I am at home.,මම නිවසේ සිටිමි.,,sentence
+6500092,Sinhala,The child is at school.,ළමයා පාසලේ සිටී.,,sentence
+6500093,Sinhala,We are in the village.,අපි ගමේ සිටිමු.,,sentence
+6500094,Sinhala,They are in the city.,ඔවුහු නගරයේ සිටිති.,,sentence
+6500095,Sinhala,library,පුස්තකාලය,,noun
+6500096,Sinhala,The book is in the library.,පොත පුස්තකාලයේ තිබේ.,,sentence
+6500097,Sinhala,The books are at home.,පොත් නිවසේ තිබේ.,,sentence
+6500098,Sinhala,There is a school in the village.,ගමේ පාසලක් ඇත.,,sentence
+6500099,Sinhala,I have a book.,මට පොතක් ඇත.,,sentence
+6500100,Sinhala,She has a new car.,ඇයට අලුත් මෝටර් රථයක් ඇත.,,sentence
+6500101,Sinhala,We have a house.,අපට නිවසක් ඇත.,,sentence
+6500102,Sinhala,They have three books.,ඔවුන්ට පොත් තුනක් ඇත.,,sentence
+6500103,Sinhala,The child has a book.,ළමයාට පොතක් ඇත.,,sentence
+6500104,Sinhala,mother,මව,,noun
+6500105,Sinhala,father,පියා,,noun
+6500106,Sinhala,my book,මගේ පොත,,phrase
+6500107,Sinhala,his house,ඔහුගේ නිවස,,phrase
+6500108,Sinhala,our school,අපේ පාසල,,phrase
+6500109,Sinhala,The teacher's car is white.,ගුරුවරයාගේ මෝටර් රථය සුදුය.,,sentence
+6500110,Sinhala,My mother reads books.,මගේ මව පොත් කියවයි.,,sentence
+6500111,Sinhala,I do not read the book.,මම පොත නොකියවමි.,,sentence
+6500112,Sinhala,He does not drink milk.,ඔහු කිරි නොබොයි.,,sentence
+6500113,Sinhala,We do not go to the city.,අපි නගරයට නොයමු.,,sentence
+6500114,Sinhala,They do not eat rice.,ඔවුහු බත් නොකති.,,sentence
+6500115,Sinhala,I do not have a car.,මට මෝටර් රථයක් නැත.,,sentence
+6500116,Sinhala,There is no library in the village.,ගමේ පුස්තකාලයක් නැත.,,sentence
+6500117,Sinhala,He is not a doctor.,ඔහු වෛද්‍යවරයෙක් නොවේ.,,sentence
+6500118,Sinhala,This is not a book.,මෙය පොතක් නොවේ.,,sentence
+6500119,Sinhala,Is this a house?,මෙය නිවසක්ද?,,sentence
+6500120,Sinhala,Is that book new?,ඒ පොත අලුත්ද?,,sentence
+6500121,Sinhala,Is the car red?,මෝටර් රථය රතුද?,,sentence
+6500122,Sinhala,Is she a teacher?,ඇය ගුරුවරියක්ද?,,sentence
+6500123,Sinhala,Is the village small?,ගම කුඩාද?,,sentence
+6500124,Sinhala,Is there a school in the city?,නගරයේ පාසලක් තිබේද?,,sentence
