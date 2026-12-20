@@ -83,10 +83,10 @@ Checkpoint: Exploratory Double Vowel prototype emphasizing animacy, demonstrativ
 SPANISH
 ID allocation: 900000-999999
 CSV: Cards/Spanish.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established deck; 670 cards; used IDs 900000–900669.
 Syllabus: Syllabi/Polyglot_Spanish_Syllabus_v0.1.txt
-Frontier: ES-29 — Yes/no questions
-Checkpoint: Stage 3 through ES-28 introduced: personal a, recipients with a, possessives, demonstratives, prepositions, al/del, movement/place relations, numbers, age, calendar and clock time, and mixed noun-phrase practice. Existing previews of later tense/mood/clitic material remain longitudinal; ES-29 is the next main introduction.
+Frontier: ES-33 — Tú and vosotros imperatives
+Checkpoint: Original 558 cards preserved. Cards 900558–900669 introduce ES-29–ES-32: varied present-tense polar questions with natural pro-drop, principal accented interrogatives and prepositional question phrases, expanded negation and negative concord (nada, nadie, nunca, tampoco, ningún, ni), and indefinite/polarity contrasts with algo, alguien, algún/alguno, ninguno, cualquiera and related quantifiers. Peninsular Spanish and informal tú/vosotros remain the baseline. Earlier present verbs, noun phrases and later previews continue longitudinally; systematic informal commands begin at ES-33.
 
 RUSSIAN
 ID allocation: 1000000-1099999
