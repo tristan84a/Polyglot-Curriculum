@@ -249,3 +249,136 @@
 400247,Polish,These books are good.,Te książki są dobre.,,sentence
 400248,Polish,These children are small.,Te dzieci są małe.,,sentence
 400249,Polish,Where are these books?,Gdzie są te książki?,,sentence
+400250,Polish,men,mężczyźni,,noun
+400251,Polish,women,kobiety,,noun
+400252,Polish,male doctors,lekarze,,noun
+400253,Polish,female doctors,lekarki,,noun
+400254,Polish,university student (male),student,,noun
+400255,Polish,university student (female),studentka,,noun
+400256,Polish,university students (male or mixed group),studenci,,noun
+400257,Polish,university students (female group),studentki,,noun
+400258,Polish,young,młody,,adjective
+400259,Polish,young men,młodzi mężczyźni,,phrase
+400260,Polish,young women,młode kobiety,,phrase
+400261,Polish,young children,małe dzieci,,phrase
+400262,Polish,The new doctors are here. (male or mixed group),Nowi lekarze są tutaj.,,sentence
+400263,Polish,The new doctors work here. (female group),Nowe lekarki pracują tutaj.,,sentence
+400264,Polish,These men are young.,Ci mężczyźni są młodzi.,,sentence
+400265,Polish,These women are young.,Te kobiety są młode.,,sentence
+400266,Polish,The students are ready. (male or mixed group),Studenci są gotowi.,,sentence
+400267,Polish,The students are ready. (female group),Studentki są gotowe.,,sentence
+400268,Polish,The children are ready.,Dzieci są gotowe.,,sentence
+400269,Polish,The boys are small.,Chłopcy są mali.,,sentence
+400270,Polish,The girls are small.,Dziewczynki są małe.,,sentence
+400271,Polish,Our doctors are good. (male or mixed group),Nasi lekarze są dobrzy.,,sentence
+400272,Polish,Our doctors are good. (female group),Nasze lekarki są dobre.,,sentence
+400273,Polish,The tall men are reading.,Wysocy mężczyźni czytają.,,sentence
+400274,Polish,The tall women are reading.,Wysokie kobiety czytają.,,sentence
+400275,Polish,They are tired. (male or mixed group),Oni są zmęczeni.,,sentence
+400276,Polish,They are tired. (female group),One są zmęczone.,,sentence
+400277,Polish,telephone,telefon,,noun
+400278,Polish,bicycle,rower,,noun
+400279,Polish,old (not new),stary,,adjective
+400280,Polish,I have an old telephone.,Mam stary telefon.,,sentence
+400281,Polish,We are buying a new bicycle.,Kupujemy nowy rower.,,sentence
+400282,Polish,The woman has a small table.,Kobieta ma mały stół.,,sentence
+400283,Polish,ticket,bilet,,noun
+400284,Polish,Do you have this ticket?,Czy masz ten bilet?,,sentence
+400285,Polish,map,mapa,,noun
+400286,Polish,I am buying a map.,Kupuję mapę.,,sentence
+400287,Polish,I have your map.,Mam twoją mapę.,,sentence
+400288,Polish,He is buying a white shirt.,On kupuje białą koszulę.,,sentence
+400289,Polish,We are drinking hot tea.,Pijemy gorącą herbatę.,,sentence
+400290,Polish,I am reading this newspaper.,Czytam tę gazetę.,,sentence
+400291,Polish,The student has a black bag. (male),Student ma czarną torbę.,,sentence
+400292,Polish,message,wiadomość,,noun
+400293,Polish,I have an important message.,Mam ważną wiadomość.,,sentence
+400294,Polish,Do you read the newspaper every day?,Czy codziennie czytasz gazetę?,,sentence
+400295,Polish,milk,mleko,,noun
+400296,Polish,The child drinks cold milk.,Dziecko pije zimne mleko.,,sentence
+400297,Polish,window,okno,,noun
+400298,Polish,to open,otwierać,,verb
+400299,Polish,I am opening the big window.,Otwieram duże okno.,,sentence
+400300,Polish,We are buying fresh milk.,Kupujemy świeże mleko.,,sentence
+400301,Polish,Do you see this tree?,Czy widzisz to drzewo?,,sentence
+400302,Polish,The woman has a new chair.,Kobieta ma nowe krzesło.,,sentence
+400303,Polish,horse,koń,,noun
+400304,Polish,bird,ptak,,noun
+400305,Polish,rabbit,królik,,noun
+400306,Polish,I see a white horse.,Widzę białego konia.,,sentence
+400307,Polish,She sees a small bird.,Ona widzi małego ptaka.,,sentence
+400308,Polish,The child has a rabbit.,Dziecko ma królika.,,sentence
+400309,Polish,The black dog is here.,Czarny pies jest tutaj.,,sentence
+400310,Polish,I see the black dog.,Widzę czarnego psa.,,sentence
+400311,Polish,Do you see the red car?,Czy widzisz czerwony samochód?,,sentence
+400312,Polish,Do you see the small cat?,Czy widzisz małego kota?,,sentence
+400313,Polish,to like,lubić,,verb
+400314,Polish,I like this dog.,Lubię tego psa.,,sentence
+400315,Polish,I like this city.,Lubię to miasto.,,sentence
+400316,Polish,to know (a person or place),znać,,verb
+400317,Polish,teacher (male),nauczyciel,,noun
+400318,Polish,I know this teacher. (male),Znam tego nauczyciela.,,sentence
+400319,Polish,We know a good doctor. (male),Znamy dobrego lekarza.,,sentence
+400320,Polish,We know a good doctor. (female),Znamy dobrą lekarkę.,,sentence
+400321,Polish,I see a young man.,Widzę młodego mężczyznę.,,sentence
+400322,Polish,I see a young woman.,Widzę młodą kobietę.,,sentence
+400323,Polish,The girl sees her brother.,Dziewczynka widzi swojego brata.,,sentence
+400324,Polish,He sees his father.,On widzi swojego ojca.,,sentence
+400325,Polish,Do you know my friend? (male),Czy znasz mojego przyjaciela?,,sentence
+400326,Polish,Do you know my sister?,Czy znasz moją siostrę?,,sentence
+400327,Polish,I know that university student. (male),Znam tamtego studenta.,,sentence
+400328,Polish,kitchen,kuchnia,,noun
+400329,Polish,My mother is in the small kitchen.,Moja matka jest w małej kuchni.,,sentence
+400330,Polish,room,pokój,,noun
+400331,Polish,I am reading in my room.,Czytam w swoim pokoju.,,sentence
+400332,Polish,forest,las,,noun
+400333,Polish,We are walking in the forest.,Spacerujemy w lesie.,,sentence
+400334,Polish,garden,ogród,,noun
+400335,Polish,The dog is in the garden.,Pies jest w ogrodzie.,,sentence
+400336,Polish,office,biuro,,noun
+400337,Polish,I am working in a new office.,Pracuję w nowym biurze.,,sentence
+400338,Polish,The woman is in the car.,Kobieta jest w samochodzie.,,sentence
+400339,Polish,hotel,hotel,,noun
+400340,Polish,We are staying in a small hotel.,Mieszkamy w małym hotelu.,,sentence
+400341,Polish,train,pociąg,,noun
+400342,Polish,I am reading a book on the train.,Czytam książkę w pociągu.,,sentence
+400343,Polish,The apple is on the table.,Jabłko jest na stole.,,sentence
+400344,Polish,The bag is on the chair.,Torba jest na krześle.,,sentence
+400345,Polish,The map is on the wall.,Mapa jest na ścianie.,,sentence
+400346,Polish,The cat is on the floor.,Kot jest na podłodze.,,sentence
+400347,Polish,post office,poczta,,noun
+400348,Polish,She works at the post office.,Ona pracuje na poczcie.,,sentence
+400349,Polish,railway station,dworzec,,noun
+400350,Polish,I am waiting at the railway station.,Czekam na dworcu.,,sentence
+400351,Polish,market square,rynek,,noun
+400352,Polish,There is a fountain in the market square.,Na rynku jest fontanna.,,sentence
+400353,Polish,airport,lotnisko,,noun
+400354,Polish,We are at the airport.,Jesteśmy na lotnisku.,,sentence
+400355,Polish,beach,plaża,,noun
+400356,Polish,The children are playing on the sandy beach.,Dzieci bawią się na piaszczystej plaży.,,sentence
+400357,Polish,countryside,wieś,,noun
+400358,Polish,My grandparents live in the countryside.,Moi dziadkowie mieszkają na wsi.,,sentence
+400359,Polish,I am going to the kitchen.,Idę do kuchni.,,sentence
+400360,Polish,The boy is going to his room.,Chłopiec idzie do swojego pokoju.,,sentence
+400361,Polish,We are going to the forest on foot.,Idziemy do lasu.,,sentence
+400362,Polish,The dog is running into the garden.,Pies biegnie do ogrodu.,,sentence
+400363,Polish,The teacher is going to the new office on foot. (male),Nauczyciel idzie do nowego biura.,,sentence
+400364,Polish,I am going to the doctor on foot.,Idę do lekarza.,,sentence
+400365,Polish,She is taking a taxi to the small hotel.,Ona jedzie taksówką do małego hotelu.,,sentence
+400366,Polish,The train is going to Warsaw.,Pociąg jedzie do Warszawy.,,sentence
+400367,Polish,The students are going to the museum on foot. (male or mixed group),Studenci idą do muzeum.,,sentence
+400368,Polish,We're going to the post office on foot.,Idziemy na pocztę.,,sentence
+400369,Polish,I am going to the railway station on foot.,Idę na dworzec.,,sentence
+400370,Polish,The bus is going to the airport.,Autobus jedzie na lotnisko.,,sentence
+400371,Polish,They are going to the sandy beach on foot. (female group),One idą na piaszczystą plażę.,,sentence
+400372,Polish,We are going to the countryside by car.,Jedziemy samochodem na wieś.,,sentence
+400373,Polish,Are you going to the market square on foot?,Czy idziesz na rynek?,,sentence
+400374,Polish,The boys are at the railway station.,Chłopcy są na dworcu.,,sentence
+400375,Polish,The girls are going to the railway station on foot.,Dziewczynki idą na dworzec.,,sentence
+400376,Polish,Today I am working at the post office.,Dzisiaj pracuję na poczcie.,,sentence
+400377,Polish,Tomorrow I am going to the post office on foot.,Jutro idę na pocztę.,,sentence
+400378,Polish,The teacher is at school. (female),Nauczycielka jest w szkole.,,sentence
+400379,Polish,The teacher is going to school on foot. (female),Nauczycielka idzie do szkoły.,,sentence
+400380,Polish,We live in the city centre.,Mieszkamy w centrum miasta.,,sentence
+400381,Polish,We are going to the city centre by tram.,Jedziemy tramwajem do centrum miasta.,,sentence
+400382,Polish,Where is this bus going?,Dokąd jedzie ten autobus?,,sentence
