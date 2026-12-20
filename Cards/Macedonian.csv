@@ -14,3 +14,115 @@
 6700012,Macedonian,He has a car.,Тој има автомобил.,,sentence
 6700013,Macedonian,He has a red car.,Тој има црвен автомобил.,,sentence
 6700014,Macedonian,I see four cars.,Гледам четири автомобили.,,sentence
+6700015,Macedonian,woman,жена,,noun
+6700016,Macedonian,child,дете,,noun
+6700017,Macedonian,book,книга,,noun
+6700018,Macedonian,school,училиште,,noun
+6700019,Macedonian,city,град,,noun
+6700020,Macedonian,dog,куче,,noun
+6700021,Macedonian,cat,мачка,,noun
+6700022,Macedonian,bread,леб,,noun
+6700023,Macedonian,milk,млеко,,noun
+6700024,Macedonian,student (male),ученик,,noun
+6700025,Macedonian,small (masculine),мал,,adjective
+6700026,Macedonian,good (masculine),добар,,adjective
+6700027,Macedonian,new (masculine),нов,,adjective
+6700028,Macedonian,old (masculine),стар,,adjective
+6700029,Macedonian,blue (masculine),син,,adjective
+6700030,Macedonian,I,јас,,pronoun
+6700031,Macedonian,you (singular),ти,,pronoun
+6700032,Macedonian,he,тој,,pronoun
+6700033,Macedonian,she,таа,,pronoun
+6700034,Macedonian,it,тоа,,pronoun
+6700035,Macedonian,we,ние,,pronoun
+6700036,Macedonian,you (plural),вие,,pronoun
+6700037,Macedonian,they,тие,,pronoun
+6700038,Macedonian,I am a student (male).,Јас сум ученик.,,sentence
+6700039,Macedonian,You are a student (male).,Ти си ученик.,,sentence
+6700040,Macedonian,She is a doctor.,Таа е лекарка.,,sentence
+6700041,Macedonian,We are students.,Ние сме ученици.,,sentence
+6700042,Macedonian,You are doctors. (plural),Вие сте лекари.,,sentence
+6700043,Macedonian,They are students.,Тие се ученици.,,sentence
+6700044,Macedonian,The man is a doctor.,Мажот е лекар.,,sentence
+6700045,Macedonian,The woman is a doctor.,Жената е лекарка.,,sentence
+6700046,Macedonian,The child is small.,Детето е мало.,,sentence
+6700047,Macedonian,The dog is big.,Кучето е големо.,,sentence
+6700048,Macedonian,The cat is small.,Мачката е мала.,,sentence
+6700049,Macedonian,The book is new.,Книгата е нова.,,sentence
+6700050,Macedonian,The city is big.,Градот е голем.,,sentence
+6700051,Macedonian,The man is old.,Мажот е стар.,,sentence
+6700052,Macedonian,The woman is old.,Жената е стара.,,sentence
+6700053,Macedonian,The child is good.,Детето е добро.,,sentence
+6700054,Macedonian,The car is new.,Автомобилот е нов.,,sentence
+6700055,Macedonian,The school is big.,Училиштето е големо.,,sentence
+6700056,Macedonian,The house is red.,Куќата е црвена.,,sentence
+6700057,Macedonian,The book is blue.,Книгата е сина.,,sentence
+6700058,Macedonian,sky,небо,,noun
+6700059,Macedonian,The sky is blue.,Небото е сино.,,sentence
+6700060,Macedonian,The red house,црвената куќа,,phrase
+6700061,Macedonian,The big city,големиот град,,phrase
+6700062,Macedonian,The small child,малото дете,,phrase
+6700063,Macedonian,A new book,нова книга,,phrase
+6700064,Macedonian,houses,куќи,,noun
+6700065,Macedonian,books,книги,,noun
+6700066,Macedonian,children,деца,,noun
+6700067,Macedonian,men,мажи,,noun
+6700068,Macedonian,women,жени,,noun
+6700069,Macedonian,cars,автомобили,,noun
+6700070,Macedonian,cities,градови,,noun
+6700071,Macedonian,The houses are big.,Куќите се големи.,,sentence
+6700072,Macedonian,The books are new.,Книгите се нови.,,sentence
+6700073,Macedonian,The children are small.,Децата се мали.,,sentence
+6700074,Macedonian,The cars are red.,Автомобилите се црвени.,,sentence
+6700075,Macedonian,The men are doctors.,Мажите се лекари.,,sentence
+6700076,Macedonian,The women are doctors.,Жените се лекарки.,,sentence
+6700077,Macedonian,I have a book.,Имам книга.,,sentence
+6700078,Macedonian,You have a car. (singular),Имаш автомобил.,,sentence
+6700079,Macedonian,He has a book.,Тој има книга.,,sentence
+6700080,Macedonian,We have a house.,Имаме куќа.,,sentence
+6700081,Macedonian,You have a house. (plural),Имате куќа.,,sentence
+6700082,Macedonian,They have a dog.,Тие имаат куче.,,sentence
+6700083,Macedonian,She has a cat.,Таа има мачка.,,sentence
+6700084,Macedonian,I am not a doctor.,Не сум лекар.,,sentence
+6700085,Macedonian,He is not a student.,Тој не е ученик.,,sentence
+6700086,Macedonian,The car is not old.,Автомобилот не е стар.,,sentence
+6700087,Macedonian,We are not doctors.,Ние не сме лекари.,,sentence
+6700088,Macedonian,I do not have a car.,Немам автомобил.,,sentence
+6700089,Macedonian,He does not have a book.,Тој нема книга.,,sentence
+6700090,Macedonian,Is he a doctor?,Дали тој е лекар?,,sentence
+6700091,Macedonian,Is the book new?,Дали книгата е нова?,,sentence
+6700092,Macedonian,Do you have a car? (singular),Дали имаш автомобил?,,sentence
+6700093,Macedonian,Who is this?,Кој е ова?,,sentence
+6700094,Macedonian,What is this?,Што е ова?,,sentence
+6700095,Macedonian,Where is the book?,Каде е книгата?,,sentence
+6700096,Macedonian,How are you? (singular),Како си?,,sentence
+6700097,Macedonian,this man,овој маж,,phrase
+6700098,Macedonian,this woman,оваа жена,,phrase
+6700099,Macedonian,this child,ова дете,,phrase
+6700100,Macedonian,that man,тој маж,,phrase
+6700101,Macedonian,that woman,таа жена,,phrase
+6700102,Macedonian,that child,тоа дете,,phrase
+6700103,Macedonian,The book is here.,Книгата е тука.,,sentence
+6700104,Macedonian,The car is there.,Автомобилот е таму.,,sentence
+6700105,Macedonian,The child is at home.,Детето е дома.,,sentence
+6700106,Macedonian,The book is in the house.,Книгата е во куќата.,,sentence
+6700107,Macedonian,table,маса,,noun
+6700108,Macedonian,The book is on the table.,Книгата е на масата.,,sentence
+6700109,Macedonian,to read (I read),читам,,verb
+6700110,Macedonian,to work (I work),работам,,verb
+6700111,Macedonian,to watch (I watch),гледам,,verb
+6700112,Macedonian,to eat (I eat),јадам,,verb
+6700113,Macedonian,to drink (I drink),пијам,,verb
+6700114,Macedonian,I read.,Читам.,,sentence
+6700115,Macedonian,You read. (singular),Читаш.,,sentence
+6700116,Macedonian,He reads.,Тој чита.,,sentence
+6700117,Macedonian,We read.,Читаме.,,sentence
+6700118,Macedonian,You read. (plural),Читате.,,sentence
+6700119,Macedonian,They read.,Тие читаат.,,sentence
+6700120,Macedonian,I work.,Работам.,,sentence
+6700121,Macedonian,She works.,Таа работи.,,sentence
+6700122,Macedonian,We work.,Работиме.,,sentence
+6700123,Macedonian,They work.,Тие работат.,,sentence
+6700124,Macedonian,I eat bread.,Јадам леб.,,sentence
+6700125,Macedonian,He drinks milk.,Тој пие млеко.,,sentence
+6700126,Macedonian,She reads a book.,Таа чита книга.,,sentence
