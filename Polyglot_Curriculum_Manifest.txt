@@ -45,10 +45,10 @@ Checkpoint: Cards 300500–300598 extend Stage 11 through basic and major counte
 POLISH
 ID allocation: 400000-499999
 CSV: Cards/Polish.csv
-Development: Established/seed deck; consult CSV for actual card count and used IDs.
+Development: Established deck; 383 cards; used IDs 400000–400382.
 Syllabus: Syllabi/Polyglot_Polish_Syllabus_v0.2.txt
-Frontier: PL-15 — Masculine-personal versus non-masculine-personal plural
-Checkpoint: Present verbs, first case functions, motion, possession, numbers and plurals are active in a widening spiral.
+Frontier: PL-20 — Instrumental accompaniment with z
+Checkpoint: Original 250 cards preserved. Cards 400250–400382 advance PL-15–PL-19: masculine-personal versus non-masculine-personal nominative plural (noun, adjective, demonstrative and possessive agreement); accusative singular of inanimate nouns across genders and feminine consonant stems; masculine animate/person accusatives, including selected stem alternations and masculine -a nouns; singular locative with w and na; and destination contrasts with do + genitive and na + accusative, reusing familiar motion verbs. Reflexive possessives and instrumental means of transport occur as limited previews; accompaniment with z already appears in the original deck and is next for systematic development. Present verbs, possession, questions, negation and lexical growth remain longitudinal. Unmarked informal singular and contemporary standard Polish remain the reference.
 
 HUNGARIAN
 ID allocation: 500000-599999
