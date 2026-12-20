@@ -83,10 +83,10 @@ Checkpoint: Exploratory Double Vowel prototype emphasizing animacy, demonstrativ
 SPANISH
 ID allocation: 900000-999999
 CSV: Cards/Spanish.csv
-Development: Established deck; 670 cards; used IDs 900000–900669.
+Development: Established deck; 793 cards; used IDs 900000–900792.
 Syllabus: Syllabi/Polyglot_Spanish_Syllabus_v0.1.txt
-Frontier: ES-33 — Tú and vosotros imperatives
-Checkpoint: Original 558 cards preserved. Cards 900558–900669 introduce ES-29–ES-32: varied present-tense polar questions with natural pro-drop, principal accented interrogatives and prepositional question phrases, expanded negation and negative concord (nada, nadie, nunca, tampoco, ningún, ni), and indefinite/polarity contrasts with algo, alguien, algún/alguno, ninguno, cualquiera and related quantifiers. Peninsular Spanish and informal tú/vosotros remain the baseline. Earlier present verbs, noun phrases and later previews continue longitudinally; systematic informal commands begin at ES-33.
+Frontier: ES-37 — Direct-object clitics
+Checkpoint: Original 670 cards preserved. Cards 900670–900792 advance ES-33–ES-36: affirmative tú and vosotros commands (including di, haz, ve, pon, sal, sé, ten, ven and plural -d forms); usted/ustedes with third-person agreement and formal affirmative commands; negative commands with initial present subjunctive morphology, including stem changes, orthographic alternations and common irregular forms; and synthesis of questions, negative concord, indefinite/polarity expressions and directives across everyday, institutional and technical vocabulary. Peninsular Spanish remains the reference variety, with unmarked informal singular and explicit plural/formal cues for commands. Earlier structures remain longitudinal; object clitics are next for systematic introduction at ES-37.
 
 RUSSIAN
 ID allocation: 1000000-1099999
