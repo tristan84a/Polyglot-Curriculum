@@ -1,0 +1,164 @@
+POLYGLOT SINHALA SYLLABUS
+
+Version: 0.1
+Status: Current
+Encoding: UTF-8
+Charter: 0.8
+Card Generation Protocol: 1.0
+Language: Sinhala (සිංහල)
+Reference variety: Contemporary standard written Sinhala (Sri Lanka), with a separately sequenced colloquial Sinhala strand.
+
+PURPOSE
+Graduate the exploratory Sinhala micro deck into a systematic curriculum for productive literacy and educated-adult breadth. The sequence below maps introductions, not sealed lessons. Earlier structures remain active as new structures enter. The 15 original cards are retained unchanged. The course is not restricted to travel or conversational situations, and later vocabulary should range across ordinary life, institutions and educated discourse.
+
+REFERENCE AND AUTHORING CONVENTIONS
+Sinhala exhibits substantial written/spoken diglossia. The original micro deck uses established literary/written forms (e.g. ඔහු වෛද්‍යවරයෙකි., මම නිවස දකිමි., ඔහුට මෝටර් රථයක් ඇත.). Preserve that modern standard written register as the unmarked target throughout the written strand; avoid artificially archaic or elevated diction when ordinary written usage suffices. Do not substitute colloquial -නවා verb forms for written agreement forms without explicitly opening the spoken strand. Modern Sinhala speech has its own coherent grammar; it is not simply incorrect or simplified writing. Introduce marked spoken prompts when that branch opens, using "(spoken)" to distinguish otherwise confusable answers. Use natural written vocabulary over rigid word-for-word translation.
+
+Use the native Sinhala script, including normal vowel signs, obligatory consonant-vowel combinations, conjuncts and hal kirīma (virama), with normal Unicode spelling. Preserve legitimate joiners and normalized character sequences. The seed uses blank InputHint; later add a hint only for a demonstrated input need. Do not require transliteration in an answer. Where the spelling of the literary predication marker or interrogative particle admits spacing variants, choose one consistently in each natural target (e.g. විශාලය, අලුත් ය, පොතක්ද?). Accept that the single stored target is a canonical choice, not the sole possible Sinhala translation.
+
+The opening develops noun definiteness and number through recurring nouns: e.g. පොත / පොතක් / පොත්; මිනිසා / මිනිසෙක්; note separate feminine and animate/inanimate patterns. Adjectives generally precede the noun and do not show the European-style gender/number agreement familiar from many Indo-European languages. Predicative adjective and noun sentences use written predication forms such as -ය and -කි, with alternatives introduced later. Sinhala normally places objects before the verb; use natural SOV order rather than copying English syntax. Dative -ට marks recipients, destinations and possessors/experiencers in appropriate constructions. Distinguish locative/genitive and instrumental/ablative forms; learn noun-class alternations and oblique stems instead of assuming all cases are simple invariant suffixes. For inanimates, ordinary accusative and nominative forms often coincide, but this is not a universal rule.
+
+Written present agreement is taught explicitly: first singular -මි, first plural -මු, third singular commonly -යි or a contracted long vowel, third plural animate -ති. Inanimate plural subjects normally take third singular verbal agreement (e.g. පොත් නිවසේ තිබේ.). Teach second-person forms and address choices with attention to contemporary written usage, not by blindly extrapolating a classical paradigm. Introduce animate සිටී versus inanimate තිබේ for location, and existential/possessive ඇත (usable with both animacy classes); verb negation normally prefixes නො-, nonexistence uses නැත, and nominal negation uses forms of නොවේ. Defer focused interrogative verb forms, broader case variation, tense and relative clauses until prerequisites are established.
+
+For unmarked translations, select one natural written target. Use masculine role nouns when English does not specify gender, but choose feminine nouns with explicitly female referents where appropriate; ordinary second-person address for modern written Sinhala is normally ඔබ, with other forms taught as marked register distinctions. Use parenthetical qualifiers only when a meaningful distinction is otherwise underdetermined. Avoid separate acceptability alternatives in the Target field. Use citation forms only where appropriate; basic finite verb examples may be preferable to mechanically imposing an English-style infinitive.
+
+CURRENT SEED CHECKPOINT
+6500000–6500014: Untouched exploratory micro deck, including concrete nouns, adjectives, four, predication, seeing an object and dative possession.
+6500015–6500124: 110 systematic additions open SI-01–SI-15. Unit checkpoints denote first substantial introduction, not mastery.
+
+SI-01: 6500015–6500023
+SI-02: 6500024–6500029
+SI-03: 6500030–6500038
+SI-04: 6500039–6500045
+SI-05: 6500046–6500053
+SI-06: 6500054–6500060
+SI-07: 6500061–6500069
+SI-08: 6500070–6500077
+SI-09: 6500078–6500083
+SI-10: 6500084–6500090
+SI-11: 6500091–6500097
+SI-12: 6500098–6500103
+SI-13: 6500104–6500110
+SI-14: 6500111–6500118
+SI-15: 6500119–6500124
+Next frontier: SI-16 — Verbal polar questions and interrogative focus.
+
+STAGE 1 — SCRIPT, NOMINAL STRUCTURE AND PRESENT CLAUSES
+SI-01 — Core nouns, adjectives and script consolidation
+SI-02 — Attributive adjectives and indefiniteness
+SI-03 — Demonstratives and nominal predication
+SI-04 — Plural nouns and adjective invariance
+SI-05 — Cardinal numbers and inanimate counted nouns
+SI-06 — Independent pronouns and first-person SOV clauses
+SI-07 — Present agreement: -මි, -යි, -මු, -ති
+SI-08 — Common present stems and mass nouns
+SI-09 — Animate noun subjects and number agreement
+SI-10 — Directional dative -ට and motion verbs
+SI-11 — Locations and animate versus inanimate presence
+SI-12 — Existence and dative possession with ඇත
+SI-13 — Genitive possession and family vocabulary
+SI-14 — Negation: නො-, නැත and නොවේ
+SI-15 — Polar questions in nominal and existential clauses
+
+STAGE 2 — PRODUCTIVE WRITTEN SIMPLE CLAUSES
+SI-16 — Verbal polar questions and interrogative focus: ද, -න්නේ forms and question scope
+SI-17 — Wh-questions: කවුද/කවරෙක්, කුමක්ද, කොහේද, කවදාද, ඇයි; question-focused verb forms
+SI-18 — Second-person address and agreement: ඔබ, contextual/formal alternatives, questions and answers
+SI-19 — Personal pronoun paradigms: nominative versus accusative/oblique (මම/මා, ඔවුහු/ඔවුන්)
+SI-20 — Direct objects: definite and indefinite animate forms, inanimate syncretism and lexical alternations
+SI-21 — Dative recipients and transfer verbs: දෙනවා and other verb stems in written agreement
+SI-22 — Genitive forms across noun classes: possessors, plural oblique stems, relational phrases
+SI-23 — Instrumental and ablative: -ෙන්/-ින්, animate -ගෙන්, means and source
+SI-24 — Locative alternatives and postpositions: තුළ, මත, අසල, යට, ඉදිරිපිට, පිටුපස
+SI-25 — Comitative and coordination: සමඟ, සහ, හා and participant agreement
+SI-26 — Animate numerals: දෙදෙනෙක්, තිදෙනෙක් and counted human nouns
+SI-27 — Quantities, plural case forms, mass measures and distribution
+SI-28 — Time, place, manner and frequency adverbs; neutral clause placement
+SI-29 — Dative experiencers and preferences: කැමති, අවශ්‍ය, දැනේ and related patterns
+SI-30 — Adjective predicates, identity, change of state and agreement with වෙමි/වේ/වෙති
+SI-31 — Present-clause synthesis: argument order, case, questions, negation and reference
+
+STAGE 3 — TENSE, ASPECT, MODALITY AND VERBAL DERIVATION
+SI-32 — Verb classes and principal stems: a-, i-, e- and consonant-ending patterns
+SI-33 — Written simple past: first-person singular and plural endings
+SI-34 — Written simple past: third-person masculine, feminine and plural animate agreement
+SI-35 — Irregular past stems: ය/ගිය, එ/ආ, කර/කළ, ගනි/ගත්, දෙ/දුන් and others
+SI-36 — Inanimates, past agreement and past existentials තිබුණි/තිබුණේය, විය; contemporary alternatives
+SI-37 — Past negation and past interrogative forms
+SI-38 — Future time with nonpast, explicit prospective forms and time expressions
+SI-39 — Progressive and ongoing actions: -මින්, සිටීම and appropriate written alternatives
+SI-40 — Completed events and result states: past participles and auxiliary constructions
+SI-41 — Perfect and anterior meaning: කර ඇත, කර තිබේ and their past counterparts
+SI-42 — Habitual and repeated action: time adverbs, nonpast and past-habitual resources
+SI-43 — Volitional and involitive verbs: කරනවා/කෙරෙනවා, වැටෙනවා, පෙනෙනවා and written counterparts
+SI-44 — Causatives and causative/inchoative contrasts; argument restructuring
+SI-45 — Potential and ability: හැක, නොහැක; dative subjects and verbal forms
+SI-46 — Obligation, necessity and recommendations: යුතු, අවශ්‍ය, සිදු වේ
+SI-47 — Desire, intention, attempt and permission; lexical complementation
+SI-48 — Commands, requests, suggestions and prohibitions; polite versus direct forms
+SI-49 — Tense, aspect, modality, animacy and participant synthesis in short narratives
+
+STAGE 4 — NONFINITE STRUCTURES, COMPLEX CLAUSES AND DISCOURSE
+SI-50 — Infinitival and verbal-noun forms: -න්න, -නු, -ීම and constructions in -ීමට
+SI-51 — Adverbial participles and conjunctive sequences: කර, කළ පසු, කරමින්; temporal relations
+SI-52 — Present verbal adjectives (e.g. කියවන පොත as appropriate) and relative clauses before nouns
+SI-53 — Past verbal adjectives and relative clauses: කළ, කියවූ, දුටු
+SI-54 — Relative-clause interpretation, gaps, case and complex noun phrases
+SI-55 — Complementation and reported speech: බව, කියා, යැයි; embedded propositions
+SI-56 — Embedded questions, knowledge and uncertainty
+SI-57 — Temporal subordination: විට, අතර, පෙර, පසු; same and different subjects
+SI-58 — Causal and explanatory relations: නිසා, බැවින්, හෙයින්
+SI-59 — Purpose, benefit and result: සඳහා, පිණිස, -ට
+SI-60 — Conditions: නම්, -ොත් and literary alternatives; real and hypothetical conditions
+SI-61 — Concession and contrast: නමුත්, එහෙත්, වුවත්, සහ
+SI-62 — Alternatives, coordination, additive focus and limitation: හෝ, ද, පමණක්, ම
+SI-63 — Comparative and superlative structures: වඩා, තරම්, වඩාත්, ඉතා; quantity and degree
+SI-64 — Focus/emphatic forms, clefts and literary nominative/oblique subject contrast
+SI-65 — Passive and impersonal clauses: -ෙනු ලැබේ, lexical involitives, විසින්, when natural
+SI-66 — Nominalization, derivation, compounds and productive learned word formation
+SI-67 — Coreference, reflexive තම/තමා, discourse cohesion and information order
+SI-68 — Integrated written clauses across narration, explanation and argument
+
+STAGE 5 — COLLOQUIAL SINHALA AND REGISTER CONTRAST
+SI-69 — Spoken versus written contrasts: deliberate paired examples with explicit register cues
+SI-70 — Spoken subject pronouns and socially appropriate address: මම, ඔයා, එයා, අපි, ඔයාලා, එයාලා
+SI-71 — Spoken nominal predicates and assertion -යි; identity, adjectives and omitted copula
+SI-72 — Spoken definite/indefinite noun forms and plural/oblique classes; shared and differing forms
+SI-73 — Spoken present -නවා across persons; common verbs and stem classes
+SI-74 — Spoken animate ඉන්නවා and inanimate තියෙනවා; dative possession and experiencers
+SI-75 — Spoken questions and focus: ද, කවුද, මොකක්ද, කොහෙද, -න්නේ
+SI-76 — Spoken negation: නෑ/නැහැ, නෙවෙයි; negative verbal predicates and scope
+SI-77 — Spoken past -වා, irregular stems, resulting states and past negation
+SI-78 — Spoken prospective forms, habituality, -ලා participles and sequence
+SI-79 — Spoken imperatives, polite requests, -න්න complements and පුළුවන්/ඕන
+SI-80 — Spoken involitive, causative and experiential constructions; particles and emphasis
+SI-81 — Spoken relative clauses, embedding with කියලා, temporal and conditional structures
+SI-82 — Colloquial discourse particles, quotative/reportative -ලු, stance, ellipsis and repairs
+SI-83 — Register synthesis: ordinary speech, respectful address, formal oral language and contemporary writing
+
+STAGE 6 — LEXICAL AND EDUCATED-ADULT BREADTH
+SI-84 — Dates, time, calendrical terms, numbers, ordinals, money and measurement
+SI-85 — Family, kinship, relationships, domestic life and household objects
+SI-86 — Food, cooking, farming and the Sri Lankan natural environment
+SI-87 — Health, anatomy, emotions, physical description and care
+SI-88 — Work, education, trades, professions, research and institutions
+SI-89 — Shops, commerce, banking, transactions and economic life
+SI-90 — Travel, transport, directions, urban environments and infrastructure
+SI-91 — Weather, geography, biodiversity, climate and environmental issues
+SI-92 — Technology, telecommunications, media, engineering and digital life
+SI-93 — Government, law, public administration and civil society
+SI-94 — History, religion, culture, literature and the arts
+SI-95 — Science, mathematics, medicine and explanatory technical language
+SI-96 — Idiom, collocation, synonymy, loanwords and semantic distinctions
+SI-97 — Written genres: public notices, correspondence, journalism, academic and legal prose
+SI-98 — Spoken genres: dialogue, interviews, opinion, narration, respectful and intimate language
+SI-99 — Discourse synthesis, complex information structure and register-sensitive reformulation
+SI-100 — Transition from forward construction to authentic-language gap validation
+
+LONGITUDINAL DEVELOPMENT
+Continue reusing all introduced noun and verb patterns across tenses, moods, lexical domains and genres. Later prompts should increasingly combine established grammar and new vocabulary naturally rather than fill every remaining paradigm cell. Once representative written and spoken structures have been meaningfully introduced, sample authentic contemporary material across relevant registers, identify production gaps, and close those gaps with prerequisite-aware independent cards. No fixed total marks completion.
+
+REFERENCE FOR FUTURE GENERATION
+Foreign Service Institute, Sinhalese Literary (especially lessons 1–3 for predication, present agreement, cases, emphasis and negation): https://fsi-languages.yojik.eu/languages/other/Sinhala/sinhalese-literary.pdf
+James W. Gair, Studies in South Asian Linguistics: Sinhala and Other South Asian Languages (1998), especially the chapter "Syntactic Theory, AGR, and Sinhala Diglossia": https://doi.org/10.1093/oso/9780195095210.003.0018
+Use these as grammar references, not as a source of flashcard text; check contemporary usage for evolving register or lexical conventions.
