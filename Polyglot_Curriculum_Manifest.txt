@@ -964,8 +964,11 @@ Reference: Standard Bauan Fijian.
 TOK PISIN
 ID allocation: 14200000-14299999
 CSV: Cards/Tok Pisin.csv
-Development: Exploratory 15-card micro deck; no syllabus frontier.
-Reference: Contemporary Papua New Guinea Tok Pisin.
+Development: Systematic seed deck; 129 cards; used IDs 14200000–14200128.
+Reference: Contemporary widely understood Papua New Guinea Tok Pisin; conventional written spellings, with regional and reduced forms treated later.
+Syllabus: Syllabi/Polyglot_Tok_Pisin_Syllabus_v0.1.txt
+Frontier: TP-16 — Dual pronouns and inclusive/exclusive dual reference
+Checkpoint: Original 15 cards preserved. Cards 14200015–14200128 open TP-01–TP-15: descriptive and nominal predicates, dispela and -pela modifiers, singular and plural pronouns with predicate-marker i, transitive and intransitive verbs, ol plural marking, inclusive/exclusive we, counted noun phrases, bilong possession, gat possession/existence, stap and long for location, go/kam motion, no-negation and introductory questions. Conventional full spellings and the widely taught predicate-marker pattern are used for exact matching without treating genuine variation as error. Next establish dual pronouns and distinguish inclusive/exclusive dual use.
 
 MĀORI
 ID allocation: 14300000-14399999
