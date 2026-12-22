@@ -1,0 +1,168 @@
+POLYGLOT TOK PISIN SYLLABUS
+
+Version: 0.1
+Status: Current
+Encoding: UTF-8
+Charter: 0.8
+Card Generation Protocol: 1.0
+Language: Tok Pisin
+Reference variety: Contemporary widely understood Papua New Guinea Tok Pisin, using conventional written forms.
+
+PURPOSE
+Graduate the original 15-card micro deck into systematic language development while retaining its stable cards. The units map the introductions of structures and lexical strands, not sealed lessons. Previously introduced patterns recur as vocabulary, constructions and discourse expand. Educated-adult competence encompasses both everyday spoken Tok Pisin and contemporary written language, not merely travel conversation. Treat Tok Pisin as an independent language with its own grammar and history, not as a form of simplified English.
+
+REFERENCE AND AUTHORING CONVENTIONS
+Use conventional Tok Pisin Latin-script spelling consistent with the existing micro deck. Prefer widely recognized full forms such as dispela, bilong, long, mipela, yupela, bikpela and gutpela; later introduce reduced and regional forms as meaningful variants in context. The working reference is contemporary broadly understood usage, not an attempt to codify all varieties or impose English spelling. Keep InputHint blank unless a genuine input requirement arises. Orthographic variation is documented rather than represented as multiple answers in a single Target.
+
+Tok Pisin nouns normally do not inflect for case, gender or number. Plural marking with ol precedes the noun, while explicit numerals normally make a separate plural particle unnecessary. Wanpela can mark one or an indefinite referent, but English definite and indefinite articles must not be translated mechanically. Dispela identifies a referent, and spatial/discourse contrast is refined later. Common descriptive modifiers formed with -pela precede nouns, and many can also function as predicates; other adjectives and modifying phrases may have different shapes or positions (liklik, nogut, etc.). Introduce modifiers through natural examples rather than an artificial universal suffix rule.
+
+A basic clause uses subject-predicate order, normally with direct objects after the verb. The initial target convention uses the predicate marker i with lexical noun subjects, em, ol, mipela and yupela; simple mi, yu and yumi ordinarily occur without i. Broader person/number forms, regional variability and discourse-conditioned omission are developed subsequently. The marker is not an English copular verb: descriptive clauses such as the existing Haus i bikpela. have no separate equivalent of English be. Nominal identification can use an em construction (as in the existing Dispela em haus.) or a nominal predicate without an overt copula. For location/presence use stap, for possession/existence gat, and for possessive noun phrases bilong. Do not collapse all of these systems into a single "to be" or "to have" paradigm.
+
+Use the same personal pronouns in ordinary subject and object roles. Em does not encode English he/she/it gender. Distinguish the first-person plural inclusive yumi (including the addressee) from exclusive mipela (excluding the addressee) explicitly in English prompts; distinguish number when English you or we is underdetermined. Prefer independent noun referents when sex or other reference distinctions matter. Introduce dual forms (mitupela, yumitupela, yutupela, tupela) next, then trial forms and their variable use. Avoid requiring unnecessary gender qualifications where Tok Pisin does not distinguish gender.
+
+Teach high-frequency transitive forms such as lukim, harim, baim and laikim with objects. The productive transitive suffix -im is not universal: some verbs take objects without it, others have stem or meaning differences between transitive and intransitive forms. Learn lexical frames and productive contrasts rather than adding -im mechanically or translating English transitivity without checking Tok Pisin usage. Early unmarked verb forms can receive present or contextually appropriate time interpretations. Later develop bin, bai, pinis, save, wok long, i stap and other markers in their real positions and functions, not as obligatory English tense endings. In the opening, no normally precedes a predicate and nogat is a separate negative response.
+
+Use one canonical natural translation for each English prompt, including punctuation and the language's grammatical distinctions. Parenthetical labels are warranted for inclusive/exclusive and singular/dual/trial/plural distinctions not expressed by ordinary English. Do not mistake exact matching for the assertion that a single variant is the only grammatical Tok Pisin expression. Later authentic-text checks are particularly important for local lexical choice, new loans, register and discourse patterns.
+
+CURRENT SEED CHECKPOINT
+14200000–14200014: Untouched 15-card exploratory micro deck, including common nouns, size adjectives, nominal identification with dispela em, predicate i, laikim and greetings.
+14200015–14200128: 114 new cards open TP-01–TP-15. First introductions are checkpointed below; they are not exhaustive coverage.
+
+TP-01: 14200015–14200021
+TP-02: 14200022–14200027
+TP-03: 14200028–14200034
+TP-04: 14200035–14200042
+TP-05: 14200043–14200053
+TP-06: 14200054–14200058
+TP-07: 14200059–14200068
+TP-08: 14200069–14200075
+TP-09: 14200076–14200083
+TP-10: 14200084–14200090
+TP-11: 14200091–14200099
+TP-12: 14200100–14200105
+TP-13: 14200106–14200112
+TP-14: 14200113–14200119
+TP-15: 14200120–14200128
+Next frontier: TP-16 — Dual pronouns and inclusive/exclusive dual reference.
+
+STAGE 1 — NOUN PHRASES, BASIC PREDICATES AND SIMPLE CLAUSES
+TP-01 — Core nouns, qualities and descriptive predicates
+TP-02 — Demonstratives, attributive adjectives and identification
+TP-03 — Singular pronouns and predicate marking
+TP-04 — Basic intransitive verbs and the predicate marker i
+TP-05 — Transitive verbs, -im and basic objects
+TP-06 — Plural marking with ol and plural noun subjects
+TP-07 — Plural pronouns and inclusive/exclusive we
+TP-08 — Small cardinal numerals and counted noun phrases
+TP-09 — Possession and attribution with bilong
+TP-10 — Possession and existence with gat
+TP-11 — Location with stap and long
+TP-12 — Motion with go and kam
+TP-13 — Negation with no
+TP-14 — Polar questions and short answers
+TP-15 — First interrogative words and questions
+
+STAGE 2 — PARTICIPANTS, OBJECTS, SPACE AND NOUN-PHRASE EXPANSION
+TP-16 — Dual pronouns and inclusive/exclusive dual reference: mitupela, yumitupela, yutupela, tupela
+TP-17 — Trial and broader plural reference: mitripela, yumitripela, yutripela, tripela; variation in actual use
+TP-18 — Object pronouns: mi, yu, em, yumi, mipela, yupela, ol; dual and trial forms in context
+TP-19 — Transitive/intransitive verb contrasts and productive -im: kuk/kukim, tok/tokim and lexical exceptions
+TP-20 — Giving, receiving, taking, carrying and placing: givim, kisim, karim, bringim, putim
+TP-21 — Participants and prepositional recipients, beneficiaries and sources with long and bilong
+TP-22 — Accompaniment and association: wantaim, shared activities and coordinated noun phrases
+TP-23 — Relational spatial expressions: insait long, antap long, klostu long, aninit long, ausait long
+TP-24 — Direction and deictic motion: go, kam, bek, antap, daun; origin and goal in context
+TP-25 — Further demonstratives and referent tracking: dispela, ia, hap, hap ya, hia and contextual distance
+TP-26 — Indefiniteness and alternatives: wanpela, narapela, sampela; counted versus uncounted reference
+TP-27 — Quantification: planti, liklik, olgeta, wan wan, tasol and noun-phrase scope
+TP-28 — Gender when semantically relevant: pikinini man/meri and other lexical classifications
+TP-29 — Adjectives and modifier order: productive -pela, postposed modifiers, degree and lexical exceptions
+TP-30 — Comparison, equality and degree: winim, wankain, olsem, moa, tumas and related natural constructions
+TP-31 — Larger numbers, ordinals, prices, measures, dates and clock time; variant numerical conventions
+TP-32 — Extended questions: wanem taim, bilong wanem, olsem wanem, hamas, interrogative noun phrases
+TP-33 — Subject, predicate, object, possessive, question, reference and place synthesis
+
+STAGE 3 — TIME, ASPECT, MODALITY AND DIRECTIVES
+TP-34 — Unmarked verbs in temporal context; nau, asde, tumora and explicit reference times
+TP-35 — Past time with bin, including its relationship to i and unmarked contextual past
+TP-36 — Future and irrealis bai: sentence-initial and post-subject positions
+TP-37 — Completion and resultant states with pinis, including lexical and aspectual uses
+TP-38 — Habitual save and its contrast with lexical save (know, know how); reduced sa later
+TP-39 — Ongoing actions with wok long and postverbal i stap; contrast locative stap
+TP-40 — Continuation and duration: serial i go, reduplication and repeated actions
+TP-41 — Imminent and intended actions with laik, versus lexical liking/wanting with laikim
+TP-42 — Necessity and obligation with mas, including modal scope
+TP-43 — Ability and feasibility with inap, and lexical senses of sufficiency or reach
+TP-44 — Permission and possibility with ken, contrasted with inap in natural contexts
+TP-45 — Polite requests, basic affirmative imperatives and subject omission in commands
+TP-46 — Negative commands and prohibitions with no ken; negation of modal and aspectual predicates
+TP-47 — Stance and uncertainty with ating, tru, nogat, and epistemic mas
+TP-48 — Temporal sequence and scheduling: past, present, future and adverb placement
+TP-49 — Multi-marker combinations and their scope, including bin/no/save/ken and bai
+TP-50 — Integrated narration, habitual activity, bounded events, plans and permissions
+
+STAGE 4 — SERIAL VERBS, COMPLEX CLAUSES AND DISCOURSE
+TP-51 — Intransitive and transitive lexical frames; causative alternations and -im formation
+TP-52 — Serial verbs with motion and direction: kisim ... i kam, bringim ... i go, go lukim
+TP-53 — Serial verbs for action sequence, change of location and result; distinguish from coordination
+TP-54 — Means, instruments, paths, sources and affected participants in complex predicates
+TP-55 — Purpose and function with bilong, including noun/verb complements
+TP-56 — Coordination with na, o and tasol; shared participants and clause boundaries
+TP-57 — Complement-taking verbs: tok, ting, save, laik and their characteristic frames
+TP-58 — Quotation and reported propositions with olsem; direct and embedded speech
+TP-59 — Temporal clauses with taim, bihain and other sequence expressions
+TP-60 — Conditional constructions with sapos and result clauses with bai
+TP-61 — Cause, reason and explanation: long wanem, bikos and appropriate contextual alternatives
+TP-62 — Purpose, intended results, consequences and contrastive clauses
+TP-63 — Relative clauses: juxtaposition, pronoun-based constructions and husat/we variants
+TP-64 — Relative-clause delimitation and anaphoric ia; natural written versus spoken choices
+TP-65 — Repeated and embedded predicates, i in serial and subordinated structures, participant tracking
+TP-66 — Reflexivity and emphasis with yet; reciprocal meanings and lexical constructions
+TP-67 — Negation, uncertainty and indefinite reference across complex sentences
+TP-68 — Topic, focus, contrast, fronting, repeated subjects and information structure
+TP-69 — Discourse markers: nau, orait, na, tasol, em nau, pinis; narration and turn-taking
+TP-70 — Integrated complex clauses, discourse reference and narrative cohesion
+
+STAGE 5 — WORD FORMATION, LITERACY, VARIATION AND LEXICAL STRANDS
+TP-71 — Compound nouns, productive noun-noun relations and lexicalized expressions
+TP-72 — Reduplication in action, intensity, distribution and lexicalized meanings
+TP-73 — Productive adjective and verb derivation, including lexicalized -pela and -im
+TP-74 — Loanword adaptation, spelling conventions, homophones and semantic change
+TP-75 — Full and reduced forms (bilong/blong, long/lo, save/sa, -pela/-pla); comprehension across registers
+TP-76 — Regional and contact-driven variation in predicate marking and plural marking
+TP-77 — Politeness, address, greetings, social relationships and pragmatic distinctions
+TP-78 — Family, kinship, home, community and culturally grounded social vocabulary
+TP-79 — Food, markets, gardens, agriculture, fishing and cooking
+TP-80 — Animals, landscapes, weather, biodiversity and the environment
+TP-81 — Body, physical states, health, medicine and healthcare institutions
+TP-82 — Housing, tools, materials, construction and domestic technology
+TP-83 — Travel, transport, geography, roads, villages, towns and infrastructure
+TP-84 — Work, trades, education, training, professions and workplaces
+TP-85 — Commerce, currency, banking, budgets and economic activity
+TP-86 — Government, local administration, law, elections and civic institutions
+TP-87 — History, cultural practices, religion, literature, music and the arts
+TP-88 — Science, mathematics, research, engineering and technical explanation
+TP-89 — Modern technology, telecommunications, media and digital communication
+TP-90 — Emotions, evaluation, interpersonal relationships, thought and abstraction
+
+STAGE 6 — EDUCATED-ADULT BREADTH AND LONGITUDINAL VALIDATION
+TP-91 — Collocations and high-frequency verbs across meanings and argument frames
+TP-92 — Idiom, figurative usage, proverbs and natural nonliteral constructions
+TP-93 — Lexical distinctions among similar words, meaning shifts and polysemy
+TP-94 — Contemporary journalism and public information in ordinary Tok Pisin
+TP-95 — Formal, institutional and professional writing; code-switching and audience/register distinctions
+TP-96 — Conversations, interviews, storytelling and other authentic spoken genres
+TP-97 — Extended arguments, reports and explanations; discourse-level grammatical synthesis
+TP-98 — Cross-register and regional comprehension with consistent production conventions
+TP-99 — Authentic-material diagnosis of missing grammatical, pragmatic and lexical capabilities
+TP-100 — Open-ended backward validation and further educated-adult competence
+
+LONGITUDINAL DEVELOPMENT
+Keep reusing already introduced structures, not just the latest branch. Expand everyday and educated-adult lexical knowledge progressively through ordinary independent examples. Once the major structures and representative lexical domains are active, use authentic contemporary language across community life, news, government, education, commerce, and spoken narrative to identify gaps. Add prerequisite-aware, independently meaningful cards that close those gaps. Document uncertain forms and regional alternatives without inventing unsupported translations. No fixed card count marks completion. The priority is an authentic productive command of the language.
+
+REFERENCE GUIDANCE
+Geoff P. Smith & Jeff Siegel (2013), "Tok Pisin", Atlas of Pidgin and Creole Language Structures Online: https://apics-online.info/surveys/22
+Tom Dutton & Dicks Thomas (1985), A New Course in Tok Pisin (Pacific Linguistics). APiCS includes examples from this reference.
+John W. M. Verhaar (1995), Toward a Reference Grammar of Tok Pisin: An Experiment in Corpus Linguistics.
+C. A. Volker (general editor, 2008), Papua New Guinea Tok Pisin English Dictionary (Oxford University Press with Wantok Niuspepa).
+Use these grammatical and lexical references alongside contemporary PNG-authored materials. The seed examples are original instructional cards, not a reproduction of any source. Later authors should verify difficult contemporary usages against authentic materials and speakers where possible.
