@@ -14,3 +14,117 @@
 14200012,Tok Pisin,I want water.,Mi laikim wara.,,sentence
 14200013,Tok Pisin,Thank you.,Tenkyu.,,sentence
 14200014,Tok Pisin,Hello.,Halo.,,sentence
+14200015,Tok Pisin,dog,dok,,noun
+14200016,Tok Pisin,good,gutpela,,adjective
+14200017,Tok Pisin,new,nupela,,adjective
+14200018,Tok Pisin,bad,nogut,,adjective
+14200019,Tok Pisin,The book is new.,Buk i nupela.,,sentence
+14200020,Tok Pisin,The child is small.,Pikinini i liklik.,,sentence
+14200021,Tok Pisin,The dog is big.,Dok i bikpela.,,sentence
+14200022,Tok Pisin,this book,dispela buk,,phrase
+14200023,Tok Pisin,a big house,bikpela haus,,phrase
+14200024,Tok Pisin,a small dog,liklik dok,,phrase
+14200025,Tok Pisin,This dog is small.,Dispela dok i liklik.,,sentence
+14200026,Tok Pisin,This is a dog.,Dispela em dok.,,sentence
+14200027,Tok Pisin,This is a good book.,Dispela em gutpela buk.,,sentence
+14200028,Tok Pisin,I,mi,,pronoun
+14200029,Tok Pisin,you (one person),yu,,pronoun
+14200030,Tok Pisin,he / she / it,em,,pronoun
+14200031,Tok Pisin,teacher,tisa,,noun
+14200032,Tok Pisin,I am a teacher.,Mi tisa.,,sentence
+14200033,Tok Pisin,doctor,dokta,,noun
+14200034,Tok Pisin,He is a doctor.,Em i dokta.,,sentence
+14200035,Tok Pisin,to work,wok,,verb
+14200036,Tok Pisin,to sleep,slip,,verb
+14200037,Tok Pisin,to walk,wokabaut,,verb
+14200038,Tok Pisin,I work.,Mi wok.,,sentence
+14200039,Tok Pisin,You work.,Yu wok.,,sentence
+14200040,Tok Pisin,She works.,Em i wok.,,sentence
+14200041,Tok Pisin,The child is sleeping.,Pikinini i slip.,,sentence
+14200042,Tok Pisin,The man is walking.,Man i wokabaut.,,sentence
+14200043,Tok Pisin,to see,lukim,,verb
+14200044,Tok Pisin,I see the dog.,Mi lukim dok.,,sentence
+14200045,Tok Pisin,She sees the child.,Em i lukim pikinini.,,sentence
+14200046,Tok Pisin,to hear,harim,,verb
+14200047,Tok Pisin,The child hears the dog.,Pikinini i harim dok.,,sentence
+14200048,Tok Pisin,food,kaikai,,noun
+14200049,Tok Pisin,banana,banana,,noun
+14200050,Tok Pisin,I eat bananas.,Mi kaikai banana.,,sentence
+14200051,Tok Pisin,He drinks water.,Em i dring wara.,,sentence
+14200052,Tok Pisin,to buy,baim,,verb
+14200053,Tok Pisin,The woman buys a book.,Meri i baim buk.,,sentence
+14200054,Tok Pisin,houses,ol haus,,noun
+14200055,Tok Pisin,children,ol pikinini,,noun
+14200056,Tok Pisin,The houses are new.,Ol haus i nupela.,,sentence
+14200057,Tok Pisin,The children are sleeping.,Ol pikinini i slip.,,sentence
+14200058,Tok Pisin,The women see the dogs.,Ol meri i lukim ol dok.,,sentence
+14200059,Tok Pisin,we (including you),yumi,,pronoun
+14200060,Tok Pisin,we (excluding you),mipela,,pronoun
+14200061,Tok Pisin,you (plural),yupela,,pronoun
+14200062,Tok Pisin,they,ol,,pronoun
+14200063,Tok Pisin,We work. (including you),Yumi wok.,,sentence
+14200064,Tok Pisin,We work. (excluding you),Mipela i wok.,,sentence
+14200065,Tok Pisin,You all drink water.,Yupela i dring wara.,,sentence
+14200066,Tok Pisin,They are sleeping.,Ol i slip.,,sentence
+14200067,Tok Pisin,We see the houses. (excluding you),Mipela i lukim ol haus.,,sentence
+14200068,Tok Pisin,We eat bananas. (including you),Yumi kaikai banana.,,sentence
+14200069,Tok Pisin,one book,wanpela buk,,phrase
+14200070,Tok Pisin,two books,tupela buk,,phrase
+14200071,Tok Pisin,three houses,tripela haus,,phrase
+14200072,Tok Pisin,four dogs,fopela dok,,phrase
+14200073,Tok Pisin,five children,faipela pikinini,,phrase
+14200074,Tok Pisin,I see two dogs.,Mi lukim tupela dok.,,sentence
+14200075,Tok Pisin,Three children are sleeping.,Tripela pikinini i slip.,,sentence
+14200076,Tok Pisin,my house,haus bilong mi,,phrase
+14200077,Tok Pisin,your book,buk bilong yu,,phrase
+14200078,Tok Pisin,his book,buk bilong em,,phrase
+14200079,Tok Pisin,their dog,dok bilong ol,,phrase
+14200080,Tok Pisin,our house (including you),haus bilong yumi,,phrase
+14200081,Tok Pisin,our house (excluding you),haus bilong mipela,,phrase
+14200082,Tok Pisin,The child's book is new.,Buk bilong pikinini i nupela.,,sentence
+14200083,Tok Pisin,The woman's dog is small.,Dok bilong meri i liklik.,,sentence
+14200084,Tok Pisin,money,mani,,noun
+14200085,Tok Pisin,I have a book.,Mi gat wanpela buk.,,sentence
+14200086,Tok Pisin,You have two books.,Yu gat tupela buk.,,sentence
+14200087,Tok Pisin,We have food. (excluding you),Mipela i gat kaikai.,,sentence
+14200088,Tok Pisin,The woman has three children.,Meri i gat tripela pikinini.,,sentence
+14200089,Tok Pisin,There is water.,I gat wara.,,sentence
+14200090,Tok Pisin,There are two houses.,I gat tupela haus.,,sentence
+14200091,Tok Pisin,here,hia,,adverb
+14200092,Tok Pisin,school,skul,,noun
+14200093,Tok Pisin,market,maket,,noun
+14200094,Tok Pisin,town,taun,,noun
+14200095,Tok Pisin,I am here.,Mi stap hia.,,sentence
+14200096,Tok Pisin,The child is at school.,Pikinini i stap long skul.,,sentence
+14200097,Tok Pisin,The woman is at the market.,Meri i stap long maket.,,sentence
+14200098,Tok Pisin,Your book is in the house.,Buk bilong yu i stap long haus.,,sentence
+14200099,Tok Pisin,They live in town.,Ol i stap long taun.,,sentence
+14200100,Tok Pisin,to go,go,,verb
+14200101,Tok Pisin,to come,kam,,verb
+14200102,Tok Pisin,I am going to the market.,Mi go long maket.,,sentence
+14200103,Tok Pisin,The doctor is coming to the house.,Dokta i kam long haus.,,sentence
+14200104,Tok Pisin,We are going to town. (including you),Yumi go long taun.,,sentence
+14200105,Tok Pisin,They are coming here.,Ol i kam hia.,,sentence
+14200106,Tok Pisin,I do not work.,Mi no wok.,,sentence
+14200107,Tok Pisin,You do not eat bananas.,Yu no kaikai banana.,,sentence
+14200108,Tok Pisin,The woman does not have a book.,Meri i no gat buk.,,sentence
+14200109,Tok Pisin,We do not have any money. (excluding you),Mipela i no gat mani.,,sentence
+14200110,Tok Pisin,The children are not at school.,Ol pikinini i no stap long skul.,,sentence
+14200111,Tok Pisin,There is no food.,I no gat kaikai.,,sentence
+14200112,Tok Pisin,This house is not big.,Dispela haus i no bikpela.,,sentence
+14200113,Tok Pisin,Do you have any money?,Yu gat mani?,,sentence
+14200114,Tok Pisin,Is the child at home?,Pikinini i stap long haus?,,sentence
+14200115,Tok Pisin,Are you all going to town?,Yupela i go long taun?,,sentence
+14200116,Tok Pisin,Is this book new?,Dispela buk i nupela?,,sentence
+14200117,Tok Pisin,Is there water?,I gat wara?,,sentence
+14200118,Tok Pisin,Yes.,Yes.,,sentence
+14200119,Tok Pisin,No.,Nogat.,,sentence
+14200120,Tok Pisin,who?,husat?,,phrase
+14200121,Tok Pisin,what?,wanem?,,phrase
+14200122,Tok Pisin,where?,we?,,phrase
+14200123,Tok Pisin,Who is here?,Husat i stap hia?,,sentence
+14200124,Tok Pisin,What do you want?,Yu laikim wanem?,,sentence
+14200125,Tok Pisin,Where is your book?,Buk bilong yu i stap we?,,sentence
+14200126,Tok Pisin,Where are they going?,Ol i go we?,,sentence
+14200127,Tok Pisin,What is the child eating?,Pikinini i kaikai wanem?,,sentence
+14200128,Tok Pisin,Whose dog is this?,Dispela em dok bilong husat?,,sentence
