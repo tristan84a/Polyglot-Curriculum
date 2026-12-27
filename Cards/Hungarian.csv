@@ -207,7 +207,7 @@
 500205,Hungarian,They go down.,Lemennek.,,sentence
 500206,Hungarian,I read the whole book.,Elolvasom az egész könyvet.,,sentence
 500207,Hungarian,I write the whole letter.,Megírom az egész levelet.,,sentence
-500208,Hungarian,I do not read the book.,Nem olvasom el a könyvet.,,sentence
+500208,Hungarian,I do not read the book.,Nem olvasom a könyvet.,,sentence
 500209,Hungarian,Do you write the letter? (singular informal),Megírod a levelet?,,sentence
 500210,Hungarian,today,ma,,adverb
 500211,Hungarian,tomorrow,holnap,,adverb
@@ -239,12 +239,12 @@
 500237,Hungarian,She bought food at the market.,Ételt vett a piacon.,,sentence
 500238,Hungarian,The train is at the station.,A vonat az állomáson van.,,sentence
 500239,Hungarian,I will work tomorrow.,Holnap dolgozni fogok.,,sentence
-500240,Hungarian,She will read the book.,El fogja olvasni a könyvet.,,sentence
+500240,Hungarian,She will read the book through.,El fogja olvasni a könyvet.,,sentence
 500241,Hungarian,We will go to the city.,A városba fogunk menni.,,sentence
 500242,Hungarian,They will come tomorrow.,Holnap fognak jönni.,,sentence
 500243,Hungarian,I am going to the market tomorrow.,Holnap a piacra megyek.,,sentence
 500244,Hungarian,I would work.,Dolgoznék.,,sentence
-500245,Hungarian,She would read the book.,Elolvasná a könyvet.,,sentence
+500245,Hungarian,She would read the book through.,Elolvasná a könyvet.,,sentence
 500246,Hungarian,We would go by train.,Vonattal mennénk.,,sentence
 500247,Hungarian,They would buy food.,Ételt vennének.,,sentence
 500248,Hungarian,I would like coffee.,Kávét szeretnék.,,sentence
@@ -256,7 +256,7 @@
 500254,Hungarian,Come here! (singular informal),Gyere ide!,,sentence
 500255,Hungarian,Go home! (singular informal),Menj haza!,,sentence
 500256,Hungarian,Do not go! (singular informal),Ne menj!,,sentence
-500257,Hungarian,Do not read the book! (singular informal),Ne olvasd el a könyvet!,,sentence
+500257,Hungarian,Do not read the book through! (singular informal),Ne olvasd el a könyvet!,,sentence
 500258,Hungarian,She sees me.,Lát engem.,,sentence
 500259,Hungarian,I see you. (singular informal),Látlak.,,sentence
 500260,Hungarian,I see him / her.,Látom őt.,,sentence
@@ -549,7 +549,7 @@
 500547,Hungarian,We change the plan.,Megváltoztatjuk a tervet.,,sentence
 500548,Hungarian,I bought the red coat.,Megvettem a piros kabátot.,,sentence
 500549,Hungarian,I bought a red coat.,Vettem egy piros kabátot.,,sentence
-500550,Hungarian,She reads the newspaper.,Elolvassa az újságot.,,sentence
+500550,Hungarian,She reads the newspaper through.,Elolvassa az újságot.,,sentence
 500551,Hungarian,She reads newspapers.,Újságokat olvas.,,sentence
 500552,Hungarian,We are looking for the doctor.,Az orvost keressük.,,sentence
 500553,Hungarian,We are looking for a doctor.,Orvost keresünk.,,sentence
