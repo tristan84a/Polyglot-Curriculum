@@ -1,6 +1,7 @@
 package com.tristan.polyglot
 
 import android.content.Context
+import android.content.SharedPreferences
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.os.Bundle
@@ -16,6 +17,9 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.CancellationException
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -51,6 +55,15 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import java.time.Instant
 import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+import org.json.JSONArray
+import org.json.JSONObject
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.text.intl.LocaleList
@@ -242,6 +255,9 @@ fun StudyScreen(context: Context) {
     }
     var replaceConfirmation by remember { mutableStateOf(false) }
     var clearConfirmation by remember { mutableStateOf(false) }
+    var restoreConfirmation by remember { mutableStateOf(false) }
+    var backupBusy by remember { mutableStateOf(false) }
+    val backupScope = rememberCoroutineScope()
 
     fun setCounter(language: String, value: Int) {
         languageCounters = languageCounters + (language to value)
@@ -296,6 +312,80 @@ fun StudyScreen(context: Context) {
                     }
             }
         }
+    val backupExportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/zip")
+    ) { uri ->
+        if (uri != null) {
+            // Take a consistent snapshot before doing file I/O off the UI thread.
+            val snapshot = cards.map { it.copy() }
+            val settings = preferences.all.toMap()
+            backupBusy = true
+            backupScope.launch {
+                try {
+                    withContext(Dispatchers.IO) {
+                        val output = context.contentResolver.openOutputStream(uri)
+                            ?: error("Could not open backup destination")
+                        output.use { writeFullBackup(it, snapshot, settings) }
+                    }
+                    importMessage = "Full backup exported: ${snapshot.size} cards and app settings."
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (_: Exception) {
+                    importMessage = "Could not export the full backup."
+                } finally {
+                    backupBusy = false
+                }
+            }
+        }
+    }
+
+    val backupRestoreLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) {
+            backupBusy = true
+            backupScope.launch {
+                try {
+                    val restored = withContext(Dispatchers.IO) {
+                        restoreFullBackup(context, uri)
+                    }
+                    cards = restored
+                    excludedLanguages = preferences.getStringSet("excluded_study_languages", emptySet())!!.toSet()
+                    languageWeights = cards.map { it.language }.distinct().associateWith {
+                        preferences.getInt("language_weight_$it", 100)
+                    }
+                    languageCounters = cards.map { it.language }.distinct().associateWith {
+                        preferences.getInt("counter_$it", 3)
+                    }
+                    answerFontSize = preferences.getInt("answer_font_size", 30).coerceIn(20, 42)
+                    flagFolder = preferences.getString("flag_folder", null)
+                    flagRefresh++
+                    currentCard = null
+                    currentCardIsNew = false
+                    answer = ""
+                    submitted = false
+                    wasCorrect = null
+                    oldWeight = null
+                    newWeight = null
+                    localeEntry = ""
+                    val folder = flagFolder
+                    val needsFlagAccess = folder != null &&
+                        context.contentResolver.persistedUriPermissions.none {
+                            it.isReadPermission && it.uri.toString() == folder
+                        }
+                    importMessage = "Restored ${cards.size} cards and app settings." +
+                        if (needsFlagAccess) " Select your flag folder again to grant access." else ""
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (_: Exception) {
+                    importMessage = "Could not restore the full backup. Check the backup file and try again."
+                } finally {
+                    backupBusy = false
+                }
+            }
+        }
+    }
+
     var pendingImportReplace by remember { mutableStateOf(false) }
     val importLauncher =
         rememberLauncherForActivityResult(
@@ -415,6 +505,26 @@ fun StudyScreen(context: Context) {
         }
     }
 
+    if (restoreConfirmation) {
+        AlertDialog(
+            onDismissRequest = { restoreConfirmation = false },
+            title = { Text("Restore full backup?") },
+            text = { Text("This replaces the entire deck, study history and app settings with the backup. Export a full backup first if you want to keep your current state.") },
+            confirmButton = { TextButton(onClick = {
+                restoreConfirmation = false
+                backupRestoreLauncher.launch(arrayOf("*/*"))
+            }) { Text("RESTORE") } },
+            dismissButton = { TextButton(onClick = { restoreConfirmation = false }) { Text("CANCEL") } }
+        )
+    }
+    if (backupBusy) {
+        AlertDialog(
+            onDismissRequest = {},
+            title = { Text("Full backup") },
+            text = { Text("Working with the backup file…") },
+            confirmButton = {}
+        )
+    }
     if (replaceConfirmation) {
         AlertDialog(onDismissRequest = { replaceConfirmation = false },
             title = { Text("Replace entire deck?") },
@@ -544,6 +654,14 @@ fun StudyScreen(context: Context) {
                 DropdownMenuItem(text = { Text("Export deck") }, onClick = {
                     menuExpanded = false
                     exportLauncher.launch("polyglot_export.csv")
+                })
+                DropdownMenuItem(text = { Text("Export full backup") }, onClick = {
+                    menuExpanded = false
+                    backupExportLauncher.launch("polyglot_backup.zip")
+                })
+                DropdownMenuItem(text = { Text("Restore full backup") }, onClick = {
+                    menuExpanded = false
+                    restoreConfirmation = true
                 })
                 DropdownMenuItem(text = { Text("Replace deck") }, onClick = {
                     menuExpanded = false
@@ -1238,9 +1356,9 @@ fun readVocabularyCsv(file: File): List<VocabCard> {
     }
 }
 
-fun validateVocabularyCsv(file: File): Boolean {
+fun validateVocabularyCsv(file: File, fullBackup: Boolean = false): Boolean {
     val lines = file.readLines(Charsets.UTF_8)
-    if (lines.size < 2) return false
+    if (lines.isEmpty() || (!fullBackup && lines.size < 2)) return false
     val header = parseCsvLine(lines.first()).map { it.removePrefix("\uFEFF").trim() }
     val mandatory = listOf("ID", "Language", "EnglishPrompt", "Target", "PartOfSpeech")
     val allowed = listOf(
@@ -1249,7 +1367,7 @@ fun validateVocabularyCsv(file: File): Boolean {
         listOf("ID", "Language", "EnglishPrompt", "Target", "PartOfSpeech", "Weight", "Active", "LastShown"),
         listOf("ID", "Language", "EnglishPrompt", "Target", "InputHint", "PartOfSpeech", "Weight", "Active", "LastShown")
     )
-    if (header !in allowed) return false
+    if (header !in allowed || (fullBackup && header != allowed.last())) return false
     val ids = mutableSetOf<Int>()
     val prompts = mutableSetOf<Pair<String, String>>()
     fun field(fields: List<String>, name: String) = fields[header.indexOf(name)]
@@ -1263,7 +1381,9 @@ fun validateVocabularyCsv(file: File): Boolean {
         val prompt = field(fields, "EnglishPrompt").trim()
         val target = field(fields, "Target").trim()
         if (language.isEmpty() || prompt.isEmpty() || target.isEmpty()) return false
-        if (!prompts.add(language to prompt)) return false
+        // Older additive imports can already have duplicate prompts across
+        // batches. A full backup must restore that existing deck faithfully.
+        if (!fullBackup && !prompts.add(language to prompt)) return false
         if ("Weight" in header) {
             val weight = field(fields, "Weight").toIntOrNull() ?: return false
             if (weight !in 2..3200) return false
@@ -1504,47 +1624,198 @@ fun saveLastShown(
         )
         .apply()
 }
-fun buildExportCsv(
-    cards: List<VocabCard>
-): String {
 
-    val builder =
-        StringBuilder()
+private const val BACKUP_FORMAT = "polyglot-full-backup"
+private const val BACKUP_VERSION = 1
 
-    builder.append(
-        "ID,Language,EnglishPrompt,Target,InputHint,PartOfSpeech,Weight,Active,LastShown\n"
-    )
+// Card weights and timestamps are already represented in deck.csv. Store all
+// other persisted preferences, including counters for languages not in the deck.
+private fun isCardStatePreference(key: String): Boolean =
+    key.startsWith("weight_") || key.startsWith("lastShown_")
 
-    for (card in cards) {
-
-        val lastShownText =
-            card.lastShown?.let {
-                Instant.ofEpochMilli(it).toString()
-            } ?: ""
-
-        val row =
-            listOf(
-                card.id.toString(),
-                card.language,
-                card.englishPrompt,
-                card.target,
-                card.inputHint,
-                card.partOfSpeech,
-                card.weight.toString(),
-                if (card.active) "TRUE" else "FALSE",
-                lastShownText
-            )
-
-        builder.append(
-            row.joinToString(",") {
-                escapeCsvField(it)
-            }
-        )
-
-        builder.append("\n")
+private fun encodeBackupPreferences(settings: Map<String, *>): String {
+    val entries = JSONObject()
+    for ((key, value) in settings) {
+        if (isCardStatePreference(key)) continue
+        val entry = JSONObject()
+        when (value) {
+            is Int -> entry.put("type", "int").put("value", value.toString())
+            is Long -> entry.put("type", "long").put("value", value.toString())
+            is Float -> entry.put("type", "float").put("value", value.toString())
+            is Boolean -> entry.put("type", "boolean").put("value", value)
+            is String -> entry.put("type", "string").put("value", value)
+            is Set<*> -> entry.put("type", "stringSet")
+                .put("value", JSONArray(value.map { it as String }.sorted()))
+            else -> error("Unsupported preference type")
+        }
+        entries.put(key, entry)
     }
+    return JSONObject()
+        .put("format", BACKUP_FORMAT)
+        .put("version", BACKUP_VERSION)
+        .put("preferences", entries)
+        .toString()
+}
 
-    return builder.toString()
+private fun decodeBackupPreferences(text: String): Map<String, Any> {
+    val root = JSONObject(text)
+    require(root.getString("format") == BACKUP_FORMAT)
+    require(root.getInt("version") == BACKUP_VERSION)
+    val entries = root.getJSONObject("preferences")
+    val result = linkedMapOf<String, Any>()
+    val keys = entries.keys()
+    while (keys.hasNext()) {
+        val key = keys.next()
+        require(!isCardStatePreference(key))
+        val entry = entries.getJSONObject(key)
+        val value: Any = when (entry.getString("type")) {
+            "int" -> entry.getString("value").toInt()
+            "long" -> entry.getString("value").toLong()
+            "float" -> entry.getString("value").toFloat()
+            "boolean" -> entry.get("value") as Boolean
+            "string" -> entry.get("value") as String
+            "stringSet" -> {
+                val array = entry.getJSONArray("value")
+                (0 until array.length()).map { array.get(it) as String }.toSet()
+            }
+            else -> error("Unknown preference type")
+        }
+        // Reject malformed types for settings the app reads directly.
+        when {
+            key.startsWith("counter_") -> require(value is Int && value >= 0)
+            key.startsWith("language_weight_") -> require(value is Int && value in 0..100000)
+            key.startsWith("keyboard_locale_") -> require(value is String && value.isNotBlank())
+            key == "excluded_study_languages" -> require(value is Set<*>)
+            key == "answer_font_size" -> require(value is Int && value in 20..42)
+            key == "flag_folder" -> require(value is String)
+        }
+        result[key] = value
+    }
+    return result
+}
+
+private fun replaceBackupPreferences(
+    preferences: SharedPreferences,
+    settings: Map<String, *>
+): Boolean {
+    val editor = preferences.edit().clear()
+    for ((key, value) in settings) {
+        when (value) {
+            is Int -> editor.putInt(key, value)
+            is Long -> editor.putLong(key, value)
+            is Float -> editor.putFloat(key, value)
+            is Boolean -> editor.putBoolean(key, value)
+            is String -> editor.putString(key, value)
+            is Set<*> -> editor.putStringSet(key, value.map { it as String }.toSet())
+            else -> error("Unsupported preference type")
+        }
+    }
+    return editor.commit()
+}
+
+private fun writeFullBackup(
+    output: OutputStream,
+    cards: List<VocabCard>,
+    settings: Map<String, *>
+) {
+    ZipOutputStream(output.buffered()).use { zip ->
+        zip.putNextEntry(ZipEntry("deck.csv"))
+        val writer = zip.bufferedWriter(Charsets.UTF_8)
+        writeDeckCsv(writer, cards)
+        writer.flush()
+        // Do not close the writer: that would close the ZIP stream.
+        zip.closeEntry()
+        zip.putNextEntry(ZipEntry("preferences.json"))
+        zip.write(encodeBackupPreferences(settings).toByteArray(Charsets.UTF_8))
+        zip.closeEntry()
+    }
+}
+
+private fun copyBackupEntry(input: InputStream, output: OutputStream, maximumBytes: Long) {
+    val buffer = ByteArray(64 * 1024)
+    var total = 0L
+    while (true) {
+        val count = input.read(buffer)
+        if (count < 0) break
+        total += count
+        require(total <= maximumBytes) { "Backup entry too large" }
+        output.write(buffer, 0, count)
+    }
+}
+
+private fun restoreFullBackup(context: Context, uri: Uri): List<VocabCard> {
+    val preferences = context.getSharedPreferences("polyglot_state", Context.MODE_PRIVATE)
+    val vocabularyFile = File(context.filesDir, "polyglot_vocabulary.csv")
+    val stagedDeck = File.createTempFile("polyglot_restore_", ".csv", context.filesDir)
+    val stagedSettings = File.createTempFile("polyglot_restore_", ".json", context.cacheDir)
+    try {
+        val entries = mutableSetOf<String>()
+        val input = context.contentResolver.openInputStream(uri)
+            ?: error("Could not open backup")
+        ZipInputStream(input.buffered()).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                require(!entry.isDirectory && entries.add(entry.name))
+                when (entry.name) {
+                    "deck.csv" -> stagedDeck.outputStream().use {
+                        copyBackupEntry(zip, it, 1024L * 1024 * 1024)
+                    }
+                    "preferences.json" -> stagedSettings.outputStream().use {
+                        copyBackupEntry(zip, it, 64L * 1024 * 1024)
+                    }
+                    else -> error("Unrecognized backup entry")
+                }
+                zip.closeEntry()
+            }
+        }
+        require(entries == setOf("deck.csv", "preferences.json"))
+        require(validateVocabularyCsv(stagedDeck, fullBackup = true))
+        val restoredCards = readVocabularyCsv(stagedDeck)
+        val restoredSettings = decodeBackupPreferences(stagedSettings.readText(Charsets.UTF_8))
+
+        // Fully parse and validate both files before replacing anything. Restore
+        // the old settings if committing the preferences or moving the deck fails.
+        val previousSettings = preferences.all.toMap()
+        try {
+            check(replaceBackupPreferences(preferences, restoredSettings))
+            Files.move(
+                stagedDeck.toPath(), vocabularyFile.toPath(),
+                StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING
+            )
+        } catch (e: Exception) {
+            check(replaceBackupPreferences(preferences, previousSettings)) {
+                "Could not roll back the app settings"
+            }
+            throw e
+        }
+        return restoredCards
+    } finally {
+        stagedDeck.delete()
+        stagedSettings.delete()
+    }
+}
+
+fun buildExportCsv(cards: List<VocabCard>): String = buildString {
+    writeDeckCsv(this, cards)
+}
+
+private fun writeDeckCsv(output: Appendable, cards: List<VocabCard>) {
+    output.append("ID,Language,EnglishPrompt,Target,InputHint,PartOfSpeech,Weight,Active,LastShown\n")
+    for (card in cards) {
+        val row = listOf(
+            card.id.toString(),
+            card.language,
+            card.englishPrompt,
+            card.target,
+            card.inputHint,
+            card.partOfSpeech,
+            card.weight.toString(),
+            if (card.active) "TRUE" else "FALSE",
+            card.lastShown?.let { Instant.ofEpochMilli(it).toString() } ?: ""
+        )
+        output.append(row.joinToString(",") { escapeCsvField(it) })
+        output.append('\n')
+    }
 }
 
 fun escapeCsvField(
