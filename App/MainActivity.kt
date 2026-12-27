@@ -233,7 +233,12 @@ fun StudyScreen(context: Context) {
     var currentCardIsNew by remember { mutableStateOf(currentCard?.lastShown == null) }
     var importMessage by remember { mutableStateOf<String?>(null) }
     var menuExpanded by remember { mutableStateOf(false) }
-    var flagFolder by remember { mutableStateOf(preferences.getString("flag_folder", null)) }
+    var menuPage by remember { mutableStateOf("main") }
+    var showLocaleEditor by remember { mutableStateOf(false) }
+    var localeRevision by remember { mutableStateOf(0) }
+    var flagFolder by remember {
+        mutableStateOf(preferences.getString("flag_folder", null)?.takeIf { it.isNotBlank() })
+    }
     var flagRefresh by remember { mutableStateOf(0) }
     val flagCache = remember(flagFolder, flagRefresh) { mutableMapOf<String, FlagArtwork?>() }
     val flagFolderLauncher = rememberLauncherForActivityResult(
@@ -358,8 +363,10 @@ fun StudyScreen(context: Context) {
                         preferences.getInt("counter_$it", 3)
                     }
                     answerFontSize = preferences.getInt("answer_font_size", 30).coerceIn(20, 42)
-                    flagFolder = preferences.getString("flag_folder", null)
+                    flagFolder = preferences.getString("flag_folder", null)?.takeIf { it.isNotBlank() }
                     flagRefresh++
+                    localeRevision++
+                    showLocaleEditor = false
                     currentCard = null
                     currentCardIsNew = false
                     answer = ""
@@ -482,26 +489,101 @@ fun StudyScreen(context: Context) {
             }
         }
 
-    val weightImportLauncher = rememberLauncherForActivityResult(
+    val preferencesExportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) {
+            try {
+                // Include effective defaults so the exported file can be edited
+                // even for settings which have never been explicitly changed.
+                val settings = mutableMapOf<String, Any?>()
+                settings.putAll(preferences.all)
+                for (language in availableLanguages) {
+                    settings.putIfAbsent("counter_$language", languageCounters[language] ?: 3)
+                    settings.putIfAbsent("language_weight_$language", languageWeights[language] ?: 100)
+                }
+                settings.putIfAbsent("excluded_study_languages", excludedLanguages)
+                settings.putIfAbsent("answer_font_size", answerFontSize)
+                settings.putIfAbsent("flag_folder", flagFolder ?: "")
+                val json = encodeBackupPreferences(settings, pretty = true)
+                val output = context.contentResolver.openOutputStream(uri)
+                    ?: error("Could not open preferences destination")
+                output.bufferedWriter(Charsets.UTF_8).use { it.write(json) }
+                importMessage = "Preferences exported."
+            } catch (_: Exception) {
+                importMessage = "Could not export preferences."
+            }
+        }
+    }
+
+    val preferencesImportLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.OpenDocument()
     ) { uri ->
         if (uri != null) {
             try {
-                val csv = context.contentResolver.openInputStream(uri)
+                val text = context.contentResolver.openInputStream(uri)
                     ?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
-                val updated = csv?.let { parseLanguageWeightsCsv(it, languageWeights) }
-                if (updated == null) {
-                    importMessage = "Invalid language-weight CSV; nothing changed."
+                    ?.removePrefix("\uFEFF") ?: error("Could not open preferences")
+                // Also accept the old Language,Weight CSV via this menu item.
+                val patch: Map<String, Any> = if (text.trimStart().startsWith("{")) {
+                    decodeBackupPreferences(text)
                 } else {
-                    languageWeights = updated
-                    val editor = preferences.edit()
-                    updated.forEach { (language, weight) ->
-                        editor.putInt("language_weight_$language", weight)
-                    }
-                    editor.apply()
-                    importMessage = "Language weights updated."
+                    val weights = parseLanguageWeightsCsv(text, emptyMap())
+                        ?: error("Invalid preferences or language weights file")
+                    weights.mapKeys { (language, _) -> "language_weight_$language" }
                 }
-            } catch (_: Exception) { importMessage = "Could not import language weights." }
+                val previous = preferences.all.toMap()
+                if (!replaceBackupPreferences(preferences, patch, replaceExisting = false)) {
+                    check(replaceBackupPreferences(preferences, previous))
+                    error("Could not save preferences")
+                }
+
+                // Refresh the live screen without drawing a new card or touching
+                // individual card weights, timestamps or in-progress answers.
+                excludedLanguages = preferences.getStringSet("excluded_study_languages", emptySet())!!.toSet()
+                languageWeights = availableLanguages.associateWith {
+                    preferences.getInt("language_weight_$it", 100)
+                }
+                languageCounters = availableLanguages.associateWith {
+                    preferences.getInt("counter_$it", 3)
+                }
+                answerFontSize = preferences.getInt("answer_font_size", 30).coerceIn(20, 42)
+                if ("flag_folder" in patch) {
+                    flagFolder = preferences.getString("flag_folder", null)?.takeIf { it.isNotBlank() }
+                    flagRefresh++
+                }
+                if (patch.keys.any { it.startsWith("keyboard_locale_") }) {
+                    localeRevision++
+                    localeEntry = ""
+                    showLocaleEditor = false
+                }
+                val displayed = currentCard
+                if (displayed != null &&
+                    (displayed.language in excludedLanguages ||
+                        (languageWeights[displayed.language] ?: 100) == 0)
+                ) {
+                    // The current language is no longer eligible. Wait for the
+                    // user to start studying; importing must not reset counters.
+                    currentCard = null
+                    currentCardIsNew = false
+                    showLocaleEditor = false
+                    localeEntry = ""
+                    answer = ""
+                    submitted = false
+                    wasCorrect = null
+                    oldWeight = null
+                    newWeight = null
+                }
+                val folder = flagFolder
+                val needsFlagAccess = "flag_folder" in patch && folder != null &&
+                    context.contentResolver.persistedUriPermissions.none {
+                        it.isReadPermission && it.uri.toString() == folder
+                    }
+                importMessage = "Imported ${patch.size} preference entries. Card study history unchanged." +
+                    if (needsFlagAccess) " Select your flag folder again to grant access." else ""
+            } catch (_: Exception) {
+                importMessage = "Could not import preferences. Check the file and try again."
+            }
         }
     }
 
@@ -619,66 +701,82 @@ fun StudyScreen(context: Context) {
     fun StudyMenu() {
         Box {
             IconButton(
-                onClick = { menuExpanded = true },
+                onClick = {
+                    menuPage = "main"
+                    menuExpanded = true
+                },
                 modifier = Modifier.size(56.dp).background(MaterialTheme.colorScheme.secondary)
             ) {
                 Text("⋮", fontSize = 28.sp, color = MaterialTheme.colorScheme.onSecondary)
             }
-            DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
-                DropdownMenuItem(text = { Text("Select flag folder") }, onClick = {
-                    menuExpanded = false
-                    flagFolderLauncher.launch(null)
-                })
-                DropdownMenuItem(text = { Text("Refresh flags") }, onClick = {
-                    menuExpanded = false
-                    flagRefresh++
-                })
-                DropdownMenuItem(text = { Text("Hide flags") }, onClick = {
-                    menuExpanded = false
-                    flagFolder = null
-                    preferences.edit().remove("flag_folder").apply()
-                })
-                DropdownMenuItem(text = { Text("Study languages") }, onClick = {
-                    menuExpanded = false
-                    showLanguagePicker = true
-                })
-                DropdownMenuItem(text = { Text("Import / update cards") }, onClick = {
-                    menuExpanded = false
-                    pendingImportReplace = false
-                    importLauncher.launch(arrayOf("*/*"))
-                })
-                DropdownMenuItem(text = { Text("Import language weights") }, onClick = {
-                    menuExpanded = false
-                    weightImportLauncher.launch(arrayOf("*/*"))
-                })
-                DropdownMenuItem(text = { Text("Export deck") }, onClick = {
-                    menuExpanded = false
-                    exportLauncher.launch("polyglot_export.csv")
-                })
-                DropdownMenuItem(text = { Text("Export full backup") }, onClick = {
-                    menuExpanded = false
-                    backupExportLauncher.launch("polyglot_backup.zip")
-                })
-                DropdownMenuItem(text = { Text("Restore full backup") }, onClick = {
-                    menuExpanded = false
-                    restoreConfirmation = true
-                })
-                DropdownMenuItem(text = { Text("Replace deck") }, onClick = {
-                    menuExpanded = false
-                    replaceConfirmation = true
-                })
-                DropdownMenuItem(text = { Text("Clear deck") }, onClick = {
-                    menuExpanded = false
-                    clearConfirmation = true
-                })
-                DropdownMenuItem(text = { Text("Answer font smaller (−)") }, onClick = {
-                    answerFontSize = (answerFontSize - 2).coerceAtLeast(20)
-                    preferences.edit().putInt("answer_font_size", answerFontSize).apply()
-                })
-                DropdownMenuItem(text = { Text("Answer font larger (+)") }, onClick = {
-                    answerFontSize = (answerFontSize + 2).coerceAtMost(42)
-                    preferences.edit().putInt("answer_font_size", answerFontSize).apply()
-                })
+            DropdownMenu(expanded = menuExpanded, onDismissRequest = {
+                menuExpanded = false
+                menuPage = "main"
+            }) {
+                when (menuPage) {
+                    "data" -> {
+                        DropdownMenuItem(text = { Text("‹ Back") }, onClick = { menuPage = "main" })
+                        DropdownMenuItem(text = { Text("Export deck") }, onClick = {
+                            menuExpanded = false
+                            exportLauncher.launch("polyglot_export.csv")
+                        })
+                        DropdownMenuItem(text = { Text("Replace deck") }, onClick = {
+                            menuExpanded = false
+                            replaceConfirmation = true
+                        })
+                        DropdownMenuItem(text = { Text("Clear deck") }, onClick = {
+                            menuExpanded = false
+                            clearConfirmation = true
+                        })
+                        DropdownMenuItem(text = { Text("Export full backup") }, onClick = {
+                            menuExpanded = false
+                            backupExportLauncher.launch("polyglot_backup.zip")
+                        })
+                        DropdownMenuItem(text = { Text("Restore full backup") }, onClick = {
+                            menuExpanded = false
+                            restoreConfirmation = true
+                        })
+                    }
+                    "settings" -> {
+                        DropdownMenuItem(text = { Text("‹ Back") }, onClick = { menuPage = "main" })
+                        DropdownMenuItem(text = { Text("Export preferences") }, onClick = {
+                            menuExpanded = false
+                            preferencesExportLauncher.launch("preferences.json")
+                        })
+                        DropdownMenuItem(text = { Text("Import preferences") }, onClick = {
+                            menuExpanded = false
+                            preferencesImportLauncher.launch(arrayOf("*/*"))
+                        })
+                        DropdownMenuItem(text = { Text("Select flag folder") }, onClick = {
+                            menuExpanded = false
+                            flagFolderLauncher.launch(null)
+                        })
+                    }
+                    else -> {
+                        DropdownMenuItem(text = { Text("Study languages") }, onClick = {
+                            menuExpanded = false
+                            showLanguagePicker = true
+                        })
+                        DropdownMenuItem(
+                            text = { Text("Change keyboard locale") },
+                            enabled = currentCard != null,
+                            onClick = {
+                                menuExpanded = false
+                                currentCard?.let { card ->
+                                    localeEntry = preferences.getString("keyboard_locale_${card.language}", "") ?: ""
+                                    showLocaleEditor = true
+                                }
+                            }
+                        )
+                        DropdownMenuItem(text = { Text("Import / update cards") }, onClick = {
+                            menuExpanded = false
+                            pendingImportReplace = false
+                            importLauncher.launch(arrayOf("*/*"))
+                        })
+                        DropdownMenuItem(text = { Text("Data management ›") }, onClick = { menuPage = "data" })
+                        DropdownMenuItem(text = { Text("Settings ›") }, onClick = { menuPage = "settings" })
+                    }
+                }
             }
         }
     }
@@ -728,7 +826,7 @@ fun StudyScreen(context: Context) {
             }
         }
 
-        var localeCode by remember(card.language) {
+        var localeCode by remember(card.language, localeRevision) {
             mutableStateOf(
                 preferences.getString(
                     "keyboard_locale_${card.language}",
@@ -737,11 +835,15 @@ fun StudyScreen(context: Context) {
             )
         }
 
-        if (localeCode == null) {
+        if (localeCode == null || showLocaleEditor) {
 
+            val requiredLocale = localeCode == null
             AlertDialog(
                 onDismissRequest = {
-                    // Don't dismiss by tapping outside the dialog.
+                    if (!requiredLocale) {
+                        showLocaleEditor = false
+                        localeEntry = ""
+                    }
                 },
                 title = {
                     Text("Keyboard for ${card.language}")
@@ -786,10 +888,19 @@ fun StudyScreen(context: Context) {
 
                                 localeCode = code
                                 localeEntry = ""
+                                showLocaleEditor = false
                             }
                         }
                     ) {
                         Text("SAVE")
+                    }
+                },
+                dismissButton = {
+                    if (!requiredLocale) {
+                        TextButton(onClick = {
+                            showLocaleEditor = false
+                            localeEntry = ""
+                        }) { Text("CANCEL") }
                     }
                 }
             )
@@ -1633,10 +1744,11 @@ private const val BACKUP_VERSION = 1
 private fun isCardStatePreference(key: String): Boolean =
     key.startsWith("weight_") || key.startsWith("lastShown_")
 
-private fun encodeBackupPreferences(settings: Map<String, *>): String {
+private fun encodeBackupPreferences(settings: Map<String, *>, pretty: Boolean = false): String {
     val entries = JSONObject()
-    for ((key, value) in settings) {
-        if (isCardStatePreference(key)) continue
+    for ((key, value) in settings.entries
+        .filterNot { isCardStatePreference(it.key) }.sortedBy { it.key }
+    ) {
         val entry = JSONObject()
         when (value) {
             is Int -> entry.put("type", "int").put("value", value.toString())
@@ -1650,11 +1762,11 @@ private fun encodeBackupPreferences(settings: Map<String, *>): String {
         }
         entries.put(key, entry)
     }
-    return JSONObject()
+    val document = JSONObject()
         .put("format", BACKUP_FORMAT)
         .put("version", BACKUP_VERSION)
         .put("preferences", entries)
-        .toString()
+    return if (pretty) document.toString(2) else document.toString()
 }
 
 private fun decodeBackupPreferences(text: String): Map<String, Any> {
@@ -1696,9 +1808,11 @@ private fun decodeBackupPreferences(text: String): Map<String, Any> {
 
 private fun replaceBackupPreferences(
     preferences: SharedPreferences,
-    settings: Map<String, *>
+    settings: Map<String, *>,
+    replaceExisting: Boolean = true
 ): Boolean {
-    val editor = preferences.edit().clear()
+    val editor = preferences.edit()
+    if (replaceExisting) editor.clear()
     for ((key, value) in settings) {
         when (value) {
             is Int -> editor.putInt(key, value)
