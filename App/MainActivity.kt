@@ -247,13 +247,6 @@ fun StudyScreen(context: Context) {
         languageCounters = languageCounters + (language to value)
         preferences.edit().putInt("counter_$language", value).apply()
     }
-    fun resetCounters() {
-        val editor = preferences.edit()
-        preferences.all.keys.filter { it.startsWith("counter_") }.forEach { editor.remove(it) }
-        languageCounters = cards.map { it.language }.distinct().associateWith { 3 }
-        languageCounters.forEach { (language, counter) -> editor.putInt("counter_$language", counter) }
-        editor.apply()
-    }
     fun chooseCard(excludedId: Int?) {
         val (next, isNew) = selectScheduledCard(
             cards.filter { it.language !in excludedLanguages },
@@ -338,33 +331,56 @@ fun StudyScreen(context: Context) {
 
                     if (temporaryFile.exists() && validateVocabularyCsv(temporaryFile)) {
                         val incoming = readVocabularyCsv(temporaryFile)
-                        val existingIds = cards.map { it.id }.toSet()
-                        val additions = incoming.filter { it.id !in existingIds }
                         val replacing = pendingImportReplace
-                        val combined = if (replacing) incoming else cards + additions
-                        val staged = File(context.filesDir, "polyglot_vocabulary.stage.csv")
-                        staged.writeText(buildExportCsv(combined), Charsets.UTF_8)
-                        if (replacing) {
-                            clearCardState(context)
-                            adoptImportedState(context, staged)
+                        val hasInputHint = "InputHint" in parseCsvLine(
+                            temporaryFile.bufferedReader(Charsets.UTF_8).use { it.readLine() }
+                        ).map { it.removePrefix("\uFEFF").trim() }
+                        val merge = if (replacing) null else mergeVocabularyCards(cards, incoming, hasInputHint)
+                        if (replacing || (merge != null && (merge.added > 0 || merge.updated > 0))) {
+                            val previousCard = currentCard
+                            val combined = merge?.cards ?: incoming
+                            val staged = File(context.filesDir, "polyglot_vocabulary.stage.csv")
+                            staged.writeText(buildExportCsv(combined), Charsets.UTF_8)
+                            if (replacing) {
+                                clearCardState(context)
+                                adoptImportedState(context, staged)
+                            }
+                            staged.copyTo(importedFile, overwrite = true)
+                            staged.delete()
+                            // Keep unchanged card objects on merge so an in-progress
+                            // answer and subsequent weight updates reference the same card.
+                            cards = if (replacing) loadCardsFromCsv(context) else combined
+                            languageWeights = cards.map { it.language }.distinct().associateWith {
+                                preferences.getInt("language_weight_$it", 100)
+                            }
+                            languageCounters = cards.map { it.language }.distinct().associateWith {
+                                preferences.getInt("counter_$it", 3)
+                            }
+
+                            // Importing is not a study action. Keep the current card on
+                            // an additive import; otherwise let the user start studying
+                            // explicitly rather than introducing a card during import.
+                            val retained = if (replacing) null else cards.firstOrNull {
+                                it.id == previousCard?.id && it.active &&
+                                    it.language !in excludedLanguages &&
+                                    (languageWeights[it.language] ?: 100) > 0
+                            }
+                            currentCard = retained
+                            if (retained == null || previousCard == null ||
+                                retained.language != previousCard.language ||
+                                retained.englishPrompt != previousCard.englishPrompt ||
+                                retained.target != previousCard.target
+                            ) {
+                                if (retained == null) currentCardIsNew = false
+                                answer = ""
+                                submitted = false
+                                wasCorrect = null
+                                oldWeight = null
+                                newWeight = null
+                            }
                         }
-                        staged.copyTo(importedFile, overwrite = true)
-                        staged.delete()
-                        cards = loadCardsFromCsv(context)
-                        languageWeights = cards.map { it.language }.distinct().associateWith {
-                            preferences.getInt("language_weight_$it", 100)
-                        }
-                        languageCounters = cards.map { it.language }.distinct().associateWith {
-                            preferences.getInt("counter_$it", 3)
-                        }
-                        chooseCard(null)
-                        importMessage = if (replacing) "Replaced deck with ${cards.size} cards."
-                            else "Added ${additions.size} cards; skipped ${incoming.size - additions.size} existing IDs."
-                        answer = ""
-                        submitted = false
-                        wasCorrect = null
-                        oldWeight = null
-                        newWeight = null
+                        importMessage = if (merge == null) "Replaced deck with ${cards.size} cards."
+                            else "Added ${merge.added} cards; updated ${merge.updated}; unchanged ${merge.unchanged}."
                     } else {
                         importMessage = "Invalid vocabulary CSV. Existing cards were not changed."
                     }
@@ -421,7 +437,13 @@ fun StudyScreen(context: Context) {
                 clearCardState(context)
                 cards = emptyList()
                 currentCard = null
-                resetCounters()
+                languageCounters = emptyMap()
+                currentCardIsNew = false
+                answer = ""
+                submitted = false
+                wasCorrect = null
+                oldWeight = null
+                newWeight = null
                 clearConfirmation = false
                 importMessage = "Deck cleared."
             }) { Text("CLEAR") } },
@@ -510,7 +532,7 @@ fun StudyScreen(context: Context) {
                     menuExpanded = false
                     showLanguagePicker = true
                 })
-                DropdownMenuItem(text = { Text("Add cards") }, onClick = {
+                DropdownMenuItem(text = { Text("Import / update cards") }, onClick = {
                     menuExpanded = false
                     pendingImportReplace = false
                     importLauncher.launch(arrayOf("*/*"))
@@ -559,7 +581,14 @@ fun StudyScreen(context: Context) {
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
                     StudyMenu()
                 }
-                Text("No cards available in the selected languages.")
+                if (cards.any {
+                        it.active && it.language !in excludedLanguages &&
+                            (languageWeights[it.language] ?: 100) > 0
+                    }) {
+                    Button(onClick = { chooseCard(null) }) { Text("START STUDYING") }
+                } else {
+                    Text("No cards available in the selected languages.")
+                }
 
             }
 
@@ -1139,6 +1168,49 @@ fun parseLanguageWeightsCsv(csv: String, current: Map<String, Int>): Map<String,
         result[language] = weight
     }
     return result
+}
+
+data class VocabularyMergeResult(
+    val cards: List<VocabCard>,
+    val added: Int,
+    val updated: Int,
+    val unchanged: Int
+)
+
+/** Merge curriculum content by ID without importing state for existing cards. */
+fun mergeVocabularyCards(
+    existing: List<VocabCard>,
+    incoming: List<VocabCard>,
+    hasInputHint: Boolean
+): VocabularyMergeResult {
+    // LinkedHashMap preserves the existing deck order and appends new IDs
+    // in incoming order, which matters for sequential card introductions.
+    val byId = existing.associateByTo(LinkedHashMap<Int, VocabCard>()) { it.id }
+    var added = 0
+    var updated = 0
+    var unchanged = 0
+    for (card in incoming) {
+        val old = byId[card.id]
+        if (old == null) {
+            byId[card.id] = card
+            added++
+        } else {
+            val revised = old.copy(
+                language = card.language,
+                englishPrompt = card.englishPrompt,
+                target = card.target,
+                inputHint = if (hasInputHint) card.inputHint else old.inputHint,
+                partOfSpeech = card.partOfSpeech
+            )
+            if (revised != old) {
+                byId[card.id] = revised
+                updated++
+            } else {
+                unchanged++
+            }
+        }
+    }
+    return VocabularyMergeResult(byId.values.toList(), added, updated, unchanged)
 }
 
 fun readVocabularyCsv(file: File): List<VocabCard> {
