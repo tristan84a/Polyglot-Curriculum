@@ -111,8 +111,8 @@
 500109,Hungarian,We see the woman.,Látjuk a nőt.,,sentence
 500110,Hungarian,You see the child. (plural informal),Látjátok a gyereket.,,sentence
 500111,Hungarian,They see the man.,Látják a férfit.,,sentence
-500112,Hungarian,I read the book.,Olvasom a könyvet.,,sentence
-500113,Hungarian,She reads the letter.,Olvassa a levelet.,,sentence
+500112,Hungarian,I am reading the book.,Olvasom a könyvet.,,sentence
+500113,Hungarian,She is reading the letter.,Olvassa a levelet.,,sentence
 500114,Hungarian,We buy the car.,Megvesszük az autót.,,sentence
 500115,Hungarian,not,nem,,grammar
 500116,Hungarian,I do not work.,Nem dolgozom.,,sentence
@@ -220,7 +220,7 @@
 500218,Hungarian,We worked yesterday.,Tegnap dolgoztunk.,,sentence
 500219,Hungarian,They worked yesterday.,Tegnap dolgoztak.,,sentence
 500220,Hungarian,I read a book yesterday.,Tegnap olvastam egy könyvet.,,sentence
-500221,Hungarian,She read the book yesterday.,Tegnap olvasta a könyvet.,,sentence
+500221,Hungarian,She read the book yesterday.,Tegnap elolvasta a könyvet.,,sentence
 500222,Hungarian,We saw the house.,Láttuk a házat.,,sentence
 500223,Hungarian,They saw a car.,Láttak egy autót.,,sentence
 500224,Hungarian,I went to the city.,A városba mentem.,,sentence
